@@ -1,0 +1,895 @@
+{
+  "source": "44b62d05",
+  "state": {
+    "schemaVersion": 1,
+    "history": [
+      {
+        "id": 1,
+        "round": 1,
+        "turn": 0,
+        "playerId": "p1",
+        "type": "place-initial-structure",
+        "request": {
+          "type": "place-initial-structure",
+          "ownerId": "p1",
+          "stepIndex": 0,
+          "structureType": "mine",
+          "position": {
+            "q": 9,
+            "r": -3
+          }
+        },
+        "label": "시작 광산 배치 (9, -3)",
+        "position": {
+          "q": 9,
+          "r": -3
+        },
+        "changes": []
+      },
+      {
+        "id": 2,
+        "round": 1,
+        "turn": 0,
+        "playerId": "p2",
+        "type": "place-initial-structure",
+        "request": {
+          "type": "place-initial-structure",
+          "ownerId": "p2",
+          "stepIndex": 1,
+          "structureType": "mine",
+          "position": {
+            "q": 7,
+            "r": -1
+          }
+        },
+        "label": "시작 광산 배치 (7, -1)",
+        "position": {
+          "q": 7,
+          "r": -1
+        },
+        "changes": []
+      },
+      {
+        "id": 3,
+        "round": 1,
+        "turn": 0,
+        "playerId": "p3",
+        "type": "place-initial-structure",
+        "request": {
+          "type": "place-initial-structure",
+          "ownerId": "p3",
+          "stepIndex": 2,
+          "structureType": "mine",
+          "position": {
+            "q": 10,
+            "r": -3
+          }
+        },
+        "label": "시작 광산 배치 (10, -3)",
+        "position": {
+          "q": 10,
+          "r": -3
+        },
+        "changes": []
+      }
+    ],
+    "main": {
+      "holdTurn": false,
+      "postAction": false,
+      "revision": 0,
+      "passed": [],
+      "used": [],
+      "pending": [],
+      "technologies": {
+        "p1": [],
+        "p2": [],
+        "p3": [],
+        "p4": []
+      },
+      "technologySlots": [
+        {
+          "id": "vp7",
+          "track": "terraforming",
+          "remaining": 4
+        },
+        {
+          "id": "ore-qic",
+          "track": "navigation",
+          "remaining": 4
+        },
+        {
+          "id": "types-knowledge",
+          "track": "artificialIntelligence",
+          "remaining": 4
+        },
+        {
+          "id": "structure-power",
+          "track": "gaiaProject",
+          "remaining": 4
+        },
+        {
+          "id": "charge4",
+          "track": "economy",
+          "remaining": 4
+        },
+        {
+          "id": "income-credits",
+          "track": "science",
+          "remaining": 4
+        },
+        {
+          "id": "income-credits-knowledge",
+          "remaining": 4
+        },
+        {
+          "id": "gaia-vp",
+          "remaining": 4
+        },
+        {
+          "id": "income-ore-power",
+          "remaining": 4
+        },
+        {
+          "id": "event-ship",
+          "track": "terraforming",
+          "advanced": true,
+          "remaining": 1
+        },
+        {
+          "id": "gaia-vp-instant",
+          "track": "navigation",
+          "advanced": true,
+          "remaining": 1
+        },
+        {
+          "id": "mines-vp",
+          "track": "artificialIntelligence",
+          "advanced": true,
+          "remaining": 1
+        },
+        {
+          "id": "event-terraform",
+          "track": "gaiaProject",
+          "advanced": true,
+          "remaining": 1
+        },
+        {
+          "id": "pass-federations",
+          "track": "economy",
+          "advanced": true,
+          "remaining": 1
+        },
+        {
+          "id": "sectors-ore",
+          "track": "science",
+          "advanced": true,
+          "remaining": 1
+        },
+        {
+          "id": "sectors-vp",
+          "advanced": true,
+          "remaining": 1
+        },
+        {
+          "id": "lf-mine",
+          "ship": "eclipse",
+          "remaining": 4
+        },
+        {
+          "id": "lf-resources",
+          "ship": "rebellion",
+          "remaining": 4
+        },
+        {
+          "id": "lf-range",
+          "ship": "tfmars",
+          "remaining": 4
+        }
+      ],
+      "federationSupply": {
+        "knowledge": 2,
+        "ore": 3,
+        "credits": 3,
+        "qic": 3,
+        "tokens": 3,
+        "vp": 3,
+        "twilight:gold-mine": 1,
+        "eclipse:gold-ore": 1,
+        "rebellion:gold-vp": 1,
+        "tfmars:gold-tech": 1
+      },
+      "reservedFederation": "knowledge",
+      "federationTokens": {
+        "p1": [],
+        "p2": [],
+        "p3": [],
+        "p4": []
+      },
+      "federations": [],
+      "explored": {
+        "p1": [],
+        "p2": [],
+        "p3": [],
+        "p4": []
+      },
+      "shipSlots": {
+        "twilight": [],
+        "eclipse": [],
+        "rebellion": [],
+        "tfmars": []
+      },
+      "artifacts": [
+        "ore-credits-a",
+        "income-knowledge-ore",
+        "tracks",
+        "rescore"
+      ],
+      "ownedArtifacts": {
+        "p1": [],
+        "p2": [],
+        "p3": [],
+        "p4": []
+      },
+      "virtualMines": {
+        "p1": [],
+        "p2": [],
+        "p3": [],
+        "p4": []
+      },
+      "gaiaFormers": {
+        "p1": 0,
+        "p2": 0,
+        "p3": 0,
+        "p4": 0
+      },
+      "academy": {
+        "p1": [],
+        "p2": [],
+        "p3": [],
+        "p4": []
+      },
+      "economySide": "B",
+      "roundScoring": [
+        "gaia3",
+        "trading3",
+        "gaia4",
+        "new-sector",
+        "federation",
+        "terraform"
+      ],
+      "finalScoring": [
+        "distance",
+        "federated"
+      ],
+      "finalScores": {},
+      "tinkerTiles": {
+        "p1": [
+          "charge",
+          "terraform",
+          "qic",
+          "terraform3",
+          "qic3",
+          "knowledge3"
+        ],
+        "p2": [
+          "charge",
+          "terraform",
+          "qic",
+          "terraform3",
+          "qic3",
+          "knowledge3"
+        ],
+        "p3": [
+          "charge",
+          "terraform",
+          "qic",
+          "terraform3",
+          "qic3",
+          "knowledge3"
+        ],
+        "p4": [
+          "charge",
+          "terraform",
+          "qic",
+          "terraform3",
+          "qic3",
+          "knowledge3"
+        ]
+      },
+      "tinkerSelected": {}
+    },
+    "round": {
+      "number": 1,
+      "phase": "initial-placement",
+      "revision": 0,
+      "boosterOrder": [
+        "p4",
+        "p3",
+        "p2",
+        "p1"
+      ],
+      "availableBoosters": [
+        "base-04",
+        "base-01",
+        "base-03",
+        "lost-fleet-01",
+        "lost-fleet-02",
+        "base-07",
+        "base-05"
+      ],
+      "selectedBoosters": {},
+      "incomeRecords": [],
+      "pendingIncome": [],
+      "incomeApplied": false,
+      "gaiaComplete": false
+    },
+    "map": {
+      "schemaVersion": 2,
+      "rulesMode": "lost-fleet",
+      "playerCount": 4,
+      "sectors": [
+        {
+          "id": "02",
+          "face": "standard",
+          "center": {
+            "q": 0,
+            "r": 0
+          },
+          "rotation": 300,
+          "kind": "Main"
+        },
+        {
+          "id": "04",
+          "face": "standard",
+          "center": {
+            "q": 5,
+            "r": -1
+          },
+          "rotation": 120,
+          "kind": "Main"
+        },
+        {
+          "id": "10",
+          "face": "standard",
+          "center": {
+            "q": 1,
+            "r": 4
+          },
+          "rotation": 0,
+          "kind": "Main"
+        },
+        {
+          "id": "09",
+          "face": "standard",
+          "center": {
+            "q": -4,
+            "r": 5
+          },
+          "rotation": 240,
+          "kind": "Main"
+        },
+        {
+          "id": "03",
+          "face": "standard",
+          "center": {
+            "q": -5,
+            "r": 1
+          },
+          "rotation": 240,
+          "kind": "Main"
+        },
+        {
+          "id": "08",
+          "face": "standard",
+          "center": {
+            "q": -1,
+            "r": -4
+          },
+          "rotation": 0,
+          "kind": "Main"
+        },
+        {
+          "id": "06",
+          "face": "solid",
+          "center": {
+            "q": 4,
+            "r": -5
+          },
+          "rotation": 240,
+          "kind": "Main"
+        },
+        {
+          "id": "07",
+          "face": "solid",
+          "center": {
+            "q": 9,
+            "r": -6
+          },
+          "rotation": 180,
+          "kind": "Main"
+        },
+        {
+          "id": "05",
+          "face": "solid",
+          "center": {
+            "q": 6,
+            "r": 3
+          },
+          "rotation": 180,
+          "kind": "Main"
+        },
+        {
+          "id": "01",
+          "face": "standard",
+          "center": {
+            "q": 10,
+            "r": -2
+          },
+          "rotation": 60,
+          "kind": "Main"
+        },
+        {
+          "id": "18",
+          "kind": "DeepSpace",
+          "face": "a",
+          "center": {
+            "q": -6,
+            "r": 4
+          },
+          "rotation": 180
+        },
+        {
+          "id": "15",
+          "kind": "DeepSpace",
+          "face": "b",
+          "center": {
+            "q": -4,
+            "r": -2
+          },
+          "rotation": 240
+        },
+        {
+          "id": "13",
+          "kind": "DeepSpace",
+          "face": "a",
+          "center": {
+            "q": -2,
+            "r": 6
+          },
+          "rotation": 120
+        },
+        {
+          "id": "16",
+          "kind": "DeepSpace",
+          "face": "b",
+          "center": {
+            "q": 2,
+            "r": -6
+          },
+          "rotation": 300
+        },
+        {
+          "id": "12",
+          "kind": "DeepSpace",
+          "face": "b",
+          "center": {
+            "q": 3,
+            "r": 5
+          },
+          "rotation": 120
+        },
+        {
+          "id": "11",
+          "kind": "DeepSpace",
+          "face": "b",
+          "center": {
+            "q": 7,
+            "r": -7
+          },
+          "rotation": 300
+        },
+        {
+          "id": "17",
+          "kind": "DeepSpace",
+          "face": "b",
+          "center": {
+            "q": 9,
+            "r": 1
+          },
+          "rotation": 60
+        },
+        {
+          "id": "14",
+          "kind": "DeepSpace",
+          "face": "a",
+          "center": {
+            "q": 11,
+            "r": -5
+          },
+          "rotation": 0
+        },
+        {
+          "id": "rebellion",
+          "kind": "Interspace",
+          "face": "standard",
+          "center": {
+            "q": -3,
+            "r": 2
+          },
+          "rotation": 0
+        },
+        {
+          "id": "proto",
+          "kind": "Interspace",
+          "face": "standard",
+          "center": {
+            "q": -2,
+            "r": -1
+          },
+          "rotation": 0
+        },
+        {
+          "id": "asteroid_1",
+          "kind": "Interspace",
+          "face": "standard",
+          "center": {
+            "q": -1,
+            "r": 3
+          },
+          "rotation": 0
+        },
+        {
+          "id": "twilight",
+          "kind": "Interspace",
+          "face": "standard",
+          "center": {
+            "q": 1,
+            "r": -3
+          },
+          "rotation": 0
+        },
+        {
+          "id": "empty",
+          "kind": "Interspace",
+          "face": "standard",
+          "center": {
+            "q": 2,
+            "r": 1
+          },
+          "rotation": 0
+        },
+        {
+          "id": "asteroid_3",
+          "kind": "Interspace",
+          "face": "standard",
+          "center": {
+            "q": 3,
+            "r": -2
+          },
+          "rotation": 0
+        },
+        {
+          "id": "tfmars",
+          "kind": "Interspace",
+          "face": "standard",
+          "center": {
+            "q": 4,
+            "r": 2
+          },
+          "rotation": 0
+        },
+        {
+          "id": "asteroid_2",
+          "kind": "Interspace",
+          "face": "standard",
+          "center": {
+            "q": 6,
+            "r": -4
+          },
+          "rotation": 0
+        },
+        {
+          "id": "asteroid_4",
+          "kind": "Interspace",
+          "face": "standard",
+          "center": {
+            "q": 7,
+            "r": 0
+          },
+          "rotation": 0
+        },
+        {
+          "id": "eclipse",
+          "kind": "Interspace",
+          "face": "standard",
+          "center": {
+            "q": 8,
+            "r": -3
+          },
+          "rotation": 0
+        }
+      ]
+    },
+    "players": [
+      {
+        "id": "p1",
+        "number": 1,
+        "factionId": "gleens",
+        "color": "#f6d34f",
+        "resources": {
+          "ore": 5,
+          "credits": 15,
+          "knowledge": 3,
+          "qic": 0,
+          "vp": 10
+        },
+        "research": {
+          "terraforming": 0,
+          "navigation": 1,
+          "artificialIntelligence": 0,
+          "gaiaProject": 0,
+          "economy": 0,
+          "science": 0
+        },
+        "gaiaPower": 0,
+        "power": {
+          "bowls": [
+            2,
+            4,
+            0
+          ],
+          "brainstone": null
+        },
+        "gaiaformers": {
+          "available": 0,
+          "discarded": 0
+        },
+        "supply": {
+          "mine": 7,
+          "planetaryInstitute": 1,
+          "tradingStation": 4,
+          "researchLab": 3,
+          "academy": 2
+        }
+      },
+      {
+        "id": "p2",
+        "number": 2,
+        "factionId": "bescods",
+        "color": "#abb9cc",
+        "resources": {
+          "ore": 4,
+          "credits": 15,
+          "knowledge": 3,
+          "qic": 1,
+          "vp": 10
+        },
+        "research": {
+          "terraforming": 0,
+          "navigation": 0,
+          "artificialIntelligence": 0,
+          "gaiaProject": 0,
+          "economy": 0,
+          "science": 0
+        },
+        "gaiaPower": 0,
+        "power": {
+          "bowls": [
+            2,
+            4,
+            0
+          ],
+          "brainstone": null
+        },
+        "gaiaformers": {
+          "available": 0,
+          "discarded": 0
+        },
+        "supply": {
+          "mine": 7,
+          "planetaryInstitute": 1,
+          "tradingStation": 4,
+          "researchLab": 3,
+          "academy": 2
+        }
+      },
+      {
+        "id": "p3",
+        "number": 3,
+        "factionId": "taklons",
+        "color": "#c99b77",
+        "resources": {
+          "ore": 4,
+          "credits": 15,
+          "knowledge": 3,
+          "qic": 1,
+          "vp": 10
+        },
+        "research": {
+          "terraforming": 0,
+          "navigation": 0,
+          "artificialIntelligence": 0,
+          "gaiaProject": 0,
+          "economy": 0,
+          "science": 0
+        },
+        "gaiaPower": 0,
+        "power": {
+          "bowls": [
+            2,
+            4,
+            0
+          ],
+          "brainstone": 0
+        },
+        "gaiaformers": {
+          "available": 0,
+          "discarded": 0
+        },
+        "supply": {
+          "mine": 7,
+          "planetaryInstitute": 1,
+          "tradingStation": 4,
+          "researchLab": 3,
+          "academy": 2
+        }
+      },
+      {
+        "id": "p4",
+        "number": 4,
+        "factionId": "ivits",
+        "color": "#fa7d80",
+        "resources": {
+          "ore": 4,
+          "credits": 15,
+          "knowledge": 3,
+          "qic": 1,
+          "vp": 10
+        },
+        "research": {
+          "terraforming": 0,
+          "navigation": 0,
+          "artificialIntelligence": 0,
+          "gaiaProject": 0,
+          "economy": 0,
+          "science": 0
+        },
+        "gaiaPower": 0,
+        "power": {
+          "bowls": [
+            2,
+            2,
+            0
+          ],
+          "brainstone": null
+        },
+        "gaiaformers": {
+          "available": 0,
+          "discarded": 0
+        },
+        "supply": {
+          "mine": 8,
+          "planetaryInstitute": 1,
+          "tradingStation": 4,
+          "researchLab": 3,
+          "academy": 2
+        }
+      }
+    ],
+    "firstPlayerId": "p1",
+    "playerOrder": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+    ],
+    "structures": [
+      {
+        "id": "initial-1",
+        "ownerId": "p1",
+        "type": "mine",
+        "position": {
+          "q": 9,
+          "r": -3
+        }
+      },
+      {
+        "id": "initial-2",
+        "ownerId": "p2",
+        "type": "mine",
+        "position": {
+          "q": 7,
+          "r": -1
+        }
+      },
+      {
+        "id": "initial-3",
+        "ownerId": "p3",
+        "type": "mine",
+        "position": {
+          "q": 10,
+          "r": -3
+        }
+      }
+    ],
+    "terraforming": {
+      "colorOrder": [
+        "desert",
+        "swamp",
+        "ice",
+        "oxide",
+        "titanium",
+        "volcanic",
+        "terra"
+      ],
+      "expensivePlanets": {}
+    },
+    "planetOverrides": [],
+    "gaiaformersOnBoard": [],
+    "spaceStations": [],
+    "powerRings": [],
+    "action": {
+      "currentPlayerId": "p1",
+      "turn": 0,
+      "pendingPower": []
+    },
+    "placement": {
+      "steps": [
+        {
+          "ownerId": "p1",
+          "stage": "first-mine",
+          "structureType": "mine",
+          "targetPlanet": "desert"
+        },
+        {
+          "ownerId": "p2",
+          "stage": "first-mine",
+          "structureType": "mine",
+          "targetPlanet": "titanium"
+        },
+        {
+          "ownerId": "p3",
+          "stage": "first-mine",
+          "structureType": "mine",
+          "targetPlanet": "swamp"
+        },
+        {
+          "ownerId": "p3",
+          "stage": "second-mine",
+          "structureType": "mine",
+          "targetPlanet": "swamp"
+        },
+        {
+          "ownerId": "p2",
+          "stage": "second-mine",
+          "structureType": "mine",
+          "targetPlanet": "titanium"
+        },
+        {
+          "ownerId": "p1",
+          "stage": "second-mine",
+          "structureType": "mine",
+          "targetPlanet": "desert"
+        },
+        {
+          "ownerId": "p4",
+          "stage": "ivits",
+          "structureType": "planetaryInstitute",
+          "targetPlanet": "oxide"
+        }
+      ],
+      "index": 3,
+      "status": "placing"
+    }
+  },
+  "selected": {
+    "type": "place-initial-structure",
+    "ownerId": "p3",
+    "stepIndex": 3,
+    "structureType": "mine",
+    "position": {
+      "q": 8,
+      "r": -4
+    }
+  }
+}

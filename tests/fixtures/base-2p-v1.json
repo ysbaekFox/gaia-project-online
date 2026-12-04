@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "rulesMode": "base",
+  "playerCount": 2,
+  "sectors": [
+    {
+      "id": "03",
+      "face": "standard",
+      "center": {
+        "q": 0,
+        "r": 0
+      },
+      "rotation": 0
+    },
+    {
+      "id": "01",
+      "face": "standard",
+      "center": {
+        "q": -2,
+        "r": -3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "05",
+      "face": "outlined",
+      "center": {
+        "q": 3,
+        "r": -5
+      },
+      "rotation": 0
+    },
+    {
+      "id": "06",
+      "face": "outlined",
+      "center": {
+        "q": 5,
+        "r": -2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "07",
+      "face": "outlined",
+      "center": {
+        "q": 2,
+        "r": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "04",
+      "face": "standard",
+      "center": {
+        "q": -3,
+        "r": 5
+      },
+      "rotation": 0
+    },
+    {
+      "id": "02",
+      "face": "standard",
+      "center": {
+        "q": -5,
+        "r": 2
+      },
+      "rotation": 0
+    }
+  ]
+}

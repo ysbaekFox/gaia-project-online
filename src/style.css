@@ -1,0 +1,643 @@
+:root{font-family:Inter,Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#e6ecf5;background:#0b111c;font-synthesis:none;color-scheme:dark}*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button{cursor:pointer;border:1px solid #344255;border-radius:8px;background:#192435;color:#e6ecf5;padding:10px 14px;font-size:13px;font-weight:600}button:hover{background:#25354b}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #8edbcf;outline-offset:3px}.primary{background:#8ddccc;color:#102723;border-color:#8ddccc}.primary:hover{background:#b4efdf}main{max-width:1180px;margin:auto;padding:0 24px 20px}h2,h3,p{overflow-wrap:anywhere}h2{font-size:16px;margin:0}h3{font-size:14px;margin:0 0 10px}.status-bar{min-height:62px;display:flex;align-items:center;gap:24px;border-bottom:1px solid #243044;margin-bottom:16px;padding:10px 0}.brand{font-size:13px;letter-spacing:1.5px;white-space:nowrap;color:#9bded4}.more-menu{position:relative;flex-shrink:0}.more-menu>summary{cursor:pointer;font-size:12px;list-style:none;border:1px solid #344255;border-radius:8px;padding:9px 12px}.more-menu>summary::-webkit-details-marker{display:none}.more-content{position:absolute;right:0;top:calc(100% + 8px);width:250px;max-width:calc(100vw - 24px);padding:12px;background:#172334;border:1px solid #40536b;border-radius:10px;z-index:30;box-shadow:0 8px 30px #0008}.more-content button{width:100%;margin-bottom:8px;text-align:left}.more-content label{display:flex;align-items:center;gap:8px;padding:10px 4px;font-size:13px}.more-content p{font-size:11px;line-height:1.6;color:#97a9bc}.settings{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-bottom:16px;padding:16px;background:#131e2e;border:1px solid #2a374a;border-radius:10px}.settings label{display:flex;align-items:center;gap:12px;font-size:13px}.settings select{appearance:none;background:#1a293c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23a8b6c9' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center;background-size:16px;color:#e6ecf5;border:1px solid #40536b;border-radius:7px;padding:10px 44px 10px 14px;min-width:96px;cursor:pointer}.setup-actions{display:flex;gap:8px;margin-left:auto}.settings p{flex-basis:100%;font-size:12px;margin:0}.pending{color:#f7c589}.applied{color:#8ddccc}.player-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-bottom:16px;align-items:start}.player-summary{min-width:0;border:1px solid #2a374a;border-radius:9px;background:#131e2e;padding:10px 12px}.player-summary summary{cursor:pointer;list-style:none}.player-summary summary::-webkit-details-marker{display:none}.player-name{display:flex;align-items:center;gap:8px;font-size:12px}.player-badge{display:inline-flex;justify-content:center;align-items:center;border:1px solid #fff9;border-radius:50%;width:22px;height:22px;flex-shrink:0;color:#101927;font-size:12px;font-weight:800}.player-detail{font-size:11px;color:#a6b7c9;border-top:1px solid #344255;margin-top:10px;padding-top:4px;line-height:1.6}.map-panel{width:100%;max-width:900px;margin:0 auto;border:1px solid #2b3749;border-radius:12px;overflow:hidden;background:radial-gradient(ellipse at center,#17243a,#101927 70%)}.board{display:block;width:100%;height:65vh;height:65dvh;max-width:900px;margin:auto}.board image{pointer-events:none}.hex{fill:transparent;stroke:transparent;stroke-width:2;cursor:pointer;pointer-events:all;vector-effect:non-scaling-stroke}.grid .hex{stroke:#9dbad23d;stroke-width:1}.hex:hover{fill:#b8e9e51c;stroke:#a4d1d59e}.hex:focus-visible{outline:none;stroke:#fff;stroke-width:3}.hex.legal{stroke:#84e9b4;stroke-width:1.5;fill:#4eea8f20}.hex.legal:hover{fill:#82f6b341;stroke:#d8ffe8}.hex.selected{fill:#7df1cf3d;stroke:#a6ffe2;stroke-width:3}.structure-marker{pointer-events:none}.cell-popover{position:fixed;z-index:40;width:330px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:16px;background:#172334;border:1px solid #617a95;border-radius:12px;box-shadow:0 12px 45px #0009}.popover-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:-16px;background:#172334;z-index:1;padding:4px 0 10px}.icon-button{font-size:22px;padding:0;width:36px;height:36px;flex-shrink:0}.cell-details{padding-bottom:4px}dl{margin:0}dl div{display:flex;justify-content:space-between;gap:12px;margin:10px 0 0;font-size:12px;line-height:1.5}dt{color:#a4b5c9;flex-shrink:0}dd{margin:0;color:#e1ecf8;text-align:right;overflow-wrap:anywhere}.hint{border-top:1px solid #344255;padding-top:12px;margin:14px 0 0;font-size:12px;line-height:1.65;color:#a6b7c9}.place-button{width:100%;margin-top:14px;min-height:44px}.build-preview{margin-top:12px;border-top:1px solid #344255;padding-top:12px}.cost-total{color:#96ebbc;font-weight:700;border-top:1px solid #344157;padding-top:10px}.build-rewards{color:#96ebbc;font-size:12px}.power-response{max-width:900px;margin:0 auto 14px}.build-turn{border:1px solid #6f8caa;background:#172334;border-radius:10px;padding:14px}.build-turn p{font-size:12px;line-height:1.5}.charge-choice{display:block;font-size:12px}.charge-choice select{display:block;width:100%;padding:8px;margin-top:8px;border:1px solid #6f8caa;border-radius:6px;min-width:0}.charge-actions{display:flex;gap:8px;margin-top:12px}.empty-actions{font-size:12px;line-height:1.6;color:#e9c790;text-align:center}.error{background:#421f29;border:1px solid #925064;color:#ffd7df;padding:12px;border-radius:8px;margin-top:12px;font-size:13px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);opacity:0;pointer-events:none;background:#d3f4e9;color:#153b32;padding:12px 18px;border-radius:9px;font-size:12px;max-width:90vw;z-index:50;box-shadow:0 5px 30px #0005}.toast.visible{opacity:1}
+@media(max-width:760px){main{padding:0 8px 14px}.status-bar{gap:10px;min-height:58px;margin-bottom:10px;flex-wrap:wrap}.brand{font-size:10px;letter-spacing:.7px}.more-menu>summary{padding:9px;font-size:11px}.settings{gap:12px;padding:12px}.settings label{justify-content:space-between;flex:1;min-width:220px}.setup-actions{width:100%;margin:0}.setup-actions button{flex:1}.settings p{font-size:11px;line-height:1.5}.player-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:10px}.player-summary{padding:8px}.player-name{gap:6px;font-size:11px}.board{height:56vh;height:56dvh}.cell-popover.bottom-sheet{left:0;right:0;bottom:0;top:auto;width:100%;max-width:none;max-height:48vh;max-height:48dvh;border-radius:16px 16px 0 0;padding:12px 16px max(16px,env(safe-area-inset-bottom));box-shadow:0 -8px 35px #0008}.bottom-sheet .popover-heading{top:-12px}.with-selection{padding-bottom:50vh;padding-bottom:50dvh}.toast{bottom:auto;top:10px}.charge-actions button{flex:1}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.round-panel{margin:12px 0;padding:16px;background:#15283b;border:1px solid #47617b;border-radius:12px}.round-panel h2{font-size:17px;margin:0 0 8px}.round-panel p{font-size:13px;color:#c3d3df;line-height:1.6}.booster-candidates{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px}.booster-choice{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px;white-space:normal;text-align:left;min-width:0}.booster-choice img{height:180px;width:auto;max-width:100%;object-fit:contain}.booster-choice:hover,.booster-choice:focus-visible{border-color:#91edcc;background:#29483e}.owned-booster{display:flex;gap:8px;margin-top:8px;font-size:12px;align-items:center}.owned-booster img{height:64px;width:auto}.income-choices{display:flex;flex-wrap:wrap;gap:8px}.income-choices button{text-align:left;white-space:normal;font-size:12px;line-height:1.6}.income-choices small{display:block}.income-summary{margin:12px 0;padding:12px;border:1px solid #47617b;border-radius:10px;font-size:12px}.income-summary>summary{cursor:pointer;padding:8px}.income-records{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.income-records article{padding:8px;min-width:0;line-height:1.6}.income-records h3{font-size:13px}.income-records ul{padding-left:18px}.income-records p{margin:5px 0}
+@media(max-width:760px){.round-panel{padding:10px}.booster-candidates{grid-template-columns:repeat(2,minmax(0,1fr))}.booster-choice img{height:150px}.owned-booster{align-items:flex-start}.owned-booster img{height:50px}.income-choices button{width:100%}.income-records{grid-template-columns:minmax(0,1fr)}}
+
+/* M8: one turn indicator, compact holdings/income, and explicit power bowls. */
+.status-bar{justify-content:space-between;min-height:48px;margin-bottom:12px;padding:8px 0}.player-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px;font-size:14px}.income-legend{font-size:11px;color:#9db1c4}.player-strip{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;align-items:stretch}.player-summary{padding:10px;display:flex;flex-direction:column}.player-name{min-height:24px}.player-name strong{min-width:0;overflow-wrap:anywhere}.player-vp{margin-left:auto;white-space:nowrap;color:#bacbdc;font-size:10px}.player-assets{display:flex;align-items:center;gap:10px;margin-top:10px}.resource-grid{flex:1;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.resource-label{display:flex;gap:4px;align-items:center;font-size:10px;color:#b9c9da}.resource-label svg{width:14px;height:14px;fill:currentColor;flex-shrink:0}.resource-ore svg{color:#dce2eb}.resource-credits svg{color:#f5cf57}.resource-knowledge svg{color:#6bbde8}.resource-qic svg{color:#85d78b}.resource-values{display:flex;align-items:baseline;gap:6px;padding-left:18px}.resource-values b{font-size:20px;font-variant-numeric:tabular-nums}.resource-values small{font-size:11px;color:#92cdb7}.owned-booster{margin:0;flex-shrink:0}.owned-booster img{height:96px;max-width:44px;object-fit:contain}.income-note,.power-income{font-size:10px;color:#a5b9cc;margin:7px 0;line-height:1.5}.power-zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1fr);gap:5px;margin-top:10px}.power-zone{position:relative;min-width:0;border:1px solid #54617d;border-radius:8px;padding:6px 3px;text-align:center;background:#252339}.power-zone>span:first-child{display:block;font-size:10px;min-height:26px}.power-zone small{display:block;font-size:8px;color:#c6e8d5}.power-zone b{font-size:17px;font-variant-numeric:tabular-nums}.power-zone.spendable{background:#203a32;border-color:#88ba9e}.power-zone.gaia-zone{margin-left:5px;background:#30243d;border-color:#9268a2}.brainstone{display:inline-block;margin-left:3px;color:#cf459e;font-size:13px;text-shadow:0 0 2px #f6aad8}.player-detail{margin-top:auto;padding-top:8px}.player-detail summary{font-size:10px;color:#a6b7c9;cursor:pointer}.player-detail p{margin:6px 0}.board{height:56vh;height:56dvh;max-height:500px}.round-panel{margin:10px 0;padding:12px}.round-panel h2{font-size:13px;margin-bottom:10px}.booster-candidates{display:flex;flex-wrap:wrap;gap:10px}.booster-choice{padding:8px;min-width:52px;min-height:44px;flex:0 0 auto}.booster-choice img{height:160px;width:auto}.income-summary{font-size:11px}.income-records p{overflow-wrap:anywhere}
+@media(max-width:760px){.player-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.player-heading{font-size:13px}.resource-values b{font-size:18px}.player-assets{gap:6px}.owned-booster img{height:76px;max-width:30px}.booster-choice img{height:130px}.board{height:52vh;height:52dvh}.player-detail{margin-top:auto}.power-zones{gap:3px}.power-zone{padding:5px 1px}.power-zone.gaia-zone{margin-left:3px}}
+@media(max-width:480px){.player-strip{grid-template-columns:minmax(0,1fr)}.player-assets{gap:14px}.resource-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.resource-values{padding-left:0}.resource-label{font-size:9px}.owned-booster img{height:64px;max-width:25px}.player-name{font-size:12px}.power-zone>span:first-child{min-height:24px}.power-zone small{font-size:9px}.income-legend{font-size:10px}.booster-candidates{gap:8px}}
+
+/* Faction colors identify the whole player card while numeric data stays neutral. */
+.player-summary{border-color:var(--player-border,#2a374a);background:linear-gradient(var(--player-tint,transparent),var(--player-tint,transparent)),#131e2e;box-shadow:inset 0 3px 0 var(--player-border,#2a374a)}
+.player-summary .player-name strong{color:var(--player-color,#e6ecf5)}
+.player-summary.active-player{border-color:var(--player-color,#76c5a0);background:linear-gradient(var(--player-active-tint,transparent),var(--player-active-tint,transparent)),#131e2e;box-shadow:inset 0 3px 0 var(--player-color,#76c5a0),0 0 0 1px var(--player-border,#2a374a)}
+.player-summary .resource-values b{color:#f3f6fa}
+
+/* Board left, players in seat order on the right. Stack below the board on phones. */
+main.play-screen{max-width:1360px}.game-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:18px;align-items:start}.game-layout>.players{grid-column:2;grid-row:1;min-width:0}.board-workspace{min-width:0;width:100%;max-width:900px;justify-self:center;margin-inline:auto}.game-layout>.board-workspace{grid-column:1;grid-row:1}.game-layout .player-heading{flex-wrap:wrap;gap:5px}.game-layout .player-strip{grid-template-columns:minmax(0,1fr);gap:8px}.game-layout .player-summary{padding:13px 9px 9px}.game-layout .player-assets{margin-top:3px}.game-layout .power-zones{margin-top:7px}.game-layout .player-summary .resource-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.game-layout .resource-values{padding-left:0;gap:3px}.game-layout .resource-label{font-size:9px;gap:2px}.game-layout .resource-label svg{width:11px;height:11px}.game-layout .resource-values b{font-size:17px}.game-layout .owned-booster img{height:64px;max-width:25px}.game-layout .player-assets{gap:8px}.game-layout .board{height:70vh;height:70dvh;max-height:700px}.round-panel{width:fit-content;max-width:100%;margin:0 0 10px;padding:8px 10px;border-radius:9px}.round-panel h2{font-size:12px;margin:0 0 7px}.booster-candidates{gap:6px}.booster-choice{min-width:44px;min-height:44px;padding:5px;border-radius:6px}.booster-choice img{height:110px;width:auto}.income-choices{gap:6px}
+@media(max-width:1000px){.game-layout{grid-template-columns:minmax(0,1fr) 230px;gap:12px}.game-layout .player-assets{gap:5px}.game-layout .resource-values b{font-size:16px}.game-layout .resource-values small{font-size:10px}.game-layout .player-vp{font-size:9px}}
+@media(max-width:760px){.game-layout{grid-template-columns:minmax(0,1fr);gap:12px}.game-layout>.board-workspace{grid-column:1;grid-row:1}.game-layout>.players{grid-column:1;grid-row:2}.game-layout .player-heading{flex-wrap:nowrap}.game-layout .player-strip{grid-template-columns:minmax(0,1fr)}.game-layout .board{height:52vh;height:52dvh;max-height:500px}.booster-choice img{height:92px}.round-panel{padding:8px}.booster-candidates{gap:5px}.game-layout .resource-label{font-size:10px}.game-layout .resource-values b{font-size:18px}}
+
+/* Match the board edges and distribute booster choices across the available width. */
+.booster-panel{width:100%;max-width:900px;margin:0 auto 10px;padding:10px 12px}
+.booster-panel .booster-candidates{display:grid;grid-template-columns:repeat(auto-fit,minmax(52px,1fr));gap:10px;align-items:center;justify-items:center}
+.booster-panel .booster-choice{width:52px}
+@media(max-width:760px){.booster-panel{padding:8px}.booster-panel .booster-candidates{grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:8px}.booster-panel .booster-choice{width:44px}}
+
+/* Align setup controls with the map preview. */
+.setup-screen .settings{width:100%;max-width:900px;margin:0 auto 16px}
+
+/* Phase controls get their own row; map and player panel share the next row. */
+.game-layout>.phase-controls{grid-column:1;grid-row:1;min-width:0;width:100%;max-width:900px;justify-self:center}
+.phase-controls>.round-panel,.phase-controls>.power-response{margin-bottom:0}
+.game-layout.has-phase-controls>.board-workspace,.game-layout.has-phase-controls>.players{grid-row:2}
+@media(max-width:760px){.game-layout.has-phase-controls>.players{grid-row:3}}
+.main-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;width:100%;position:relative}.main-actions details{position:relative}.main-actions summary{cursor:pointer;padding:8px 12px;background:#182b42;border:1px solid #40516a;border-radius:8px}.main-actions details[open]{flex:1 0 100%}.action-options{display:flex;flex-wrap:wrap;gap:8px;padding:8px 0;max-height:300px;overflow:auto}.main-action-option{display:flex;flex-direction:column;gap:4px;max-width:100%}.main-action-option button small{display:block;opacity:.75;margin-top:4px}.main-action-option label{font-size:11px;display:flex;flex-direction:column;gap:3px}.pending-choice{display:block;padding:10px;background:#14263a;border-radius:8px}.main-actions .booster-choice{width:48px}.main-actions .booster-choice img{height:100px}.main-actions details[open]>summary{margin-bottom:6px}
+@media(max-width:760px){.main-actions{gap:5px}.main-actions summary{padding:7px 9px;font-size:12px}.action-options{max-height:230px}.main-action-option{flex:1 1 130px}}
+.main-action-option button{max-width:100%;min-width:0;white-space:normal;text-align:left;line-height:1.5}.main-action-option select{max-width:100%}
+.hex.extended{stroke:#f0b968;stroke-width:1.5;fill:#f0b96820}.hex.extended:hover{stroke:#ffe0ac;fill:#f0b96840}.hex.extended.selected{stroke:#a6ffe2;stroke-width:3}.map-target-legend{margin:0;padding:4px 12px 8px;font-size:11px;color:#84e9b4}.map-target-legend span{color:#f0b968}
+
+/* Scoring tiles remain visible beside the map; phones place them directly below it. */
+main.play-screen{max-width:1560px}
+.game-layout{grid-template-columns:200px minmax(0,1fr) 260px}
+.game-layout>.phase-controls,.game-layout>.board-workspace{grid-column:2}
+.game-layout>.players{grid-column:3}
+.game-layout>.scoring-board{grid-column:1;grid-row:2}
+.scoring-board{min-width:0;padding:10px;background:#131e2e;border:1px solid #34465a;border-radius:12px}
+.scoring-board h2{font-size:12px;margin:0 0 8px;color:#bfcedd}
+.round-scoring-list{display:block;width:100%;max-width:440px;height:auto;overflow:visible;margin:0 auto 16px}
+.round-scoring-list [role="button"]{cursor:pointer;outline:none}
+.scoring-wedge{fill:#223348}
+.scoring-wedge-outline{fill:none;stroke:#536477;stroke-width:2}
+.round-scoring-list [aria-current] .scoring-wedge-outline{stroke:#8ce2bb;stroke-width:8}
+.round-scoring-list [role="button"]:hover .scoring-wedge-outline,.round-scoring-list [role="button"]:focus-visible .scoring-wedge-outline{stroke:#fff;stroke-width:8}
+.scoring-round-number{fill:#b8c8d8;text-anchor:middle;font-size:30px;font-weight:600}
+.round-scoring-list [aria-current] .scoring-round-number{fill:#8ce2bb;font-weight:800}
+.scoring-missing text{text-anchor:middle;fill:#f3f6fa;font-size:25px}
+.scoring-missing .scoring-missing-note{font-size:15px;fill:#b0bbc8}
+.scoring-board button{display:block;width:100%;padding:0;min-width:0;background:transparent;border:0;white-space:normal}
+.scoring-board button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.final-scoring-list{display:grid;gap:8px}
+.final-scoring-list>div{position:relative;min-width:0}
+.final-scoring-list img{display:block;width:100%;height:106px;object-fit:contain}
+.scoring-placeholder{display:flex;min-height:94px;padding:5px;flex-direction:column;justify-content:center;gap:6px;border:1px dashed #7c8ca0;border-radius:6px;font-size:11px;line-height:1.4}
+.scoring-placeholder small{font-size:9px;color:#b0bbc8}
+.scoring-extension{margin-top:10px;font-size:11px;line-height:1.5}.scoring-extension summary{cursor:pointer}.scoring-extension p{margin:6px 0}
+.scoring-detail{font-size:12px;line-height:1.6;margin-top:10px;padding-top:8px;border-top:1px solid #34465a}.scoring-detail button{margin-top:8px;color:#8ce2bb}
+@media(min-width:761px) and (max-width:1100px){.game-layout{grid-template-columns:170px minmax(0,1fr) 230px;gap:10px}}
+@media(max-width:760px){
+ .game-layout{grid-template-columns:minmax(0,1fr)}
+ .game-layout>.phase-controls,.game-layout>.board-workspace,.game-layout>.players,.game-layout>.scoring-board{grid-column:1}
+ .game-layout.has-phase-controls>.scoring-board{grid-row:3}
+ .game-layout.has-phase-controls>.players{grid-row:4}
+ .final-scoring-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+
+.scoring-round-label circle{fill:#131e2e;stroke:#536477;stroke-width:2}
+.round-scoring-list [aria-current] .scoring-round-label circle{fill:#29493d;stroke:#8ce2bb;stroke-width:3}
+
+/* Round missions and final goals share the map's top scoring area. */
+.game-layout{grid-template-columns:minmax(0,1fr) 260px}
+.game-layout>.phase-controls,.game-layout>.board-workspace{grid-column:1}
+.game-layout>.players{grid-column:2}
+.game-layout>.scoring-header{grid-column:1;grid-row:2;width:100%;max-width:900px;justify-self:center}
+.scoring-header{display:grid;grid-template-columns:minmax(0,3fr) minmax(110px,1fr);gap:0;align-items:stretch;min-width:0;padding:16px;background:#131e2e;border:1px solid #34465a;border-radius:14px;box-shadow:0 4px 16px #00000018}
+.scoring-header>.scoring-board{display:grid;grid-template-rows:auto 1fr;align-content:start;min-width:0;background:transparent;border:0;border-radius:0}
+.scoring-header .scoring-board h2{margin:0 0 12px;text-align:center;line-height:20px}
+.round-scoring-board{padding:0 16px 0 0;background:transparent;border:0}
+.round-scoring-board h2{text-align:center}
+.round-scoring-board .round-scoring-list{max-width:600px;margin-block:0;align-self:center}
+.scoring-header .final-scoring-board{padding:0 0 0 16px;border-left:1px solid #34465a}
+.scoring-header .final-scoring-list{grid-template-columns:minmax(0,1fr);gap:12px;align-content:start}
+.scoring-header .final-scoring-list>div{padding:6px;background:#0d1724;border:1px solid #29394b;border-radius:8px}
+.scoring-header .scoring-detail,.scoring-header .scoring-extension{grid-column:1}
+.scoring-header .final-scoring-list img{height:auto;max-height:120px;object-fit:contain}
+.game-layout.has-phase-controls>.board-workspace,.game-layout.has-phase-controls>.players{grid-row:3}
+@media(min-width:761px) and (max-width:1100px){.game-layout{grid-template-columns:minmax(0,1fr) 230px}}
+@media(max-width:760px){
+ .game-layout{grid-template-columns:minmax(0,1fr)}
+ .game-layout>.players{grid-column:1}
+ .game-layout.has-phase-controls>.players{grid-row:4}
+ .scoring-header{padding:10px;grid-template-columns:minmax(0,1fr) minmax(100px,26%)}
+ .scoring-header .round-scoring-board{padding-right:10px}
+ .scoring-header .final-scoring-board{padding:0 0 0 10px}
+ .scoring-header .final-scoring-list{gap:8px}
+ .scoring-header .final-scoring-list>div{padding:3px}
+}
+
+/* Keep capped map panels and the player column together as one centered layout. */
+.game-layout{width:100%;max-width:1172px;margin-inline:auto;gap:12px}
+.game-layout .player-strip{gap:12px}
+
+/* Active player is identified on the card itself, without a separate turn heading. */
+.player-summary.active-player{border-color:var(--player-color);background:linear-gradient(var(--player-active-tint),var(--player-active-tint)),#1b2b40;box-shadow:inset 0 4px 0 var(--player-color),inset 4px 0 0 var(--player-color),0 0 0 2px var(--player-border),0 0 18px var(--player-border)}
+.player-turn-marker{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;margin:1px 0 8px;padding:4px 8px;border-radius:5px;background:var(--player-color);color:#101927;font-size:11px;font-weight:800;line-height:1.2}
+.player-turn-marker::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}
+
+.board-tabs{display:flex;gap:6px;padding:6px;margin-bottom:10px;border:1px solid #34465a;border-radius:10px;background:#131e2e}
+.board-tabs [role="tab"]{flex:1;padding:10px 14px;border:1px solid transparent;background:transparent;color:#aebfd0}
+.board-tabs [aria-selected="true"]{background:#29483f;border-color:#8ddccc;color:#c8fff0}
+.board-workspace [role="tabpanel"][hidden]{display:none}
+.research-panel{border:1px solid #34465a;border-radius:12px;overflow:hidden;background:#101927}
+.research-board-scroll{overflow-x:auto;max-width:100%;scrollbar-gutter:stable}
+.research-board{display:block;width:100%;max-width:100%;height:auto;min-width:0}
+
+.technology-placeholder rect{fill:#353b83;stroke:#adb9d0;stroke-width:3}
+.technology-placeholder text{text-anchor:middle;fill:#fff;font-size:22px;font-weight:600}
+.extra-technology-image{display:block;width:100%;max-width:180px;height:auto;margin:6px auto}
+
+.remaining-boosters{padding:10px;border:1px solid #34465a;border-radius:10px;background:#131e2e}
+.remaining-boosters h2{font-size:12px;color:#bfcedd;margin:0 0 10px}
+.remaining-boosters ul{display:flex;flex-wrap:wrap;justify-content:space-evenly;gap:10px;list-style:none;margin:0;padding:0}
+.remaining-boosters li{display:flex;align-items:center;justify-content:center;min-width:0}
+.remaining-boosters img{display:block;height:132px;width:auto;max-width:52px;object-fit:contain}
+
+.central-technology{cursor:pointer;outline:none}
+.central-technology rect{fill:transparent;stroke:none}
+.central-technology:hover image,.central-technology:focus-visible image{filter:drop-shadow(0 0 4px #c8fff0)}
+.central-technology text{fill:#fff;font-size:18px}
+
+.research-technology{cursor:pointer;outline:none}
+.research-technology[aria-disabled="true"]{cursor:default}
+.technology-hit-area{fill:transparent;stroke:none}
+.research-technology:hover image,.research-technology:focus-visible image,.research-technology.selected image{filter:drop-shadow(0 0 7px #c8fff0)}
+.technology-detail-image{display:block;width:190px;max-width:100%;height:auto;margin:8px auto 14px}
+.technology-effect{font-size:14px;line-height:1.6;margin:8px 0}
+.technology-availability{font-size:12px;color:#bdcddd}
+.technology-choices{display:grid;gap:8px;margin-top:12px}
+.technology-choices>p{font-size:12px;margin:0}
+.technology-choices button{width:100%}
+
+.game-header-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-left:auto}
+@media(max-width:480px){.game-header-actions{gap:6px}.game-header-actions button{font-size:12px;padding:8px 10px}}
+
+.ships-panel{min-height:340px;border:1px solid #34465a;border-radius:12px;background:#101927}
+
+.fleet-boards{display:flex;flex-direction:column;gap:12px;padding:12px;align-items:center}
+.fleet-boards svg{display:block;width:100%;max-width:600px;height:auto;border-radius:6px}
+@media(max-width:480px){.fleet-boards{padding:6px;gap:10px}}
+
+.board-action{cursor:pointer;outline:none}
+.board-action-hit{fill:transparent;stroke:transparent;stroke-width:3}
+.board-action:hover .board-action-hit,.board-action:focus-visible .board-action-hit{fill:#ffffff18;stroke:#c8fff0}
+.board-action:hover image,.board-action:focus-visible image{filter:drop-shadow(0 0 5px #c8fff0)}
+.board-action[data-used="true"] .board-action-hit{fill:#09111db3;stroke:#687481}
+
+/* Keep initial booster selection with the player whose choice is pending. */
+.players>.booster-panel{box-sizing:border-box;width:100%;max-width:none;margin:0 0 12px;padding:10px}
+.players>.booster-panel .booster-candidates{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.players>.booster-panel .booster-choice{width:100%;min-width:0;padding:4px}
+.players>.booster-panel .booster-choice img{width:100%;height:92px;object-fit:contain}
+
+.game-layout .player-summary .resource-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.game-layout .player-assets{gap:12px}
+.game-layout .owned-booster{align-self:center}
+.owned-booster-button{display:block;padding:4px;min-width:0;line-height:0;background:transparent;border:1px solid transparent;border-radius:7px}
+.game-layout .owned-booster img{height:144px;width:56px;max-width:none;object-fit:contain}
+.owned-booster-button[data-available="true"]{border-color:#91edcc;background:#29483e55}
+.owned-booster-button:hover,.owned-booster-button:focus-visible{border-color:#c8fff0}
+.owned-booster-button[data-used="true"]>img:not(.booster-action-cover){filter:brightness(.8)}
+.owned-booster-detail{display:block;width:auto;height:220px;max-width:100%;object-fit:contain;margin:0 auto 12px}
+
+.owned-booster-button{position:relative}
+.game-layout .owned-booster .booster-action-cover{position:absolute;left:50%;top:28%;transform:translate(-50%,-50%);width:36px;height:36px;pointer-events:none;filter:none}
+
+/* Power responses stay inside the map frame, above rather than over its hexes. */
+.map-panel>.power-response{width:100%;max-width:none;margin:0;border-bottom:1px solid #617a95}
+.map-panel>.power-response .build-turn{border:0;border-radius:0;padding:10px 14px}
+.map-panel>.power-response .build-turn>p:first-child{margin-top:0}
+.map-panel>.power-response .charge-actions>button{flex:1}
+.map-panel>.power-response>.error{margin:0 10px 10px}
+
+/* Put turn controls and the selected board in one frame. */
+.board-surface{border:1px solid #2b3749;border-radius:12px;overflow:hidden;background:#101927}
+.board-surface>.phase-controls:not(:empty){padding:10px 12px;border-bottom:1px solid #34465a;background:#172334}
+.board-surface>.phase-controls:empty{display:none}
+.board-surface .map-panel{border:0;border-radius:0}
+.board-surface>.ships-panel{border:0;border-radius:0}
+.game-layout>.scoring-header{grid-row:1}
+.game-layout.has-phase-controls>.board-workspace,.game-layout.has-phase-controls>.players{grid-row:2}
+@media(max-width:760px){
+ .game-layout.has-phase-controls>.players{grid-row:3}
+ .board-surface>.phase-controls:not(:empty){padding:8px}
+}
+
+.game-history{border-top:1px solid #34465a;padding:12px;background:#131e2e}
+.game-history h2{font-size:13px;margin:0 0 10px;color:#c5d6e3}
+.game-history ol{list-style:none;margin:0;padding:0;max-height:220px;overflow:auto;overscroll-behavior:contain}
+.game-history li{display:flex;gap:10px;padding:8px 0;border-top:1px solid #26354a;font-size:12px;line-height:1.6}
+.game-history li>div{min-width:0;overflow-wrap:anywhere}
+.game-history p{margin:0}.history-round{color:#91a7bb;flex-shrink:0}.game-history details{color:#a2b5c8;font-size:11px}.game-history summary{cursor:pointer}.history-empty{color:#91a7bb;font-size:12px}
+.toast{top:50%;bottom:auto;transform:translate(-50%,-50%);text-align:center;line-height:1.6;max-width:min(560px,90vw);transition:opacity .18s ease}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+
+.history-changes{margin-top:3px;color:#a2b5c8;font-size:11px}
+.history-changes .resource-gain{color:#98dec0}.history-changes .resource-loss{color:#f2b1a4}
+
+/* One text size throughout the main action selector, on desktop and mobile. */
+.main-actions{font-size:13px;line-height:1.5}
+.main-actions summary,
+.main-actions button,
+.main-actions label,
+.main-actions select,
+.main-actions option,
+.main-actions strong,
+.main-actions .hint,
+.main-actions .main-action-option button small{font-size:inherit;line-height:inherit}
+
+.owned-technologies{margin-top:10px;padding-top:8px;border-top:1px solid var(--player-border)}
+.owned-technologies h3{font-size:11px;font-weight:500;color:#b5c7d6;margin:0 0 6px}
+.owned-technology-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.owned-technology{position:relative;display:block;padding:0;min-width:0;border:0;background:transparent;border-radius:0;line-height:0}
+.owned-technology-image{display:block;width:100%;height:auto;aspect-ratio:167/132;object-fit:contain}
+.owned-technology:hover,.owned-technology:focus-visible{background:transparent;outline:none}
+.owned-technology:hover .owned-technology-image,.owned-technology:focus-visible .owned-technology-image{filter:drop-shadow(0 0 4px #c8fff0)}
+.owned-technology[data-covered="true"] .owned-technology-image{opacity:.45;filter:grayscale(.7)}
+.covered-technology-label{position:absolute;bottom:3px;left:50%;transform:translateX(-50%);font-size:10px;line-height:1.4;padding:1px 5px;background:#101927e6;color:#d5dce4;border-radius:3px}
+.technology-action-cover{position:absolute;left:22%;top:20%;width:48%;height:auto;pointer-events:none}
+
+.action-tree-heading{display:flex;align-items:center;gap:10px;width:100%;color:#bdd0df}
+.action-tree>.action-options{width:100%}
+.action-draft{padding:10px;margin-bottom:10px;border:1px solid #769d91;border-radius:8px;background:#1b302e;font-size:12px}
+.action-draft nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.action-draft nav button{font-size:11px;max-width:100%;white-space:normal;text-align:left}
+.action-draft nav button[aria-current="step"]{border-color:#a2ebcf}
+.action-draft p{margin:8px 0;color:#bad3cb;line-height:1.5}
+.draft-buttons{display:flex;flex-wrap:wrap;gap:8px}.draft-buttons button{font-size:13px}
+.draft-buttons .primary{margin-left:auto}
+
+.startup-loading,.startup-error{padding:32px 24px;max-width:800px}
+.startup-error h1{font-size:20px}.startup-error p{font-size:14px;line-height:1.6}
+.startup-error pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;background:#311d28;color:#ffd0d5;border-radius:8px;font-size:13px}
+
+.income-instruction,.income-preview{font-size:12px;line-height:1.6;color:#b5cbd8}
+.income-panel{width:100%;box-sizing:border-box}.income-planner .income-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}.income-choice{position:relative;min-width:0;padding-left:38px}
+.income-choice[aria-pressed="true"]{background:#355e50;border-color:#a1edc9;box-shadow:inset 0 0 0 1px #83dcb3;color:#e8fff3}
+.income-order{position:absolute;left:8px;top:9px;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#b2f1d1;color:#133a2b;font-weight:800;font-size:13px}
+.income-plan-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.income-plan-actions>.primary{margin-left:auto}
+.research-picker{width:100%;min-width:0}.research-options{display:grid;grid-template-columns:repeat(auto-fill,min(100%,112px));gap:8px;padding:6px 0 10px}.research-options button{--track-color:#8293a6;box-sizing:border-box;width:100%;min-width:0;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;white-space:normal;overflow-wrap:anywhere;text-align:center;font-size:13px;padding:10px;border:1px solid var(--track-color);border-top-width:5px;background:color-mix(in srgb,var(--track-color) 20%,#142234);color:#f0f5fa}.research-options [data-research-option="terraforming"]{--track-color:#c26b52}.research-options [data-research-option="navigation"]{--track-color:#7195af}.research-options [data-research-option="artificialIntelligence"]{--track-color:#79bc48}.research-options [data-research-option="gaiaProject"]{--track-color:#c44e92}.research-options [data-research-option="economy"]{--track-color:#f69e34}.research-options [data-research-option="science"]{--track-color:#35b8e8}.research-option-name{line-height:1.4;word-break:keep-all}.research-option-level{font-size:17px;font-weight:700;white-space:nowrap}.research-options button:hover{background:color-mix(in srgb,var(--track-color) 35%,#142234)}.research-options button[aria-pressed="true"]{background:color-mix(in srgb,var(--track-color) 52%,#142234);border-color:var(--track-color);box-shadow:inset 0 0 0 2px #fff,0 0 8px color-mix(in srgb,var(--track-color) 40%,transparent)}.research-picker-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:flex-end}.research-track-choice{cursor:pointer}.research-track-choice rect{fill:#91edcc;fill-opacity:.08;stroke:#91edcc;stroke-width:4;stroke-dasharray:12 8}.research-track-choice:hover rect,.research-track-choice:focus-visible rect{fill-opacity:.2}.research-track-choice[aria-pressed="true"] rect{fill-opacity:.32;stroke:#c0ffe2;stroke-width:7;stroke-dasharray:none}
+.federation-choice{display:flex;flex-direction:column;align-items:center;gap:6px;width:130px;white-space:normal;font-size:12px;padding:8px}.federation-choice img{width:72px;height:90px;object-fit:contain}.federation-choice span{line-height:1.4}.federation-choice small{opacity:.8}
+.room-lobby{max-width:600px;margin:32px auto;padding:24px;background:#15283b;border:1px solid #47617b;border-radius:14px;box-sizing:border-box}.room-lobby h1{font-size:24px}.room-lobby h2{font-size:17px}.room-lobby label{display:flex;flex-direction:column;gap:6px;min-width:0;margin:12px 0}.room-lobby input{box-sizing:border-box;width:100%;min-width:0;padding:10px;border:1px solid #58728b;border-radius:7px;background:#0c1c2b;color:#eef5ff;font:inherit}.room-lobby section{margin:20px 0;padding-top:8px;border-top:1px solid #40516a}.room-settings{display:flex;gap:16px}.room-settings label{flex:1}.room-lobby li{padding:10px}.online-bar{display:flex;align-items:center;flex-wrap:wrap;gap:12px;max-width:1360px;margin:0 auto;padding:10px 16px;box-sizing:border-box;background:#182b42}.online-bar button{margin-left:auto}.online-error{max-width:1328px;margin:8px auto;padding:10px;color:#ffd4c8;background:#492a2a}.player-nickname{color:#e6f4ff}@media(max-width:640px){.room-lobby{margin:12px;padding:16px}.online-bar{font-size:12px;gap:8px}}
+.player-last-action{margin:8px 0 0;padding:6px 8px;border-left:3px solid var(--player-color);background:#0b172680;color:#d6e6f2;font-size:11px;line-height:1.5;overflow-wrap:anywhere}.resource-values b[data-feedback-active],.player-vp[data-feedback-active]{position:relative;color:#d5ffe7;text-shadow:0 0 8px #98dec070}.resource-values b[data-feedback-delta]::after,.player-vp[data-feedback-delta]::after{content:attr(data-feedback-delta);position:absolute;z-index:2;left:50%;top:100%;transform:translateX(-50%);color:#a5e9c6;font-size:11px;font-weight:600;line-height:14px;pointer-events:none;white-space:nowrap;text-shadow:none}.resource-values b[data-feedback-delta^="-"]::after,.player-vp[data-feedback-delta^="-"]::after{color:#f4aaa9}.player-summary[data-feedback-active]{outline:2px solid #c4f6e0;outline-offset:2px}.hex[data-feedback-active]{stroke:#ffe89b;stroke-width:5px;fill:#ffe89b33}.power-zone b[data-feedback-active]{color:#eadbff;text-shadow:0 0 8px #c4a6f280}.power-zone .brainstone[data-feedback-active]{text-shadow:0 0 8px #f6aad8}[data-research-player][data-feedback-active]{filter:drop-shadow(0 0 12px #fff)}
+.room-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;background:#0c1c2b;border-radius:10px;margin-top:20px}.room-tabs button{border-color:transparent;background:transparent;color:#a9bfd0}.room-tabs button[aria-selected="true"]{background:#29483e;border-color:#80bda4;color:#e3fff1}.room-lobby [role="tabpanel"]{margin-top:12px;border-top:0;padding-top:0}.room-lobby .room-solo{flex-direction:row;align-items:center;gap:9px;font-size:13px;line-height:1.5}.room-lobby .room-solo input{width:18px;height:18px;flex-shrink:0;margin:0}
+/* The viewport owns vertical scrolling. Reserve it even for short lobby tabs
+   and block horizontal page scrolling, rather than only clipping its paint.
+   Board-local horizontal scrollers remain usable. */
+html{overflow-x:hidden;overflow-y:scroll;overscroll-behavior-x:none;scrollbar-gutter:stable}
+body{overflow-x:clip;overscroll-behavior-x:none;min-width:0;width:100%}
+/* Bound all screens, including the account wrapper. Clipping here prevents
+   offscreen descendants/focus targets from creating root horizontal overflow. */
+#root{display:flow-root;width:100%;min-width:0;max-width:100%;min-height:100vh;overflow-x:clip}
+.account-content{width:100%;min-width:0;max-width:100%;overflow-x:clip}
+.research-board-scroll{overscroll-behavior-x:contain}
+.room-lobby select{width:100%;min-width:0;max-width:100%}
+.room-lobby li{overflow-wrap:anywhere}
+
+/* Natural action panel height with explicit board scroll anchoring. */
+.play-screen{overflow-anchor:none}.stable-controls-content{display:flow-root;min-width:0}.stable-controls-content>.round-panel{margin-bottom:0}.stable-controls-content>.power-response{width:100%;margin:0}.stable-controls-content>.power-response .build-turn{border:0;border-radius:0;padding:0}.stable-controls-content>.power-response .build-turn>p:first-child{margin-top:0}.stable-controls-content>.power-response .charge-actions>button{flex:1}
+
+.technology-research-result{font-size:13px;line-height:1.5;color:#b6e8d4;padding:8px;background:#20382f;border-radius:6px}.technology-choices .main-action-option button{background:#29483e;border-color:#91cdb2;text-align:center;font-weight:700}
+/* Fade only: do not retain a filtered compositing layer for the entire game
+   after entry. Touch scrolling follows the page vertically; pinch zoom stays available. */
+.game-entrance{animation:game-enter .9s ease-out;touch-action:pan-y pinch-zoom}
+@keyframes game-enter{from{opacity:.15}to{opacity:1}}
+.end-turn-button{min-width:110px;text-align:center!important}@media(prefers-reduced-motion:reduce){.game-entrance{animation:none}}
+
+/* Cards follow the actual board edge, independently of tabs and action menus. */
+.game-layout.has-phase-controls>.players{margin-top:var(--board-player-offset,0px)}
+@media(max-width:760px){.game-layout.has-phase-controls>.players{margin-top:0}}
+
+/* Consistent, unboxed resource typography on every viewport. */
+.game-layout .player-summary .resource-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:10px;row-gap:6px;align-items:start;align-self:flex-start}
+.game-layout .player-summary .resource{display:flex;flex-direction:column;align-items:center;min-width:0;gap:4px;background:transparent;border:0;box-shadow:none}
+.game-layout .player-summary .resource-label{display:flex;align-items:center;justify-content:center;gap:4px;font-size:11px;font-weight:500;line-height:16px;white-space:nowrap;color:#b9c9d8}
+.game-layout .player-summary .resource-label svg{width:12px;height:12px}
+.game-layout .player-summary .resource-values{display:flex;align-items:baseline;justify-content:center;gap:5px;padding:0 0 14px;line-height:24px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.game-layout .player-summary .resource-values b{display:inline-block;position:relative;font-size:21px;font-weight:650;line-height:24px;letter-spacing:-.4px}
+.game-layout .player-summary .resource-values small{font-size:11px;line-height:16px;font-weight:500;color:#8abda8}
+.game-layout .player-summary .resource-values b[data-feedback-active]{color:#d5ffe7}
+
+.player-summary .player-vp{display:inline-flex;align-items:baseline;gap:4px;flex-shrink:0;margin-left:auto;color:#ffe3a0;font-variant-numeric:tabular-nums;line-height:1}
+.player-summary .player-vp b{font-size:24px;font-weight:750;letter-spacing:-.5px}
+.player-summary .player-vp small{font-size:10px;font-weight:600;color:#c9b989;letter-spacing:.3px}
+
+.player-summary .player-name{padding-top:4px;padding-left:5px}
+
+.owned-technology-image[data-feedback-active]{filter:brightness(1.35) drop-shadow(0 0 5px #ffe3a0);transform-origin:center}
+
+/* Top dashboard: player order reads left-to-right, then down; board spans below. */
+.game-layout{grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:start}
+.game-layout.has-phase-controls>.players{grid-column:1;grid-row:1;margin-top:0}
+.game-layout>.scoring-header{grid-column:2;grid-row:1;max-width:none;padding:10px;grid-template-columns:minmax(0,3fr) minmax(80px,1fr)}
+.game-layout.has-phase-controls>.board-workspace{grid-column:1/-1;grid-row:2;width:100%;max-width:none;justify-self:stretch}
+.game-layout .player-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:0;align-items:start}
+.game-layout .player-summary .resource-grid{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:4px;row-gap:4px}
+.game-layout .player-assets{gap:6px;align-items:flex-start;margin-top:8px}
+.game-layout .owned-booster{align-self:flex-start}
+.game-layout .owned-booster img{height:84px;width:33px}
+.game-layout .owned-booster .booster-action-cover{width:25px;height:25px}
+.game-layout .player-summary .resource-values b{font-size:19px}
+.game-layout .player-summary .resource-label{font-size:10px;gap:3px}
+.game-layout .player-summary .resource-label svg{width:10px;height:10px}
+.game-layout .player-summary .resource-values{gap:3px}
+.game-layout .player-summary .resource-values small{font-size:10px}
+.game-layout .scoring-header .round-scoring-board{padding-right:8px}
+.game-layout .scoring-header .final-scoring-board{padding-left:8px}
+.game-layout .scoring-header .scoring-board h2{font-size:11px;margin-bottom:6px}
+.game-layout .scoring-header .final-scoring-list{gap:6px}
+.game-layout .scoring-header .final-scoring-list>div{padding:2px}
+.game-layout .scoring-header .final-scoring-list img{max-height:88px}
+@media(max-width:1050px){
+ .game-layout{grid-template-columns:minmax(0,1fr)}
+ .game-layout>.scoring-header{grid-column:1;grid-row:2;max-width:600px}
+ .game-layout.has-phase-controls>.board-workspace{grid-column:1;grid-row:3}
+}
+@media(max-width:600px){
+ .game-layout .player-strip{grid-template-columns:minmax(0,1fr)}
+}
+
+.game-layout .board-surface .map-panel{max-width:none}
+
+/* Turn badges sit on the border and never participate in card sizing. */
+.game-layout .player-summary{position:relative}
+.game-layout .player-strip{align-items:stretch}
+.game-layout .player-turn-marker{position:absolute;top:-8px;right:12px;margin:0;padding:2px 7px;font-size:10px;line-height:12px;z-index:1}
+
+/* Compact cards: bowl names and counts share one line. */
+.game-layout .player-summary{padding:11px 9px 8px}
+.game-layout .player-assets{margin-top:5px}
+.game-layout .player-summary .resource{gap:2px}
+.game-layout .owned-booster img{height:64px;width:26px}
+.game-layout .owned-booster .booster-action-cover{width:22px;height:22px}
+.game-layout .power-zones{gap:4px;margin-top:4px}
+.game-layout .power-zone{display:flex;align-items:center;justify-content:center;gap:5px;min-height:30px;padding:4px 3px;border-radius:6px}
+.game-layout .power-zone>span:first-child{display:inline;min-height:0;font-size:10px;line-height:16px;color:#bcc7d9}
+.game-layout .power-zone b{font-size:16px;line-height:20px}
+.game-layout .power-zone.gaia-zone{margin-left:2px}
+.game-layout .power-zone .brainstone{margin-left:0;font-size:12px}
+.game-layout .income-note,.game-layout .power-income{margin:4px 0;line-height:1.4}
+.game-layout .player-last-action{margin-top:5px;padding:4px 6px;line-height:1.4}
+
+.available-gaiaformers{display:flex;align-items:center;gap:8px;min-height:32px;margin-top:3px}
+.available-gaiaformers>span{font-size:10px;color:#b9c9d8}
+.gaiaformer-supply-icons{display:flex;align-items:center;gap:3px;min-height:30px}
+.gaiaformer-supply-icons>span,.gaiaformer-supply-icons svg{display:block}
+.gaiaformer-supply-icons small{font-size:12px;color:#8fa4b8}
+
+.game-layout .power-zone .brainstone{display:inline-block;width:20px;height:20px;flex-shrink:0;vertical-align:middle;text-shadow:none}
+.power-zone .brainstone[data-feedback-active]{filter:drop-shadow(0 0 5px #e0b1ff);text-shadow:none}
+
+.technology-group{margin-top:6px;min-width:0}
+.technology-group-label{display:block;font-size:10px;line-height:14px;min-height:14px;white-space:nowrap;color:#a6b7c9;margin-bottom:6px}
+.technology-group .owned-technology-grid{display:flex;flex-wrap:wrap;gap:5px;align-items:flex-start}
+.technology-group .owned-technology{flex:0 0 48px;width:48px}
+.technology-group-stack .owned-technology-grid{display:grid;grid-template-columns:repeat(auto-fill,22px);gap:0;padding:0 26px 0 0;row-gap:14px;isolation:isolate}
+.technology-group-stack .owned-technology{width:48px;transition:transform .18s ease;transform-origin:bottom center}
+.technology-group-stack .owned-technology:hover,.technology-group-stack .owned-technology:focus-visible{transform:translateY(-10px);z-index:2}
+.technology-group-stack .owned-technology:focus-visible{outline:2px solid #c8fff0;outline-offset:2px}
+.technology-group-stack .covered-technology-label{font-size:8px;padding:0 2px}
+@media(prefers-reduced-motion:reduce){.technology-group-stack .owned-technology{transition:none}}
+
+.test-state-lab{max-width:1172px;margin:16px auto;padding:12px;border:1px solid #34465a;border-radius:10px;background:#131e2e;font-size:12px}
+.test-state-lab h1{font-size:16px;margin:0 0 8px}.test-state-lab a{color:#9bded4}.test-state-controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.test-state-controls select{max-width:100%;padding:8px}.test-state-controls input{max-width:240px}.test-state-lab li{margin-bottom:12px}.test-state-lab li p{margin:4px 0;color:#a6b7c9}
+
+.technology-pile{position:relative;flex:0 0 48px;width:48px;min-height:38px;isolation:isolate}
+.technology-pile.has-covered-tile{margin-top:9px}
+.technology-pile .owned-technology{width:48px;transition:transform .18s ease}
+.technology-pile .owned-technology-image{width:48px;height:38px;aspect-ratio:auto;object-fit:fill}
+.technology-pile .owned-technology[data-covered="true"] .owned-technology-image{opacity:1;filter:none}
+.technology-pile:hover,.technology-pile:focus-within{z-index:5}
+.technology-pile .owned-technology:hover,.technology-pile .owned-technology:focus-visible{transform:translateY(-12px);z-index:3}
+.technology-pile .covered-technology-label{display:none}
+@media(prefers-reduced-motion:reduce){.technology-pile .owned-technology{transition:none}}
+
+/* Advanced tile sits inside the base tile, leaving an interactive rim on all sides. */
+.technology-pile.has-covered-tile{margin-top:0;width:54px;flex-basis:54px;min-height:44px}
+.technology-pile.has-covered-tile>.owned-technology[data-covered="true"]{position:relative;left:0;top:0;width:54px;height:44px;z-index:0}
+.technology-pile.has-covered-tile>.owned-technology[data-covered="false"]{position:absolute;left:5px;top:5px;width:44px;height:34px;z-index:1}
+.technology-pile.has-covered-tile>.owned-technology>.owned-technology-image{width:100%;height:100%}
+
+.technology-group-stack .owned-technology-grid{grid-template-columns:repeat(auto-fill,32px);padding-right:24px}
+
+.owned-federations{display:flex;align-items:center;gap:8px;margin-top:4px;min-width:0}
+.owned-federations>span{font-size:10px;color:#b9c9d8;flex-shrink:0}
+.owned-federation-list{display:flex;flex-wrap:wrap;gap:6px}
+.owned-federation-token{display:flex;flex-direction:column;align-items:center;width:36px;gap:1px}
+.owned-federation-token img{display:block;width:36px;height:36px;object-fit:contain}
+.owned-federation-token[data-green="false"][data-face-art="false"] img{filter:grayscale(1);opacity:.8}
+
+.owned-technologies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:10px;row-gap:8px;align-items:start}
+.owned-technologies>h3{grid-column:1/-1;margin-bottom:0}
+.owned-technologies>.technology-group{margin-top:0;min-width:0}
+
+/* Four seats share the full board width on desktop. */
+main.play-screen{max-width:1488px}
+.game-layout{max-width:1440px;grid-template-columns:minmax(0,1fr);gap:10px}
+.game-layout.has-phase-controls>.players{grid-column:1;grid-row:1;width:100%}
+.game-layout .player-strip{grid-template-columns:repeat(var(--player-count,4),minmax(0,1fr));gap:8px}
+.game-layout>.scoring-header{grid-column:1;grid-row:2;max-width:none;width:100%;grid-template-columns:minmax(0,3fr) minmax(120px,1fr);padding:8px}
+.game-layout .round-scoring-list{max-width:380px;max-height:190px}
+.game-layout .scoring-header .final-scoring-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.game-layout .scoring-header .final-scoring-list img{max-height:90px}
+.game-layout.has-phase-controls>.board-workspace{grid-column:1;grid-row:3;max-width:none;width:100%}
+.game-layout .board{max-width:none;height:78vh;height:78dvh;max-height:900px}
+.game-layout .player-summary{padding:10px 8px 7px}
+.game-layout .player-name{gap:5px;font-size:11px;padding-left:3px;padding-top:2px}
+.game-layout .player-vp b{font-size:22px}
+.game-layout .player-assets{margin-top:4px;gap:5px}
+.game-layout .power-zone{min-height:27px;padding:3px 2px;gap:4px}
+.game-layout .owned-technologies{margin-top:7px;padding-top:6px;gap:6px 8px}
+.game-layout .owned-technology-image{max-width:100%}
+@media(max-width:1100px){
+ .game-layout .player-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ .game-layout .player-strip{grid-template-columns:minmax(0,1fr)}
+ .game-layout .board{height:58vh;height:58dvh;max-height:600px}
+ .game-layout .scoring-header .final-scoring-list{grid-template-columns:minmax(0,1fr)}
+}
+
+/* Compact reference panels make room for directly usable action artwork. */
+.remaining-boosters{padding:6px 8px;margin-top:6px;border-radius:8px}
+.remaining-boosters h2{font-size:10px;margin-bottom:5px}
+.remaining-boosters ul{justify-content:center;gap:14px}
+.remaining-boosters img{height:64px;max-width:26px}
+.game-layout>.scoring-header{padding:5px 8px;grid-template-columns:minmax(0,3fr) minmax(100px,1fr)}
+.game-layout .round-scoring-list{max-width:280px;max-height:140px}
+.game-layout .scoring-header .scoring-board h2{font-size:10px;line-height:14px;margin-bottom:3px}
+.game-layout .scoring-header .final-scoring-list img{max-height:64px}
+.quick-board-actions{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:center;gap:10px 16px;padding:9px 10px;border-bottom:1px solid #34465a;background:#131e2e}
+.quick-action-group{min-width:0;max-width:100%}
+.quick-action-group h3{font-size:10px;color:#b9c9d8;font-weight:500;margin:0 0 4px}
+.quick-action-group>div{display:flex;flex-wrap:wrap;gap:3px}
+.quick-action-crop{display:block;width:50px;height:74px;overflow:hidden;border-radius:5px}
+.quick-action-crop .board-action:focus-visible{outline:none}
+@media(max-width:600px){.quick-board-actions{gap:8px;justify-content:flex-start}.quick-action-crop{width:44px;height:66px}.game-layout .scoring-header .final-scoring-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.game-layout>.top-reference-row{grid-column:1;grid-row:2;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;min-width:0;align-items:start}
+.game-layout>.top-reference-row.has-quick-actions{grid-template-columns:minmax(0,1fr) 400px}
+.top-reference-row>.scoring-header{width:100%;max-width:none;padding:7px 8px;grid-template-columns:minmax(0,3fr) minmax(80px,1fr);border-radius:10px}
+.top-reference-row>.quick-board-actions{border:1px solid #34465a;border-radius:10px;box-shadow:0 4px 16px #00000018;justify-content:flex-start}
+.game-layout .top-reference-row .final-scoring-list{grid-template-columns:minmax(0,1fr)}
+@media(max-width:1000px){.game-layout>.top-reference-row.has-quick-actions{grid-template-columns:minmax(0,1fr)}.game-layout .top-reference-row .final-scoring-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.game-layout>.top-reference-row{align-items:stretch}
+.top-reference-row>.quick-board-actions{display:grid;grid-template-columns:minmax(0,1fr);align-content:center;gap:6px;padding:8px}
+.quick-public-actions>div{justify-content:center}
+.quick-public-actions h3{text-align:center}
+.quick-fleet-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px;min-width:0}
+.quick-fleet-grid .quick-action-group h3{text-align:center}
+.quick-fleet-grid .quick-action-group>div{justify-content:center;flex-wrap:nowrap}
+.quick-fleet-grid .quick-action-crop{min-width:0;flex:0 1 50px}
+.quick-federation-token{position:relative;flex:0 0 38px;width:38px;align-self:center}
+.quick-federation-token svg{display:block;width:100%;height:auto;overflow:visible}
+.quick-token-count{position:absolute;right:-2px;bottom:0;font-size:10px;line-height:14px;color:#fff;background:#131e2ee8;border-radius:6px;padding:0 3px;pointer-events:none}
+.quick-fleet-grid .quick-action-group>.quick-artifact-list{margin-top:5px;gap:5px;flex-wrap:wrap}
+.quick-artifact-list>svg{display:block;flex:0 1 40px;width:40px;min-width:0;height:30px;overflow:visible}
+.quick-federation-supply{border-top:1px solid #34465a;padding-top:6px}
+.quick-federation-supply h3{text-align:center}
+.quick-federation-supply>div{justify-content:center;gap:8px;align-items:center}
+.quick-reserved-federation{display:flex;flex-direction:column;align-items:center;border-left:1px solid #34465a;padding-left:8px}
+.quick-reserved-federation img{width:30px;height:36px;object-fit:contain}
+.quick-reserved-federation span{font-size:9px;line-height:13px;color:#b9c9d8}
+.game-layout .top-reference-row .final-scoring-list{height:100%;align-content:center;gap:8px}
+.game-layout .top-reference-row .final-scoring-list>div{display:flex;align-items:center;justify-content:center;padding:5px}
+.game-layout .top-reference-row .final-scoring-list img{max-height:125px}
+.game-layout .top-reference-row .round-scoring-list{max-width:460px;max-height:284px}
+@media(max-width:600px){.quick-fleet-grid{gap:8px}.quick-fleet-grid .quick-action-crop{flex-basis:44px}.game-layout .top-reference-row .final-scoring-list img{max-height:80px}}
+
+/* Remaining boosters sit between scoring and shared actions. */
+.game-layout>.top-reference-row.has-remaining-boosters{grid-template-columns:minmax(0,1fr) 144px}
+.game-layout>.top-reference-row.has-remaining-boosters.has-quick-actions{grid-template-columns:minmax(0,1fr) 144px 400px}
+.top-reference-row>.remaining-boosters{margin:0;padding:8px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.top-reference-row>.remaining-boosters h2{text-align:center;margin-bottom:10px}
+.top-reference-row>.remaining-boosters ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 6px;align-content:center}
+.top-reference-row>.remaining-boosters img{height:100px;max-width:100%;width:auto}
+.remaining-boosters .booster-choice{width:100%;min-width:0;min-height:0;padding:0;border:0;border-radius:3px;background:transparent;gap:0}
+.remaining-boosters .booster-choice:enabled:hover,.remaining-boosters .booster-choice:focus-visible{background:transparent;filter:drop-shadow(0 0 4px #91edcc);outline:2px solid #91edcc;outline-offset:3px}
+.remaining-boosters .booster-choice:disabled{opacity:1;cursor:default;filter:none;outline:none}
+@media(max-width:1000px){
+ .game-layout>.top-reference-row.has-remaining-boosters,.game-layout>.top-reference-row.has-remaining-boosters.has-quick-actions{grid-template-columns:minmax(0,1fr) 144px}
+ .top-reference-row.has-remaining-boosters>.quick-board-actions{grid-column:1/-1}
+}
+@media(max-width:600px){
+ .game-layout>.top-reference-row.has-remaining-boosters,.game-layout>.top-reference-row.has-remaining-boosters.has-quick-actions{grid-template-columns:minmax(0,1fr)}
+ .top-reference-row>.remaining-boosters ul{display:flex;gap:12px}
+ .top-reference-row>.remaining-boosters img{height:80px;max-width:32px}
+}
+
+/* A compact objective column beside round scoring; keep its two tiles stacked
+   so mobile rules never squeeze both into one narrow row. */
+@media(max-width:760px){
+ .game-layout>.top-reference-row.has-remaining-boosters,
+ .game-layout>.top-reference-row.has-remaining-boosters.has-quick-actions{grid-template-columns:minmax(0,1fr)}
+ .top-reference-row>.scoring-header{grid-template-columns:minmax(0,1fr) clamp(104px,28vw,124px)}
+ .game-layout .scoring-header .final-scoring-board{border-left:1px solid #34465a;border-top:0;padding:0 0 0 8px;margin-top:0}
+ .game-layout .top-reference-row .final-scoring-list{grid-template-columns:minmax(0,1fr);height:auto;gap:6px}
+ .game-layout .top-reference-row .final-scoring-list>div{padding:2px}
+ .game-layout .top-reference-row .final-scoring-list button{width:100%;max-width:112px}
+ .game-layout .top-reference-row .final-scoring-list img{width:100%;height:auto;max-height:74px}
+ .game-layout .top-reference-row .round-scoring-list{max-height:200px}
+}
+
+.player-piece-supplies{display:flex;flex-wrap:wrap;align-items:center;gap:3px 12px;margin-top:3px}
+.player-piece-supplies .available-gaiaformers{margin-top:0}
+.available-shuttles{display:flex;align-items:center;gap:8px;min-height:32px}
+.available-shuttles>span{font-size:10px;color:#b9c9d8}
+
+/* Each pair of technology categories shares its heading and tile rows. */
+.owned-technologies>.technology-group{display:grid;grid-template-rows:subgrid;grid-row:span 2;row-gap:6px;align-self:stretch;align-content:start}
+.owned-technologies .technology-group-label{margin:0;align-self:start}
+.owned-technologies .owned-technology-grid{align-content:start;align-self:start;min-height:44px}
+.technology-group-income .owned-technology-grid{display:grid;grid-template-columns:repeat(auto-fill,28px);gap:10px 0;padding:0 26px 0 0;isolation:isolate}
+.technology-group-income .technology-pile{width:54px;min-height:44px}
+
+.free-action-quantity{display:flex;align-items:center;justify-content:center;gap:10px}
+.free-action-quantity button{min-width:32px;padding:3px 8px;text-align:center;line-height:22px}
+.free-action-quantity output{min-width:24px;text-align:center;font-size:13px;font-variant-numeric:tabular-nums}
+
+/* Covers align to printed action artwork, not the PNG's transparent canvas. */
+.booster-artwork{position:relative;display:block}
+.owned-booster-button[data-used="true"] .booster-artwork>img{filter:brightness(.8)}
+.game-layout .owned-booster .booster-action-cover{left:19%;top:18%;width:62%;height:19%;transform:none}
+.technology-action-cover{left:26%;top:22%;width:46%;height:53%}
+.owned-technology[data-advanced="true"] .technology-action-cover{left:14%;top:12%;width:56%;height:63%}
+
+/* Keep hit areas fixed: the advanced button owns the center, the base owns the exposed rim. */
+.technology-pile.has-covered-tile>.owned-technology{transform:none;transition:none}
+.technology-pile.has-covered-tile>.owned-technology>.owned-technology-image{pointer-events:none;transition:transform .18s ease,filter .18s ease}
+.technology-pile.has-covered-tile>.owned-technology:hover>.owned-technology-image,
+.technology-pile.has-covered-tile>.owned-technology:focus-visible>.owned-technology-image{filter:brightness(1.12) drop-shadow(0 0 4px #c8fff0)}
+/* Lift the pair together so the advanced tile keeps covering the same center area. */
+.technology-pile.has-covered-tile:hover>.owned-technology>.owned-technology-image,
+.technology-pile.has-covered-tile:focus-within>.owned-technology>.owned-technology-image,
+.technology-pile.has-covered-tile:hover>.owned-technology>.technology-action-cover,
+.technology-pile.has-covered-tile:focus-within>.owned-technology>.technology-action-cover{transform:translateY(-10px)}
+@media(prefers-reduced-motion:reduce){.technology-pile.has-covered-tile>.owned-technology>.owned-technology-image{transition:none}}
+/* AI control is outside the game state and board action panel. */
+.ai-room-status { display:flex; flex-wrap:wrap; align-items:center; gap:.65rem; max-width:1600px; margin:.6rem auto; padding:.6rem 1rem; }
+.ai-room-status > span { color:var(--muted, #a8b3c6); font-size:.85rem; }
+.ai-room-status p { flex-basis:100%; margin:0; }
+
+/* Reserve the same compact status row for every card, even before passing. */
+.player-round-order{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:20px;margin:3px 3px 0;font-size:10px;line-height:16px;color:#a6b7c9;font-variant-numeric:tabular-nums}
+.player-pass-order{white-space:nowrap;color:#f4dfab;font-weight:650}
+
+/* Two compact seats per mobile row; retain every resource, bowl and supply. */
+@media(max-width:600px){
+ .game-layout .player-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 6px}
+ .game-layout .player-summary{padding:9px 6px 6px}
+ .game-layout .player-name{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:4px;padding:3px 0 0;align-items:center;font-size:11px;line-height:14px}
+ .game-layout .player-badge{width:18px;height:18px;font-size:10px}
+ .game-layout .player-vp{gap:2px}
+ .game-layout .player-vp b{font-size:18px}
+ .game-layout .player-vp small{font-size:8px}
+ .game-layout .player-turn-marker{right:6px;font-size:9px;padding:2px 5px}
+ .game-layout .player-round-order{margin:3px 0 0;gap:3px;min-height:18px;font-size:9px;flex-wrap:wrap}
+ .game-layout .player-assets{margin-top:4px;gap:4px}
+ .game-layout .player-summary .resource-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 4px}
+ .game-layout .player-summary .resource{gap:0}
+ .game-layout .player-summary .resource-label{font-size:10px;line-height:13px;gap:2px}
+ .game-layout .player-summary .resource-values{gap:3px;line-height:20px;padding-bottom:10px}
+ .game-layout .player-summary .resource-values b{font-size:16px;line-height:20px}
+ .game-layout .player-summary .resource-values small{font-size:9px;line-height:12px}
+ .game-layout .owned-booster-button{padding:2px}
+ .game-layout .owned-booster img{width:22px;height:54px}
+ .game-layout .power-zones{grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:3px}
+ .game-layout .power-zone{position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:11px 16px auto;min-height:31px;gap:0;padding:2px 1px;justify-items:center;border-radius:5px}
+ .game-layout .power-zone>span:first-child{grid-column:1/-1;font-size:8px;line-height:11px;white-space:nowrap}
+ .game-layout .power-zone b{grid-row:2;grid-column:1/-1;font-size:13px;line-height:16px}
+ .game-layout .power-zone.gaia-zone{margin-left:0}
+ /* Keep the readable stone inside its bowl, below the centered count.
+    The shared grid row stretches the other bowls to the same height. */
+ .game-layout .power-zone .brainstone{position:static;grid-row:3;grid-column:1;width:18px;height:18px;justify-self:center;filter:drop-shadow(0 0 2px #f6aad8)}
+ .game-layout .player-piece-supplies{gap:2px 6px}
+ .game-layout .available-gaiaformers,.game-layout .available-shuttles{min-height:24px;min-width:0;gap:4px}
+ .game-layout .gaiaformer-supply-icons{gap:2px;min-height:24px;min-width:0;flex-wrap:wrap}
+ .game-layout .gaiaformer-supply-icons svg{width:22px;height:22px}
+ .game-layout .owned-federations{gap:4px}
+ .game-layout .owned-federation-list{gap:4px}
+ .game-layout .owned-federation-token,.game-layout .owned-federation-token img{width:28px;height:28px}
+ .game-layout .player-last-action{font-size:10px;padding:3px 4px}
+ .game-layout .owned-technologies{gap:5px 4px;margin-top:5px;padding-top:5px}
+ .game-layout .owned-technologies h3{font-size:11px;margin-bottom:2px}
+ .game-layout .technology-group-label{font-size:9px}
+}
+
+/* Account controls stay within the same viewport width as the game. */
+.account-bar{display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap;max-width:1600px;margin:0 auto;padding:10px 16px;box-sizing:border-box}
+.account-bar>strong{min-width:0;overflow-wrap:anywhere}.account-bar nav{display:flex;flex-wrap:wrap;gap:8px;min-width:0;max-width:100%}.account-bar button{font-size:12px;padding:6px 10px}
+.account-panel{box-sizing:border-box;width:min(460px,calc(100% - 32px));margin:40px auto;padding:24px;background:#142031;border:1px solid #344457;border-radius:12px}
+.account-panel h1{font-size:22px}.account-panel form,.account-panel label{display:grid;gap:10px}.account-panel form{gap:18px}.account-panel input{box-sizing:border-box;min-width:0;width:100%;padding:10px}.account-panel p{font-size:13px;line-height:1.6}
+.account-error{max-width:900px;margin:12px auto;padding:0 16px;color:#ffb0a2}.account-admin{width:min(720px,calc(100% - 32px))}.account-admin ul{list-style:none;padding:0}.account-admin li{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #344457}.account-admin li div{display:flex;gap:8px;flex-wrap:wrap}.account-secret{margin-top:20px;padding:16px;border:1px solid #7ca1c6;border-radius:8px}.account-secret input{margin-top:10px}
+
+.faction-auction-screen{width:100%;max-width:1488px;min-width:0;padding-top:8px}
+.faction-auction-screen>.game-layout{width:100%;max-width:none;min-width:0;margin-inline:0}
+.faction-auction-screen>.board-tabs,.faction-auction-screen>.board-surface{width:100%;min-width:0}
+.faction-auction-screen .auction-reference-layout{display:block;margin-bottom:12px}
+.faction-auction-screen .auction-candidate-cards{display:block;margin-bottom:12px}
+.candidate-card-note{font-size:10px;color:#a8bdcf;margin:4px 3px}
+.candidate-research{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px;font-size:10px;margin-top:8px;color:#b6cbdc}
+.candidate-research span{display:flex;justify-content:space-between;gap:4px}.candidate-research b{color:#eef4ff}
+.faction-auction-screen h1{font-size:18px;margin:0}.faction-auction-screen .status-bar{gap:12px;flex-wrap:wrap}
+.auction-seats{list-style:none;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(var(--player-count,4),minmax(0,1fr));gap:8px}
+.auction-seats li{min-width:0;padding:12px;border:1px solid #34465a;border-radius:10px;background:#131e2e;display:grid;gap:6px;overflow-wrap:anywhere}
+.auction-seats li[aria-current]{background:#284b43;border-color:#9be4c9;box-shadow:inset 0 3px #9be4c9}.auction-seats span{font-size:12px;color:#b6cbdc}
+.auction-controls{padding:16px;border:1px solid #34465a;border-radius:10px;background:#142538;margin-bottom:12px}.auction-controls p{font-size:13px;line-height:1.6}
+.auction-controls form{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.auction-controls label{display:grid;gap:6px;font-size:13px}.auction-controls input{width:140px;max-width:100%;padding:9px;border:1px solid #59718b;border-radius:6px}.auction-note{color:#a8bdcf}
+.faction-auction-screen .board{max-width:none}.player-bidding-score{font-size:10px;color:#c5b7d9;padding:2px 3px;line-height:16px}
+@media(max-width:1100px){.auction-seats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.auction-seats{grid-template-columns:repeat(2,minmax(0,1fr))}.faction-auction-screen{padding-inline:12px}.auction-controls{padding:12px}}
+
+/* The existing card is the hit target; no second faction selector. */
+.candidate-card-select{position:absolute;inset:0;width:100%;height:100%;z-index:1;border:0;border-radius:inherit;padding:0;background:transparent}
+.candidate-card-select:hover,.candidate-card-select:disabled{background:transparent}
+.candidate-card-select:enabled:hover{box-shadow:inset 0 0 0 2px var(--player-color);background:color-mix(in srgb,var(--player-color) 8%,transparent)}
+.candidate-card-select:focus-visible{outline:3px solid var(--player-color);outline-offset:2px}
+.candidate-selection-status{font-size:11px;line-height:16px;margin:0 3px 4px;color:var(--player-color)}
+.player-summary[data-candidate-chosen="true"]{opacity:.7}

@@ -1,0 +1,21 @@
+/** Controlled v1/v2 search experiment; same initial weights, setup, opponents and budget. */
+import {readFileSync,mkdirSync,writeFileSync,existsSync} from 'node:fs';
+import {join,resolve} from 'node:path';
+import {runArena} from '../server/ai-arena.ts';
+import {learningProfile,defaultLearning} from '../server/learning-loop.ts';
+import {loadValueModel} from '../server/value-client.ts';
+import {formatBatchProgress} from '../server/self-play-progress.ts';
+const [source,candidate,outArg,iterationsArg='16',concurrencyArg='2']=process.argv.slice(2);
+if(!source||!candidate||!outArg)throw new Error('<기존 학습 경로> <v2 초기 모델> <새 출력 경로> [iterations=16] [concurrency=2]');
+const out=resolve(outArg),iterations=Number(iterationsArg),concurrency=Number(concurrencyArg);
+const fixed=JSON.parse(readFileSync(join(source,'fixed-setup.json'),'utf8')),cp=JSON.parse(readFileSync(join(source,'checkpoint.json'),'utf8'));
+const incumbent=cp.models[0],old=loadValueModel(incumbent),fresh=loadValueModel(candidate);
+if(old.strategyVersion!=='expert-strategy-v1'||fresh.strategyVersion!=='expert-strategy-v2'||old.weightsSha!==fresh.weightsSha)throw new Error('같은 초기 가중치의 v1/v2 모델이 필요합니다.');
+if(!Number.isInteger(iterations)||iterations<1||iterations>512||!Number.isInteger(concurrency)||concurrency<1||concurrency>8)throw new Error('잘못된 예산');
+if(existsSync(out))throw new Error('새 출력 경로를 사용하세요.');mkdirSync(out,{recursive:true});
+process.env.GAIA_AI_DEVICE=process.env.GAIA_AI_DEVICE??'cpu';
+const profile=(version:string)=>learningProfile({...defaultLearning,encoderVersion:old.encoderVersion,strategyVersion:loadValueModel(version).strategyVersion,iterations,depth:4,branching:6,maxCandidates:40,timeoutMs:15000},version);
+const report=await runArena({fixedSetup:fixed,candidate:profile(candidate),incumbent:profile(incumbent),seeds:[fixed.seed],mode:fixed.initialState.map.rulesMode,players:fixed.initialState.players.length,concurrency,seed:'planning-v2-controlled-01',out:join(out,'arena')},p=>console.log(formatBatchProgress(p)));
+writeFileSync(join(out,'comparison.json'),JSON.stringify({sameWeights:true,weightsSha:old.weightsSha,scope:'single-fixed-setup-four-seat-diagnostic',report},null,2)+'\n');
+console.log(JSON.stringify({completed:report.completed,failed:report.failed,meanVP:report.meanVP,opponentMeanVP:report.opponentMeanVP,jointWinRate:report.jointWinRate}));
+if(report.failed)process.exitCode=1;

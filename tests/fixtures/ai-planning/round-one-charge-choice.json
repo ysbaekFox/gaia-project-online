@@ -1,0 +1,116 @@
+{
+  "iterations": 8,
+  "nodes": 8,
+  "depth": 2,
+  "budgetLimited": true,
+  "valueVersion": "final-vp-estimate-v1",
+  "encoderVersion": "strategic-vector-v1",
+  "datasetVersion": null,
+  "roots": [
+    {
+      "playerId": "p4",
+      "selected": {
+        "type": "RESOLVE_POWER",
+        "playerId": "p4",
+        "turn": 0,
+        "revision": 1,
+        "accept": false
+      },
+      "temperature": 1,
+      "randomCandidates": [],
+      "visits": [
+        {
+          "action": {
+            "type": "RESOLVE_POWER",
+            "playerId": "p4",
+            "turn": 0,
+            "revision": 1,
+            "accept": true,
+            "option": 0
+          },
+          "visits": 5,
+          "mean": [
+            0.42065344450626724,
+            0.3728181067017663,
+            0.35197361435200075,
+            0.3797839715787881
+          ],
+          "prior": 0.6209201494261278,
+          "policyWeight": 4.620920149426128,
+          "guidance": {
+            "score": 2.25,
+            "reasons": {
+              "state": 0.25,
+              "charge": 2,
+              "race": 0,
+              "completedEffect": 0,
+              "resourceUse": 0,
+              "constructionOpportunity": 0,
+              "artifactRace": 0
+            },
+            "opening": "institute"
+          },
+          "probability": 0.6601314499180183
+        },
+        {
+          "action": {
+            "type": "RESOLVE_POWER",
+            "playerId": "p4",
+            "turn": 0,
+            "revision": 1,
+            "accept": false
+          },
+          "visits": 3,
+          "mean": [
+            0.4223674754218121,
+            0.37680171798547796,
+            0.350110263156249,
+            0.3747651451852542
+          ],
+          "prior": 0.3790798505738721,
+          "policyWeight": 2.379079850573872,
+          "guidance": {
+            "score": 0,
+            "reasons": {
+              "state": 0,
+              "race": 0,
+              "completedEffect": 0,
+              "resourceUse": 0,
+              "constructionOpportunity": 0,
+              "artifactRace": 0
+            },
+            "opening": "institute"
+          },
+          "probability": 0.3398685500819817
+        }
+      ]
+    }
+  ],
+  "retrieval": {
+    "status": "disabled",
+    "received": 0,
+    "accepted": 0,
+    "rejectedActions": 0,
+    "priorApplications": 0,
+    "valueApplications": 0,
+    "recordIds": []
+  },
+  "strategyVersion": "expert-strategy-v11",
+  "policyTargetVersion": "search-evidence-prior-v1",
+  "potentialVersion": "planning-liquidation-potential-v2",
+  "exploration": {
+    "settings": {
+      "version": "self-play-exploration-v1",
+      "candidateFraction": 0.25,
+      "earlyTemperature": 1,
+      "lateTemperature": 0.25,
+      "coolingRound": 4
+    },
+    "seed": "9a5193f6:p4:17:1:9"
+  },
+  "omittedActionTypes": [],
+  "continuationRequests": 61,
+  "ownActionContinuations": 7,
+  "completedActionDepth": 1,
+  "filteredTokenPurchases": 12
+}

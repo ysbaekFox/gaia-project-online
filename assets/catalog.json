@@ -1,0 +1,1752 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "previousPath": "assets/advcond_shuttle.png",
+      "path": "advanced_technology_conditions/lost_fleet/explore_three_ships.png",
+      "category": "advanced_technology_conditions",
+      "edition": "lost_fleet",
+      "width": 316,
+      "height": 85,
+      "sha256": "cf53a7ea882280966fe88a50438838b342f8a91d139d6a71b759cc5cbe5095f8"
+    },
+    {
+      "previousPath": "assets/advcond_vp.png",
+      "path": "advanced_technology_conditions/lost_fleet/reach_25_vp.png",
+      "category": "advanced_technology_conditions",
+      "edition": "lost_fleet",
+      "width": 316,
+      "height": 85,
+      "sha256": "1c86ee88713564534f1b14d881d6c2296916491b6077fc0fac6e6e5afab3fe77"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_3k.png",
+      "path": "advanced_technology_tiles/base/action_knowledge.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "228cd3bb112e2df58539b244d1a3660424ed3ce69f32c3f1ab41ae754c29a9e5"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_3o.png",
+      "path": "advanced_technology_tiles/base/action_ore.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "2d2e61ab1848eb7a957e0425c89784652e308f5cd70a1aee8a3507d6f0fbe8d2"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_1q5c.png",
+      "path": "advanced_technology_tiles/base/action_qic_credits.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "921f22f337c6a6c732b4e7c995be133d840cbf727633291aeda86530a8e6aaa9"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_mineb.png",
+      "path": "advanced_technology_tiles/base/build_mine.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "b1ea04992662d05f3d7be3eb1ffe67d7650cf1ebba02158175cf72a0636fa449"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_tradeb.png",
+      "path": "advanced_technology_tiles/base/build_trading_station.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "f61861da7d8befc9747801ad41c3bf4176bb3338dd5eeb2c8a7d791d28e58e00"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_fed.png",
+      "path": "advanced_technology_tiles/base/federation_tokens.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "deab903ce3ac843cdc3b6f36ca24a8fd2d36285807b2ab88671e7e4eebda573a"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_gaia.png",
+      "path": "advanced_technology_tiles/base/gaia_planets.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "93c472b1500c0bf56d8af2579eae3cbc66aba3e128ed000cf0288e716e42b9b9"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_mine.png",
+      "path": "advanced_technology_tiles/base/mines.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "e71f3dff80076d6f44247cac898302304ca9f344a5a4d75e03724335fa61ed69"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_sectoro.png",
+      "path": "advanced_technology_tiles/base/ore_per_sector.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "ff76a2d9460b8d4cd15defefd21dfd69f2def9ffe9d8497eca62bc69601dd60e"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_fedpass.png",
+      "path": "advanced_technology_tiles/base/pass_federation_tokens.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "a9720baca54c323c17e5ffeec8bb9fc7c297055cabdff6a261e9b5edbc2e7a7b"
+    },
+    {
+      "previousPath": "assets/advanced_technology_tiles/base/pass_planet_types.png",
+      "path": "advanced_technology_tiles/base/pass_planet_types.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "5a77d1b38fee7cee5b257dd297186d816b2a3b71a6266d0ec44eb468d6f1a37f"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_labpass.png",
+      "path": "advanced_technology_tiles/base/pass_research_labs.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "04ff0bdc8f35453c781cc56f1a3d1da1e6f1434efeb0dbfb84535683eceede65"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_adv.png",
+      "path": "advanced_technology_tiles/base/research_progress.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "3a2636057256c3df76018bbc336f96d381b171cc0babc202dfe8fcc0d9979a4f"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_sector.png",
+      "path": "advanced_technology_tiles/base/sectors.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "5f13acc71850412a54ce69eea0a4284d096599ba6799ef59af807107469fd476"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_trade.png",
+      "path": "advanced_technology_tiles/base/trading_stations.png",
+      "category": "advanced_technology_tiles",
+      "edition": "base",
+      "width": 167,
+      "height": 132,
+      "sha256": "718fda2c8db37d5ecbaeee853d0053107d3e3c544d48a445e032ce5eb47076b7"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_deep.png",
+      "path": "advanced_technology_tiles/lost_fleet/deep_space_sectors.png",
+      "category": "advanced_technology_tiles",
+      "edition": "lost_fleet",
+      "width": 167,
+      "height": 132,
+      "sha256": "68782217df493b73ca4e4771ba9eb56a5c3ea3d30494ae206b7b1a837dae4776"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_asteroidpass.png",
+      "path": "advanced_technology_tiles/lost_fleet/pass_asteroids.png",
+      "category": "advanced_technology_tiles",
+      "edition": "lost_fleet",
+      "width": 167,
+      "height": 132,
+      "sha256": "994c1966802615ae87808f1547351c81dcfc6570b6133d5518d6b4a5268132fc"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_deeppass.png",
+      "path": "advanced_technology_tiles/lost_fleet/pass_deep_space_sectors.png",
+      "category": "advanced_technology_tiles",
+      "edition": "lost_fleet",
+      "width": 167,
+      "height": 132,
+      "sha256": "154ad329d6e19510acc47c86f4386fcba828a9b56f0c2fc4314317080fea81fc"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_planetpass_lostfleet.png",
+      "path": "advanced_technology_tiles/lost_fleet/pass_planet_types.png",
+      "category": "advanced_technology_tiles",
+      "edition": "lost_fleet",
+      "width": 167,
+      "height": 132,
+      "sha256": "74b1f4f9ccb4c69a7025daa05ea3d3398fa2a7d5e1654b689b02c5fdae1275e5"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_big.png",
+      "path": "advanced_technology_tiles/lost_fleet/planetary_institutes_academies.png",
+      "category": "advanced_technology_tiles",
+      "edition": "lost_fleet",
+      "width": 167,
+      "height": 132,
+      "sha256": "0ca441a42c32073882b747f8cf6f64e3b9be561891b2ebbf8b166cde3f186f0e"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_qaction.png",
+      "path": "advanced_technology_tiles/lost_fleet/qic_action.png",
+      "category": "advanced_technology_tiles",
+      "edition": "lost_fleet",
+      "width": 167,
+      "height": 132,
+      "sha256": "6c2e21289d1c9431b67aca6e642fe5d48d3ebbfe2e46b6ad6a1beef7d7c9b018"
+    },
+    {
+      "previousPath": "assets/advanced_tech_tiles/adv_terra.png",
+      "path": "advanced_technology_tiles/lost_fleet/terraforming_steps.png",
+      "category": "advanced_technology_tiles",
+      "edition": "lost_fleet",
+      "width": 167,
+      "height": 132,
+      "sha256": "1aa25c91e41d3f3ab9b815af871e2efa4909d758dec916b2fb3769ade6c047e7"
+    },
+    {
+      "previousPath": "assets/federation_tokens/base/credits.png",
+      "path": "archive/federation_tokens/base/credits.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "01860e709b154472e38062aba24ace6c9bc0d43cb9ccb179f638b1b7715df1f1"
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/used/FEDgle_used.png",
+      "path": "archive/federation_tokens/base/gleens_alternate_back.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "79b84b60b1d0f827292f00a239ec05795ba22620773a9633c3a15b183eafd57e",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/used/gleens_federation_back.png",
+        "federation-tokens-v3/used/FEDgle_used.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/original/FEDgle.png",
+      "path": "archive/federation_tokens/base/gleens_alternate_front.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "797551546776f02309118753f7ce0ae1fa57b8b3549c97f9b1deaf976eae91df",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/original/FEDgle.png",
+        "federation-tokens-v3/original/gleens_federation_front.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation_tokens/base/knowledge.png",
+      "path": "archive/federation_tokens/base/knowledge.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "b08ed29056567cdd020c325b70afa943e3dfbe6092526cd70cc1ffd53086153f"
+    },
+    {
+      "previousPath": "assets/federation_tokens/base/ore.png",
+      "path": "archive/federation_tokens/base/ore.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "ca843a03c1983d3743f0d1f5636d434af6731ab2f675798f35bef5f71bd6c18e"
+    },
+    {
+      "previousPath": "assets/federation_tokens/base/power_tokens.png",
+      "path": "archive/federation_tokens/base/power_tokens.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "55ba4e8337277e53b3b7788d88cbc172157652e4008a1d8a73f8f4ccf2404625"
+    },
+    {
+      "previousPath": "assets/federation_tokens/base/qic.png",
+      "path": "archive/federation_tokens/base/qic.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "de04a00ea74632caacd7005febfd61f1d90aa1384af2872f62135f9a440cbb4a"
+    },
+    {
+      "previousPath": "assets/federation_tokens/base/victory_points.png",
+      "path": "archive/federation_tokens/base/victory_points.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "36a15a371e88ec9777609ee16c31bf47fd4153f6a1f593fbdedce17e3ac0e6fc"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_asteroid.png",
+      "path": "artifacts/lost_fleet/asteroid_mine.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "bc7bb96ef76b3e3f6b0bf3654192f89c70bdb0a7f85f6ea1837af576f5148037"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_3c3o.png",
+      "path": "artifacts/lost_fleet/credits_3_ore_3.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "e785e624386ed6d04658f491764f168aa5ad8fef8aef3484634cae19401ac279"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_5c2o.png",
+      "path": "artifacts/lost_fleet/credits_5_ore_2.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "52bb1ef632d2f3496d61bf4dca62baa4483f69eb5d6f8bd240100e753cd55f8c"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_deep.png",
+      "path": "artifacts/lost_fleet/deep_space_sectors.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "0f83bac1034373745e813ba3055eb26994c7b49192d29d42e6e4cae1758593b5"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_gaia.png",
+      "path": "artifacts/lost_fleet/gaia_project_research.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "b579e12c04acb6a118f77fd95d796271ee2cdd8738717fd1a20c8742667a2b81"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_1k1o.png",
+      "path": "artifacts/lost_fleet/income_knowledge_ore.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "21e3d61e49d789c62e8fd62ac166b611624b4289fed1ea5f2748626ec6418203"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_pwt.png",
+      "path": "artifacts/lost_fleet/income_power_tokens_area_iii.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "2854816e291b93571dc0bae905de53574e7282af2baf259bbb1fd39e0719f8d2"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_3k1q.png",
+      "path": "artifacts/lost_fleet/knowledge_qic.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "d9eedd98addd648363e1867b350027f4f9a326a8f497615b403adee0d42fd069"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_planet.png",
+      "path": "artifacts/lost_fleet/planet_types.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "318aa8f5bef039901447169ca93a3e9a3898ef09a70f4e250816569682ae6749"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_proto.png",
+      "path": "artifacts/lost_fleet/protoplanet_mine.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "feebad4477edcd440e6b9e2e2976bb14f97913ebd99f40cec518db4bc1f9ec33"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_fed.png",
+      "path": "artifacts/lost_fleet/rescore_federation_token.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "b0ea90c708800d9aa6a4d5c23aff29515a7aa36af70d7e0a8dad2b534ee9b879"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_track.png",
+      "path": "artifacts/lost_fleet/research_tracks_level_three.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "f42feaec9d2a6401d83029df23e75c0776cdd377e4c0ce01d8e5a372d6f0793d"
+    },
+    {
+      "previousPath": "assets/artifacts/artifact_sci.png",
+      "path": "artifacts/lost_fleet/science_research.png",
+      "category": "artifacts",
+      "edition": "lost_fleet",
+      "width": 344,
+      "height": 265,
+      "sha256": "84f13a248121a94974e35268836f5f1ce5d549406e2097e4690d4db60ba280a7"
+    },
+    {
+      "previousPath": "assets/research_board.png",
+      "path": "boards/base/research_board.jpg",
+      "category": "boards",
+      "edition": "base",
+      "width": 1838,
+      "height": 1972,
+      "sha256": "a20d41c02ff04b7d33c99d662641b2d988cbcb3b29a8d7a7fe7c1c2c540df0a0"
+    },
+    {
+      "previousPath": "assets/lostfleet_overlay.png",
+      "path": "boards/lost_fleet/colonization_overlay.png",
+      "category": "boards",
+      "edition": "lost_fleet",
+      "width": 1016,
+      "height": 416,
+      "sha256": "724ac77e6ccad3ddb0a97472f2f2a325034e1e6b69bea9d9300f27c1e95b056d"
+    },
+    {
+      "previousPath": "assets/economy_overlay_a.png",
+      "path": "boards/lost_fleet/economy_overlay_a.png",
+      "category": "boards",
+      "edition": "lost_fleet",
+      "width": 212,
+      "height": 349,
+      "sha256": "a806bc98926d5f3ba0712966817677232af7751763d9a1d800ea3ce1c1d0bb0a"
+    },
+    {
+      "previousPath": "assets/economy_overlay.png",
+      "path": "boards/lost_fleet/economy_overlay_b.png",
+      "category": "boards",
+      "edition": "lost_fleet",
+      "width": 212,
+      "height": 349,
+      "sha256": "6cffe8a725bd19223966882100d2f01747ae93aaac8355a378e72ffcfd3244dc"
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/original/FEDcre.png",
+      "path": "federation_tokens/base/credits.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "01860e709b154472e38062aba24ace6c9bc0d43cb9ccb179f638b1b7715df1f1",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/original/FEDcre.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/used/FEDcre_used.png",
+      "path": "federation_tokens/base/credits_back.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "b3917fe04e13d9ab41a26a35f154ad8e072c5ea07930eb8cbd88200cd629d0bd",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/used/FEDcre_used.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/original/gleens_federation_front.png",
+      "path": "federation_tokens/base/gleens.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "797551546776f02309118753f7ce0ae1fa57b8b3549c97f9b1deaf976eae91df"
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/used/gleens_federation_back.png",
+      "path": "federation_tokens/base/gleens_back.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "79b84b60b1d0f827292f00a239ec05795ba22620773a9633c3a15b183eafd57e"
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/original/FEDknw.png",
+      "path": "federation_tokens/base/knowledge.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "b08ed29056567cdd020c325b70afa943e3dfbe6092526cd70cc1ffd53086153f",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/original/FEDknw.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/used/FEDknw_used.png",
+      "path": "federation_tokens/base/knowledge_back.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "200c17357af219054e9b2305c7e036bac2f456af93e19cb6703e6725c85d496d",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/used/FEDknw_used.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/original/FEDore.png",
+      "path": "federation_tokens/base/ore.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "ca843a03c1983d3743f0d1f5636d434af6731ab2f675798f35bef5f71bd6c18e",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/original/FEDore.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/used/FEDore_used.png",
+      "path": "federation_tokens/base/ore_back.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "628e400372ed203cb74c8d6d93b3729df1278c075facb5add289812f369047b0",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/used/FEDore_used.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/original/FEDpwt.png",
+      "path": "federation_tokens/base/power_tokens.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "55ba4e8337277e53b3b7788d88cbc172157652e4008a1d8a73f8f4ccf2404625",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/original/FEDpwt.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/used/FEDpwt_used.png",
+      "path": "federation_tokens/base/power_tokens_back.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "b8dc392bbad14e6a7a83626bea5261c5dc30a867850dbccfe4cfb3c869849daa",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/used/FEDpwt_used.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/original/FEDqic.png",
+      "path": "federation_tokens/base/qic.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "de04a00ea74632caacd7005febfd61f1d90aa1384af2872f62135f9a440cbb4a",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/original/FEDqic.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/used/FEDqic_used.png",
+      "path": "federation_tokens/base/qic_back.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "9231e3a207fca68036f6d8c3b60f30e07327b54892463c5ad0799564f1043aab",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/used/FEDqic_used.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/original/FEDvps.png",
+      "path": "federation_tokens/base/victory_points.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "36a15a371e88ec9777609ee16c31bf47fd4153f6a1f593fbdedce17e3ac0e6fc"
+    },
+    {
+      "previousPath": "assets/federation-tokens-v3/used/FEDvps_used.png",
+      "path": "federation_tokens/base/victory_points_back.png",
+      "category": "federation_tokens",
+      "edition": "base",
+      "width": 173,
+      "height": 212,
+      "sha256": "36a15a371e88ec9777609ee16c31bf47fd4153f6a1f593fbdedce17e3ac0e6fc",
+      "duplicatePreviousPaths": [
+        "federation-tokens-v3/original/FEDvps.png",
+        "federation-tokens-v3/used/FEDvps_used.png"
+      ]
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/front/credits.png",
+      "path": "federation_tokens/lost_fleet/credits.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 644,
+      "height": 859,
+      "sha256": "06ad256cbecc3859575d8a748292309a3c32ee0c226eca131f24a990fc9e5f48",
+      "replacedArtwork": {
+        "previousPath": "assets/ships_federal_tokens/shipfed_c.png",
+        "path": "federation_tokens/lost_fleet/credits.png",
+        "category": "federation_tokens",
+        "edition": "lost_fleet",
+        "width": 173,
+        "height": 212,
+        "sha256": "f4dc0e2ccf73036d76eeb926583732a1aba8c9d39a6765399eb664ae25b0776b"
+      }
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/back/credits.png",
+      "path": "federation_tokens/lost_fleet/credits_back.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 643,
+      "height": 859,
+      "sha256": "c9dd78db1a5010100f32114d264222cc1f85f1d81899f9d1d70f4ee9e6221e47"
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/front/knowledge.png",
+      "path": "federation_tokens/lost_fleet/knowledge.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 617,
+      "height": 822,
+      "sha256": "e8cfe73dd5aee6f5a46c8136e8910bd44a1ce669bb55982ee4c41c95514e82d4",
+      "replacedArtwork": {
+        "previousPath": "assets/ships_federal_tokens/shipfed_k.png",
+        "path": "federation_tokens/lost_fleet/knowledge.png",
+        "category": "federation_tokens",
+        "edition": "lost_fleet",
+        "width": 172,
+        "height": 212,
+        "sha256": "3820216bb676068a04aa6a44a92f90a1432ca5a1fcbfe3e6fb8f7c91daf71d0e"
+      }
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/back/knowledge.png",
+      "path": "federation_tokens/lost_fleet/knowledge_back.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 617,
+      "height": 822,
+      "sha256": "65eb2850365a67f4f2c5368e9b5462294c56f637c62ea14fedb5887e9c4f6869"
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/front/mine_terraforming.png",
+      "path": "federation_tokens/lost_fleet/mine_terraforming.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 664,
+      "height": 868,
+      "sha256": "82a5893cc9fd4bd6a70c3ee6cda88ad356d78e8684be6bfeb3df4fa4254de6b2",
+      "replacedArtwork": {
+        "previousPath": "assets/ships_federal_tokens/shipfed_terra.png",
+        "path": "federation_tokens/lost_fleet/mine_terraforming.png",
+        "category": "federation_tokens",
+        "edition": "lost_fleet",
+        "width": 173,
+        "height": 212,
+        "sha256": "7a0148d8dbcb96b98bb3e4c8b74934c1837ee0f48d7ad24e69dd47fe928cb82a"
+      }
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/back/mine_terraforming.png",
+      "path": "federation_tokens/lost_fleet/mine_terraforming_back.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 664,
+      "height": 868,
+      "sha256": "df3f4b01abed447395a1dda0b156bbf485937bc9893bf243b8306705b830c5fc"
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/front/mine_unlimited_range.png",
+      "path": "federation_tokens/lost_fleet/mine_unlimited_range.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 646,
+      "height": 861,
+      "sha256": "42064ed1e173d1e3e89c6a51b2375638ad418a6470ec788acc06f2bf1d500353",
+      "replacedArtwork": {
+        "previousPath": "assets/ships_federal_tokens/shipfed_range.png",
+        "path": "federation_tokens/lost_fleet/mine_unlimited_range.png",
+        "category": "federation_tokens",
+        "edition": "lost_fleet",
+        "width": 173,
+        "height": 212,
+        "sha256": "af2fc84de0fadf9f5583e27848503be22301646294b12221a2ee80fbd1238d6d"
+      }
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/back/mine_unlimited_range.png",
+      "path": "federation_tokens/lost_fleet/mine_unlimited_range_back.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 644,
+      "height": 861,
+      "sha256": "d1bee92b515299c393ec45c350d7d477e02c98a50b2613440e6855069de7726b"
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/front/ore_qic.png",
+      "path": "federation_tokens/lost_fleet/ore_qic.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 649,
+      "height": 846,
+      "sha256": "3bfbf1b147e8e4a03f83e55ba7af2fc49b1298d04f5df3c8ecfd88ae78c58097",
+      "replacedArtwork": {
+        "previousPath": "assets/ships_federal_tokens/shipfed_oq.png",
+        "path": "federation_tokens/lost_fleet/ore_qic.png",
+        "category": "federation_tokens",
+        "edition": "lost_fleet",
+        "width": 173,
+        "height": 212,
+        "sha256": "48b9f30ad199a6ac41f0c4fe4fee9f9ab74992471f23d6aff4c4e467ef3fee9a"
+      }
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/back/ore_qic.png",
+      "path": "federation_tokens/lost_fleet/ore_qic_back.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 650,
+      "height": 848,
+      "sha256": "571f236d82facd01039ce985b2a7f9ce1260d82f12a4b7fee9155d5578a14e69"
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/front/power_tokens_area_iii.png",
+      "path": "federation_tokens/lost_fleet/power_tokens_area_iii.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 650,
+      "height": 875,
+      "sha256": "65f54a9fd4947162ac25b84ec74fe68d7510a6ef4e6b9e6c653122d0d2a78d43",
+      "replacedArtwork": {
+        "previousPath": "assets/ships_federal_tokens/shipfed_pwt.png",
+        "path": "federation_tokens/lost_fleet/power_tokens_area_iii.png",
+        "category": "federation_tokens",
+        "edition": "lost_fleet",
+        "width": 173,
+        "height": 212,
+        "sha256": "6e2e974e557c86c3ebb3a006c9701d39359da7b118559e9dc3dfa011d65f1bff"
+      }
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/back/power_tokens_area_iii.png",
+      "path": "federation_tokens/lost_fleet/power_tokens_area_iii_back.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 651,
+      "height": 876,
+      "sha256": "758c2c82972858b6fc2e647026e70e0dddf832dc4435e13145f537298126be22"
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/front/technology_tile.png",
+      "path": "federation_tokens/lost_fleet/technology_tile.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 630,
+      "height": 863,
+      "sha256": "fdc4c0f4f832a780f3c20604f01363d89a752e4554ddf2fe095c5ea023b7e51c",
+      "replacedArtwork": {
+        "previousPath": "assets/ships_federal_tokens/shipfed_tech.png",
+        "path": "federation_tokens/lost_fleet/technology_tile.png",
+        "category": "federation_tokens",
+        "edition": "lost_fleet",
+        "width": 172,
+        "height": 212,
+        "sha256": "5b01e7b4dcec88661381762e8692d1c1d21c822fa328a3f73bb081a976b345e2"
+      }
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/back/technology_tile.png",
+      "path": "federation_tokens/lost_fleet/technology_tile_back.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 629,
+      "height": 864,
+      "sha256": "f47a928b1496a8ca3ee8dab91f212b235b3003f969480c290a0b9d7f2be7ca50"
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/front/victory_points.png",
+      "path": "federation_tokens/lost_fleet/victory_points.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 649,
+      "height": 852,
+      "sha256": "1bc26b266164e5d63d4e3bb5ba921c53cd53d1e0dd423e19d5abefb59ed1d7f9",
+      "replacedArtwork": {
+        "previousPath": "assets/ships_federal_tokens/shipfed_vp.png",
+        "path": "federation_tokens/lost_fleet/victory_points.png",
+        "category": "federation_tokens",
+        "edition": "lost_fleet",
+        "width": 173,
+        "height": 212,
+        "sha256": "7e29d641f4ac581403265d06f0725928a6a4cb739bf76c463a52093805720393"
+      }
+    },
+    {
+      "previousPath": "assets/federation_tokens/lost_fleet/back/victory_points.png",
+      "path": "federation_tokens/lost_fleet/victory_points_back.png",
+      "category": "federation_tokens",
+      "edition": "lost_fleet",
+      "width": 654,
+      "height": 852,
+      "sha256": "04225783d4d34a188156d3112fcda13d555a5116190782480c1c3c4c8c7d5376"
+    },
+    {
+      "previousPath": "assets/final_scoring_tiles/base/final_planet.png",
+      "path": "final_scoring_tiles/base/final_planet.png",
+      "category": "final_scoring_tiles",
+      "edition": "base",
+      "width": 203,
+      "height": 134,
+      "sha256": "7f6fbd43843008b00fbf8990e6a8cf4178d020e86fadf688e8568d543e21d295"
+    },
+    {
+      "previousPath": "assets/final_missions/final_gaia.png",
+      "path": "final_scoring_tiles/base/gaia_planets.png",
+      "category": "final_scoring_tiles",
+      "edition": "base",
+      "width": 203,
+      "height": 134,
+      "sha256": "ad1178c4f7e252adc14616d8e2c5c0b18db5de2d12c49de7eb4d7acbe4f57167"
+    },
+    {
+      "previousPath": "assets/final_missions/final_satellite.png",
+      "path": "final_scoring_tiles/base/satellites.png",
+      "category": "final_scoring_tiles",
+      "edition": "base",
+      "width": 203,
+      "height": 134,
+      "sha256": "78ae44317ab9d3cfd337aae7307db8b19a1eb5963032c0ed6e8155cb9507c3da"
+    },
+    {
+      "previousPath": "assets/final_missions/final_sector.png",
+      "path": "final_scoring_tiles/base/sectors.png",
+      "category": "final_scoring_tiles",
+      "edition": "base",
+      "width": 203,
+      "height": 134,
+      "sha256": "db1000fb41deb0db4e0cda5787ecd7a9b2915fa67427dc32046be9c313831fcf"
+    },
+    {
+      "previousPath": "assets/final_missions/final_building.png",
+      "path": "final_scoring_tiles/base/structures.png",
+      "category": "final_scoring_tiles",
+      "edition": "base",
+      "width": 203,
+      "height": 134,
+      "sha256": "0cf52bd80f971395eaa8c8d215f0f6f993354537bd9d9a2a8cee4cc91ba89719"
+    },
+    {
+      "previousPath": "assets/final_missions/final_fed.png",
+      "path": "final_scoring_tiles/base/structures_in_federations.png",
+      "category": "final_scoring_tiles",
+      "edition": "base",
+      "width": 203,
+      "height": 134,
+      "sha256": "69c1fc8e24c79574b764268abf6d0fef8a19efdae168277d855fbe07b092af58"
+    },
+    {
+      "previousPath": "assets/final_missions/final_asteroid.png",
+      "path": "final_scoring_tiles/lost_fleet/asteroids.png",
+      "category": "final_scoring_tiles",
+      "edition": "lost_fleet",
+      "width": 203,
+      "height": 134,
+      "sha256": "bc34d83eb48edf1681c349ef00104e93dee1222499de687e1cc6311405f65b13"
+    },
+    {
+      "previousPath": "assets/final_missions/final_deep.png",
+      "path": "final_scoring_tiles/lost_fleet/deep_space_sectors.png",
+      "category": "final_scoring_tiles",
+      "edition": "lost_fleet",
+      "width": 203,
+      "height": 134,
+      "sha256": "007ffd85892a72051e3b35cc05d25f5a020ae651458bbd17766547d999fcb7e4"
+    },
+    {
+      "previousPath": "assets/final_scoring_tiles/lost_fleet/final_planet_lostfleet.png",
+      "path": "final_scoring_tiles/lost_fleet/final_planet_lostfleet.png",
+      "category": "final_scoring_tiles",
+      "edition": "lost_fleet",
+      "width": 203,
+      "height": 134,
+      "sha256": "1ca319211cabdfd7a71f6b0f583011eb33c3ec57675c988ce46691d7697bb8df"
+    },
+    {
+      "previousPath": "assets/final_missions/final_planet_lostfleet.png",
+      "path": "final_scoring_tiles/lost_fleet/planet_types.png",
+      "category": "final_scoring_tiles",
+      "edition": "lost_fleet",
+      "width": 203,
+      "height": 134,
+      "sha256": "1ca319211cabdfd7a71f6b0f583011eb33c3ec57675c988ce46691d7697bb8df"
+    },
+    {
+      "previousPath": "assets/final_missions/final_distance.png",
+      "path": "final_scoring_tiles/lost_fleet/planetary_institute_academy_distance.png",
+      "category": "final_scoring_tiles",
+      "edition": "lost_fleet",
+      "width": 203,
+      "height": 134,
+      "sha256": "12fb655a742025f3120153ce4e0a0807f1cefe1fa5fe408c13805afac9d05a90"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_range.png",
+      "path": "round_boosters/base/action_range.png",
+      "category": "round_boosters",
+      "edition": "base",
+      "width": 102,
+      "height": 298,
+      "sha256": "30de7fa990e6bbc2b48025d6cf08e3fae2e804b7b5e2b16b807ec9cb407cf2cd"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_terra.png",
+      "path": "round_boosters/base/action_terraforming.png",
+      "category": "round_boosters",
+      "edition": "base",
+      "width": 102,
+      "height": 298,
+      "sha256": "65644e071fa4633ab7c0a73973d281b588ee701540bee6ac7efe3a143efdf576"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_q.png",
+      "path": "round_boosters/base/income_credits_qic.png",
+      "category": "round_boosters",
+      "edition": "base",
+      "width": 102,
+      "height": 298,
+      "sha256": "f8d81c460dcb716a3d1067710c8ee248f67d92c562be00b05504bccaeb0204d5"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_1o1k.png",
+      "path": "round_boosters/base/income_ore_knowledge.png",
+      "category": "round_boosters",
+      "edition": "base",
+      "width": 102,
+      "height": 298,
+      "sha256": "1d6bbd2fd9d0eed21fc20b90d9c429d54ee375753dfd233bef3bc733b0b181f7"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_pwt.png",
+      "path": "round_boosters/base/income_power_tokens_ore.png",
+      "category": "round_boosters",
+      "edition": "base",
+      "width": 102,
+      "height": 298,
+      "sha256": "88e8d90ddbf4619a4e0ec4ce20047cba80823fbb12fc90074cc0cb61ec3e6d13"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_gaia.png",
+      "path": "round_boosters/base/pass_gaia_planets.png",
+      "category": "round_boosters",
+      "edition": "base",
+      "width": 102,
+      "height": 298,
+      "sha256": "a8d22a4c69b44cd90d2a473e7fe41d12c8b4ddb6872bd461d73b8c671678838c"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_m.png",
+      "path": "round_boosters/base/pass_mines.png",
+      "category": "round_boosters",
+      "edition": "base",
+      "width": 102,
+      "height": 298,
+      "sha256": "d68d1eb7d96f3091f1836457ef3e5426ec728348b82be8164163e2dbd0ee0a5e"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_big.png",
+      "path": "round_boosters/base/pass_planetary_institutes_academies.png",
+      "category": "round_boosters",
+      "edition": "base",
+      "width": 102,
+      "height": 298,
+      "sha256": "9be6c90657980cb2a77001cdf31278d7ad323a5329ae881480f2c696c71431a5"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_rl.png",
+      "path": "round_boosters/base/pass_research_labs.png",
+      "category": "round_boosters",
+      "edition": "base",
+      "width": 102,
+      "height": 298,
+      "sha256": "499258daeb9d645484a6e0580c7681b3bd45bd11098884d95c1f429e0c80dcc1"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_ts.png",
+      "path": "round_boosters/base/pass_trading_stations.png",
+      "category": "round_boosters",
+      "edition": "base",
+      "width": 102,
+      "height": 298,
+      "sha256": "7bd6ed3dd183c6455a182a5d1275e3fa0ac09b28cec81dd9869fa0bbf6c3b274"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_instant.png",
+      "path": "round_boosters/lost_fleet/action_gaia_transformation.png",
+      "category": "round_boosters",
+      "edition": "lost_fleet",
+      "width": 102,
+      "height": 298,
+      "sha256": "dd973b3cb726bc77cbcaad594054aaefd0af8028a8eb2d06f414372f4f7e2e06"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_deep.png",
+      "path": "round_boosters/lost_fleet/pass_deep_space_sectors.png",
+      "category": "round_boosters",
+      "edition": "lost_fleet",
+      "width": 102,
+      "height": 298,
+      "sha256": "01a1640f8d91141923fffd905dad298cd77cdb377eb301e54f72e7b5ad7fc587"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_former.png",
+      "path": "round_boosters/lost_fleet/pass_gaiaformers.png",
+      "category": "round_boosters",
+      "edition": "lost_fleet",
+      "width": 102,
+      "height": 298,
+      "sha256": "c2f8a23fe4d586ba1c5b6d9c68d9a3d711a0f6c303668e10cd644c4dc95c68ed"
+    },
+    {
+      "previousPath": "assets/bonus_tiles/booster_planet.png",
+      "path": "round_boosters/lost_fleet/pass_planet_types.png",
+      "category": "round_boosters",
+      "edition": "lost_fleet",
+      "width": 102,
+      "height": 298,
+      "sha256": "2cd6ce49fbca23d31b18b1cc2aaa73a14dafd893e6680963f803b65201a86b0e"
+    },
+    {
+      "previousPath": "assets/round_missions/round_fed5.png",
+      "path": "round_scoring_tiles/base/federation_5vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "base",
+      "width": 177,
+      "height": 202,
+      "sha256": "859585f8f0d43b983fad2e46e2b8fedb1a96ed5dbff3a14f3ca3022f63c54f72"
+    },
+    {
+      "previousPath": "assets/round_missions/round_gaia3.png",
+      "path": "round_scoring_tiles/base/gaia_mine_3vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "base",
+      "width": 177,
+      "height": 202,
+      "sha256": "6e06b5a375de0b86428d917661a78bc0de6fe5a687cfe2845eb9131b3fd87d60"
+    },
+    {
+      "previousPath": "assets/round_missions/round_gaia4.png",
+      "path": "round_scoring_tiles/base/gaia_mine_4vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "base",
+      "width": 177,
+      "height": 202,
+      "sha256": "96dc8a052a045cc706c475d3b5a8cb420e009a21473e33c56598d023642fb775"
+    },
+    {
+      "previousPath": "assets/round_missions/round_mine2.png",
+      "path": "round_scoring_tiles/base/mine_2vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "base",
+      "width": 177,
+      "height": 202,
+      "sha256": "85dfe9763b4d74f93c72d41bfbf96c3cb2b8fe8a1b5d5c987ddbe6af465a55c9"
+    },
+    {
+      "previousPath": "assets/round_missions/round_big5.png",
+      "path": "round_scoring_tiles/base/planetary_institute_academy_5vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "base",
+      "width": 177,
+      "height": 202,
+      "sha256": "245126290523db2eaeafb6726abfc4c84fb4532891e2e56b8a42004344638069"
+    },
+    {
+      "previousPath": "assets/round_missions/round_adv2.png",
+      "path": "round_scoring_tiles/base/research_progress_2vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "base",
+      "width": 177,
+      "height": 202,
+      "sha256": "ca1b9d08aa1f41dff3f1bc777d0429a52c86c40164423c2a55069b2fd6da3c45"
+    },
+    {
+      "previousPath": "assets/round_missions/round_terra2.png",
+      "path": "round_scoring_tiles/base/terraforming_step_2vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "base",
+      "width": 177,
+      "height": 202,
+      "sha256": "a3498b0ad9936ec4bb1d7137288983bfa1d608c284b2dc051f1a7e1460057b6e"
+    },
+    {
+      "previousPath": "assets/round_scoring_tiles/base/trading_station_3vp.png",
+      "path": "round_scoring_tiles/base/trading_station_3vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "base",
+      "width": 177,
+      "height": 202,
+      "sha256": "6e3059685a90114d337bb28e6fa45561aa64c093059961be6fc94fb1f05edad6"
+    },
+    {
+      "previousPath": "assets/round_missions/round_trade4.png",
+      "path": "round_scoring_tiles/base/trading_station_4vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "base",
+      "width": 177,
+      "height": 202,
+      "sha256": "98153dece04d97ac2103ca72f6f265a01fdb7021c8edf72e6f4f9db12326b003"
+    },
+    {
+      "previousPath": "assets/round_missions/round_planet3.png",
+      "path": "round_scoring_tiles/lost_fleet/new_planet_type_3vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "lost_fleet",
+      "width": 177,
+      "height": 202,
+      "sha256": "1c134fa5e162a7de1611a38efcfcbd74699b5ce5bf2781a68e5e853979c8bddc"
+    },
+    {
+      "previousPath": "assets/round_missions/round_sector3.png",
+      "path": "round_scoring_tiles/lost_fleet/new_sector_3vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "lost_fleet",
+      "width": 177,
+      "height": 202,
+      "sha256": "b08d32fdc180c1392023fb3519b12f3ebdba03616880d142c8a51f0729af6416"
+    },
+    {
+      "previousPath": "assets/round_missions/round_lab4.png",
+      "path": "round_scoring_tiles/lost_fleet/research_lab_4vp.png",
+      "category": "round_scoring_tiles",
+      "edition": "lost_fleet",
+      "width": 177,
+      "height": 202,
+      "sha256": "5dca5a313ed985fbb67e30bc6d075528621e1d29bca4e5b626eaca3a65ff1530"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_11a.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_11a.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "a46b2e5e8223ede0306d76230eb8294d0ba1cb150778395337275f42c49a684f"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_11b.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_11b.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "b4e99e28e5f5449ad38a4fedf6a7901d43b3ce35c1257b358fcdec3f4522f106"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_12a.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_12a.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "4dfa563f9596668d569940421205ead8c8d8e94f3829f7cc41f1ed88f149f8f8"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_12b.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_12b.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "00266e3215e17f489193ed79214b65df3205d767247402f9042c5ce1b1a7ff4c"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_13a.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_13a.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "7f4919d374308d233c02cc9eeb185ca8c2f169e3609e76a6cc61d78db860dd83"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_13b.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_13b.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "364e4af0026ed880e661f74af214086f8b8fc9ee26e23dd39c57a32c71776848"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_14a.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_14a.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "911c1c90816bc25c344eef2c15f301b4ebf42a3c3f6eb0eb34686bcfab4a2fd1"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_14b.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_14b.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "1ebba8eab31efb64267feabedafc401e49e7d0ae938505b3c40e3caa456242ae"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_15a.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_15a.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "d047722b78ba662d2e924c6f6d7bf430e4542ca076b659604d2c265c0dafadfd"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_15b.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_15b.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "862b00c5eda2d616227877814f461439fbc897618f77c9eee6d036e30913b70f"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_16a.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_16a.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "a1be6575aa788c68836221b462f7ae06d390a9794845f69168afaec7943a8a84"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_16b.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_16b.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "1fa6da1b2ed98278b1b81c595fd12bec2dc4f6e0a3a2a02df86569fc3f8fe54b"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_17a.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_17a.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "4276516d3e1345b35a0c6ea98d406f93e42463bb9e49be8f796025d4420904bb"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_17b.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_17b.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "c0d5a8d13d04ee583da365383b5b44169cfb17519a8ba40c849411e09346b8da"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_18a.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_18a.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "adcc5fc1e903fa32b92a40569539f5d32f344809759383aed2c65c0d9fb116e2"
+    },
+    {
+      "previousPath": "sector_tiles/deep_sector_tiles/map_deep_18b.png",
+      "path": "sector_tiles/deep_sector_tiles/map_deep_18b.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 286,
+      "height": 283,
+      "sha256": "7c1fdbbd600d9b06cded11aaab3e7a2621f94bda190a91e78b9c1cef1678e9e2"
+    },
+    {
+      "previousPath": "sector_tiles/interface_tiles/map_interspace_asteroid_1.png",
+      "path": "sector_tiles/interface_tiles/map_interspace_asteroid_1.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 165,
+      "height": 142,
+      "sha256": "a0fe8a11949470c61a73aac8162446771ba15af1d5edebf11ac08b53ebe12184"
+    },
+    {
+      "previousPath": "sector_tiles/interface_tiles/map_interspace_asteroid_2.png",
+      "path": "sector_tiles/interface_tiles/map_interspace_asteroid_2.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 165,
+      "height": 142,
+      "sha256": "a0fe8a11949470c61a73aac8162446771ba15af1d5edebf11ac08b53ebe12184"
+    },
+    {
+      "previousPath": "sector_tiles/interface_tiles/map_interspace_asteroid_3.png",
+      "path": "sector_tiles/interface_tiles/map_interspace_asteroid_3.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 165,
+      "height": 142,
+      "sha256": "a0fe8a11949470c61a73aac8162446771ba15af1d5edebf11ac08b53ebe12184"
+    },
+    {
+      "previousPath": "sector_tiles/interface_tiles/map_interspace_asteroid_4.png",
+      "path": "sector_tiles/interface_tiles/map_interspace_asteroid_4.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 165,
+      "height": 142,
+      "sha256": "a0fe8a11949470c61a73aac8162446771ba15af1d5edebf11ac08b53ebe12184"
+    },
+    {
+      "previousPath": "sector_tiles/interface_tiles/map_interspace_eclipse.png",
+      "path": "sector_tiles/interface_tiles/map_interspace_eclipse.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 165,
+      "height": 142,
+      "sha256": "71139f56c3f7c5d769b84ad1f30cd8baa147952e58201aa332acefffbd251286"
+    },
+    {
+      "previousPath": "sector_tiles/interface_tiles/map_interspace_empty.png",
+      "path": "sector_tiles/interface_tiles/map_interspace_empty.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 165,
+      "height": 142,
+      "sha256": "c30ec53a424234db88b635caa5ed29db52cc7ccc7a5fb1883a995c65e3100c9f"
+    },
+    {
+      "previousPath": "sector_tiles/interface_tiles/map_interspace_proto.png",
+      "path": "sector_tiles/interface_tiles/map_interspace_proto.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 165,
+      "height": 142,
+      "sha256": "b727430e3e0141bd2d3ae35c2d5f048f8e405b12ab9010c1f297d58a53c7b430"
+    },
+    {
+      "previousPath": "sector_tiles/interface_tiles/map_interspace_rebellion.png",
+      "path": "sector_tiles/interface_tiles/map_interspace_rebellion.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 165,
+      "height": 142,
+      "sha256": "29ce802a6325f0c5815ab8076413a7a6b43c4e1da1ecc3cdabc79965964f455f"
+    },
+    {
+      "previousPath": "sector_tiles/interface_tiles/map_interspace_tfmars.png",
+      "path": "sector_tiles/interface_tiles/map_interspace_tfmars.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 165,
+      "height": 142,
+      "sha256": "b7c233be3baae457a16258afe3322e1a8af710ce9b0f92c7a50b2147a7d65834"
+    },
+    {
+      "previousPath": "sector_tiles/interface_tiles/map_interspace_twilight.png",
+      "path": "sector_tiles/interface_tiles/map_interspace_twilight.png",
+      "category": "sector_tiles",
+      "edition": "lost_fleet",
+      "width": 165,
+      "height": 142,
+      "sha256": "5652186683082d9faf950ccad234506df2850fed7fce0025191f0ebc109f2dc5"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_01.png",
+      "path": "sector_tiles/main_tiles/map_tile_01.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "c087ef60db646d1dca3fa87fc2d7f4b61172a5d96f03d02bd67d4cad4553c58e"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_02.png",
+      "path": "sector_tiles/main_tiles/map_tile_02.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "73818cd4d78141c1cd63face474860c5fd1c70dacd1aff8165dd22d1dcaa0bf6"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_03.png",
+      "path": "sector_tiles/main_tiles/map_tile_03.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "e578d893422bcdd8a040a391dc2323462db8481d284fc32522dcafc7d11d86f1"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_04.png",
+      "path": "sector_tiles/main_tiles/map_tile_04.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "a74d0c2b2e598464095990183cc6d47b8d01c28a65bd9d8ef598169f0c21bee0"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_05a.png",
+      "path": "sector_tiles/main_tiles/map_tile_05a.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "1446093141840593020182b5caa4d11692401f3d872735acbb75dda524ff7ce7"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_05b.png",
+      "path": "sector_tiles/main_tiles/map_tile_05b.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "dc4eec6431ca42aa54f3e84ff7c6a0d81d1a79318fd5b9be61111ab0ba606206"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_06a.png",
+      "path": "sector_tiles/main_tiles/map_tile_06a.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "71b51abc1c5d69713c624a6e7411f1f7bb795b8d5c300d28796417a88ae5ee87"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_06b.png",
+      "path": "sector_tiles/main_tiles/map_tile_06b.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "bbf7439e83d844d3e12ea34d5fecacdb309367a18fe254146762815f80d0c58a"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_07a.png",
+      "path": "sector_tiles/main_tiles/map_tile_07a.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "e72bd3ba37b89f65e077a415a6bfe5b8903ec0e3122b37eff242f01677b7cf0d"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_07b.png",
+      "path": "sector_tiles/main_tiles/map_tile_07b.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "e0b3fe66e79aeae2423062168267a6cced33b3e472af98984e0ecd663b870c1d"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_08.png",
+      "path": "sector_tiles/main_tiles/map_tile_08.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "17b0ff71ebcfdbd5f1f5f059e34e28c47e61bde8f809e37cd7888736d7b584fa"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_09.png",
+      "path": "sector_tiles/main_tiles/map_tile_09.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "fccc581af8dc8676d8f966f62892232c4a8dd25a3ba0959e8e1b4c2ae6007bba"
+    },
+    {
+      "previousPath": "sector_tiles/main_tiles/map_tile_10.png",
+      "path": "sector_tiles/main_tiles/map_tile_10.png",
+      "category": "sector_tiles",
+      "edition": "base",
+      "width": 650,
+      "height": 705,
+      "sha256": "8881c19708505346a0fc280d806c1aa6b4d473aa35940d59773642a756f75037"
+    },
+    {
+      "previousPath": "assets/lost_fleet_tf_mars_eclipse.png",
+      "width": 802,
+      "height": 237,
+      "sha256": "1e3bc859744b4203059a58cd442501531dd27e2721455040b4859e2fa71daa6d",
+      "path": "spaceships/lost_fleet/eclipse.jpg",
+      "category": "spaceships",
+      "edition": "lost_fleet"
+    },
+    {
+      "previousPath": "assets/lost_fleet_rebellion.png",
+      "width": 802,
+      "height": 237,
+      "sha256": "2adb41d2a790639c9c67e5df15f96f9c1c27b47968783c647c67bdd40360986a",
+      "path": "spaceships/lost_fleet/rebellion.jpg",
+      "category": "spaceships",
+      "edition": "lost_fleet"
+    },
+    {
+      "previousPath": "assets/lost_fleet_tf_mars.png",
+      "width": 802,
+      "height": 237,
+      "sha256": "318b1f6f613573dcb11cfd37dbc0c9872023ba90c911d3aa64f829cb1480611d",
+      "path": "spaceships/lost_fleet/tf_mars.jpg",
+      "category": "spaceships",
+      "edition": "lost_fleet"
+    },
+    {
+      "previousPath": "assets/lost_fleet_twilight.png",
+      "width": 802,
+      "height": 237,
+      "sha256": "803633278a7b7e9bc6739d4f3287579bb4755baec525078401c6d47f5fc245cf",
+      "path": "spaceships/lost_fleet/twilight.jpg",
+      "category": "spaceships",
+      "edition": "lost_fleet"
+    },
+    {
+      "previousPath": "assets/tech_tiles/tech_4pw.png",
+      "path": "standard_technology_tiles/base/action_charge_power.png",
+      "category": "standard_technology_tiles",
+      "edition": "base",
+      "width": 178,
+      "height": 134,
+      "sha256": "5d5a1461546ae0b7a3d67ec4fe745be606b110d43bb8699fea7f67715aac7e61"
+    },
+    {
+      "previousPath": "assets/tech_tiles/tech_gaia.png",
+      "path": "standard_technology_tiles/base/build_gaia_mine.png",
+      "category": "standard_technology_tiles",
+      "edition": "base",
+      "width": 178,
+      "height": 134,
+      "sha256": "f8eacf817007cb70dd11cdae0bb98d601c59ca9d75b25e4fa23b75cc64bc8e25"
+    },
+    {
+      "previousPath": "assets/tech_tiles/tech_4c.png",
+      "path": "standard_technology_tiles/base/income_credits.png",
+      "category": "standard_technology_tiles",
+      "edition": "base",
+      "width": 178,
+      "height": 134,
+      "sha256": "f2951da383b0863c1d72c60a0d5dc01352d0fa3e1c0365a7adb6e81f749524a9"
+    },
+    {
+      "previousPath": "assets/tech_tiles/tech_1k1c.png",
+      "path": "standard_technology_tiles/base/income_knowledge_credits.png",
+      "category": "standard_technology_tiles",
+      "edition": "base",
+      "width": 178,
+      "height": 134,
+      "sha256": "89535522f9f38b83773dd511ffe6fb55c6c56c0b120505edbdfc519723279f66"
+    },
+    {
+      "previousPath": "assets/tech_tiles/tech_1o1pw.png",
+      "path": "standard_technology_tiles/base/income_ore_power.png",
+      "category": "standard_technology_tiles",
+      "edition": "base",
+      "width": 178,
+      "height": 134,
+      "sha256": "b889f5c1660d50087552ded15710e0f8c3a666e95b86829f65579834535f2a6b"
+    },
+    {
+      "previousPath": "assets/tech_tiles/tech_planetk.png",
+      "path": "standard_technology_tiles/base/knowledge_per_planet_type.png",
+      "category": "standard_technology_tiles",
+      "edition": "base",
+      "width": 178,
+      "height": 134,
+      "sha256": "46e1341813d0490ef5326ba730c55086335a866b17859400441dcf5e61d9fa90"
+    },
+    {
+      "previousPath": "assets/tech_tiles/tech_1o1q.png",
+      "path": "standard_technology_tiles/base/ore_qic.png",
+      "category": "standard_technology_tiles",
+      "edition": "base",
+      "width": 178,
+      "height": 134,
+      "sha256": "f02d7d18a5863bb22958d3ebb3559ab638cb8db79ac8844cebac8b25c8a0654e"
+    },
+    {
+      "previousPath": "assets/tech_tiles/tech_big.png",
+      "path": "standard_technology_tiles/base/planetary_institute_academy_power.png",
+      "category": "standard_technology_tiles",
+      "edition": "base",
+      "width": 178,
+      "height": 134,
+      "sha256": "882bc434773f99c3825058a5ec26e2da9abe4fd34a2144f5977a2715ca592aba"
+    },
+    {
+      "previousPath": "assets/tech_tiles/tech_7vp.png",
+      "path": "standard_technology_tiles/base/victory_points.png",
+      "category": "standard_technology_tiles",
+      "edition": "base",
+      "width": 178,
+      "height": 134,
+      "sha256": "87aacd8bf22ca86f17f475f251e92418c5b114909f729f18f2c6907eb7a1be36"
+    },
+    {
+      "previousPath": "assets/tech_tiles/shiptech_terra.png",
+      "path": "standard_technology_tiles/lost_fleet/mine_terraforming.png",
+      "category": "standard_technology_tiles",
+      "edition": "lost_fleet",
+      "width": 178,
+      "height": 134,
+      "sha256": "7b1b0f24278657f75f8c2af3ac24b841d60b24066690f67d3c9b589b649fb44f"
+    },
+    {
+      "previousPath": "assets/tech_tiles/shiptech_range.png",
+      "path": "standard_technology_tiles/lost_fleet/navigation_range.png",
+      "category": "standard_technology_tiles",
+      "edition": "lost_fleet",
+      "width": 178,
+      "height": 134,
+      "sha256": "8d7c0520822acd070ac9b8e6dcfeb8e6ebc7d2009dfc5322c71aa5b59e51ed36"
+    },
+    {
+      "previousPath": "assets/tech_tiles/shiptech_1o3k.png",
+      "path": "standard_technology_tiles/lost_fleet/ore_knowledge.png",
+      "category": "standard_technology_tiles",
+      "edition": "lost_fleet",
+      "width": 178,
+      "height": 134,
+      "sha256": "938b384f7d9761839ffbf73560709769964bfda49e89e38382d5f595543fe7a2"
+    },
+    {
+      "previousPath": "assets/action_marker.png",
+      "path": "tokens/base/action_marker.png",
+      "category": "tokens",
+      "edition": "base",
+      "width": 182,
+      "height": 149,
+      "sha256": "511790a6d70b49380fef7b9a7701e05c0ad2f8bb4f3b031593b3470ca0010f81"
+    },
+    {
+      "previousPath": "assets/tokens/base/action_used.svg",
+      "path": "tokens/base/action_used.svg",
+      "category": "tokens",
+      "edition": "base",
+      "width": 100,
+      "height": 100,
+      "sha256": "0d669757f92156de1a94bc29ca6a22a777f4b360f305bad12b27502b0a7f378c",
+      "origin": "original-vector",
+      "reference": "본판 PDF 2·15–17쪽"
+    },
+    {
+      "previousPath": "assets/Brainstone.png",
+      "path": "tokens/base/brainstone.png",
+      "category": "tokens",
+      "edition": "base",
+      "width": 114,
+      "height": 108,
+      "sha256": "14ab9cc067f896fa207ddd8632d6f94fecf3e84247712b81f731fd7670539160"
+    },
+    {
+      "previousPath": "assets/RecordToken.png",
+      "path": "tokens/base/federation_marker.png",
+      "category": "tokens",
+      "edition": "base",
+      "width": 182,
+      "height": 149,
+      "sha256": "bacd0ddac0b8f7178b4b49b7e64dc188949dd74a25da74ed5c6a2303f0775100"
+    },
+    {
+      "previousPath": "assets/gaia_marker.png",
+      "path": "tokens/base/gaia_marker.png",
+      "category": "tokens",
+      "edition": "base",
+      "width": 130,
+      "height": 126,
+      "sha256": "c570a8634dae0d99926aa784b79f78d2107b5bd5047be0c32a2e965ec94736b9"
+    },
+    {
+      "previousPath": "assets/Gaiaformation.png",
+      "path": "tokens/base/gaiaformer.png",
+      "category": "tokens",
+      "edition": "base",
+      "width": 113,
+      "height": 105,
+      "sha256": "770af64611cd0d8c10d1d1fc2c519e473e8ff49314212d5bc9365a8a73654730"
+    },
+    {
+      "previousPath": "assets/gaiaformer.png",
+      "path": "tokens/base/gaiaformer_previous.png",
+      "category": "tokens",
+      "edition": "base",
+      "width": 256,
+      "height": 256,
+      "sha256": "4688ca4e91c67d17646405232942b55570dbab2e2d8ed09971ba5633bca3c4f8"
+    },
+    {
+      "previousPath": "assets/SpaceStation.png",
+      "path": "tokens/base/space_station.png",
+      "category": "tokens",
+      "edition": "base",
+      "width": 238,
+      "height": 240,
+      "sha256": "1be8bd7f40ee9328676d73f692e8e37dca40607c5335544d4d2830ebce392be6"
+    },
+    {
+      "previousPath": "assets/exploration_shuttle.png",
+      "path": "tokens/lost_fleet/exploration_shuttle.png",
+      "category": "tokens",
+      "edition": "lost_fleet",
+      "width": 256,
+      "height": 256,
+      "sha256": "e21c646d51638ad66eb3a53ed297b13c9f5c952d4e22ecc0dccc9e15e151eba5"
+    },
+    {
+      "previousPath": "assets/tokens/lost_fleet/exploration_shuttle.svg",
+      "path": "tokens/lost_fleet/exploration_shuttle.svg",
+      "category": "tokens",
+      "edition": "lost_fleet",
+      "width": 100,
+      "height": 100,
+      "sha256": "69baf1ac8d09775bfdf3dee66fdc70d2963199683ad7e5a29e55cb878f6f51c5",
+      "origin": "original-vector",
+      "reference": "잃어버린 함대 PDF 3·9쪽"
+    }
+  ]
+}

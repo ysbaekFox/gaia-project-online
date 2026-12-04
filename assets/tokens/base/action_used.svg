@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+ <title>Action token — original vector interpretation of Gaia Project PDF page 2</title>
+ <path d="M30 5h40l25 25v40L70 95H30L5 70V30Z" fill="#34373e" stroke="#11151d" stroke-width="4"/>
+ <path d="M31 9h38l-9 22H40ZM9 31l22 9v20L9 69ZM69 91l-9-22H40l-9 22ZM91 31 69 40v20l22 9Z" fill="#a9adb0"/>
+ <path d="m10 28 18-18 10 21-7 7ZM72 10l18 18-21 10-7-7Z" fill="#d8d9d5"/>
+ <path d="m10 72 18 18 10-21-7-7ZM72 90l18-18-21-10-7 7Z" fill="#656873"/>
+ <path d="M30 30h40v40H30Z" fill="#582e60" stroke="#24212d" stroke-width="4"/>
+ <path d="M34 34h32v8H34Z" fill="#86598a"/>
+ <path d="M34 60h32v6H34Z" fill="#3d2148"/>
+</svg>

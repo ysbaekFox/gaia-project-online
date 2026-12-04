@@ -1,0 +1,1 @@
+export const TEST_STATES=[{id:'final-round',name:'확장 4인 · 6라운드 마지막 패스 직전',description:'정상 셋업부터 실제 엔진 행동 310단계로 진행. 종료 보너스 전 91·72·89·56점, 기술 6·5·5·4개, 구조물 32개와 연방 5개. 초반 인공물 획득과 파워 토큰 보충을 포함합니다.',file:'/test-states/final-round.json'}];

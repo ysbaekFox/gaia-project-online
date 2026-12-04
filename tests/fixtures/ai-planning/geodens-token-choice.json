@@ -1,0 +1,350 @@
+{
+  "strategyVersion": "expert-strategy-v10",
+  "iterations": 9,
+  "root": {
+    "playerId": "p1",
+    "selected": {
+      "playerId": "p1",
+      "turn": 0,
+      "revision": 2,
+      "type": "FREE_ACTION",
+      "id": "ore-token",
+      "count": 9
+    },
+    "temperature": 1,
+    "randomCandidates": [
+      {
+        "playerId": "p1",
+        "turn": 0,
+        "revision": 2,
+        "type": "FREE_ACTION",
+        "id": "ore-token",
+        "count": 9
+      },
+      {
+        "playerId": "p1",
+        "turn": 0,
+        "revision": 2,
+        "type": "FREE_ACTION",
+        "id": "ore-token",
+        "count": 10
+      },
+      {
+        "playerId": "p1",
+        "turn": 0,
+        "revision": 2,
+        "type": "FREE_ACTION",
+        "id": "ore-credit",
+        "count": 8
+      }
+    ],
+    "visits": [
+      {
+        "action": {
+          "playerId": "p1",
+          "turn": 0,
+          "revision": 2,
+          "type": "END_TURN"
+        },
+        "visits": 1,
+        "mean": [
+          0.3586796930711142,
+          0.39942083407489365,
+          0.3797996817860275,
+          0.3875237875555315
+        ],
+        "prior": 0.376463675249279,
+        "guidance": {
+          "score": 0,
+          "reasons": {
+            "state": 0,
+            "race": 0,
+            "completedEffect": 0,
+            "resourceUse": 0,
+            "constructionOpportunity": 0,
+            "artifactRace": 0
+          },
+          "opening": "institute"
+        },
+        "probability": 0.1111111111111111
+      },
+      {
+        "action": {
+          "playerId": "p1",
+          "turn": 0,
+          "revision": 2,
+          "type": "FREE_ACTION",
+          "id": "burn"
+        },
+        "visits": 1,
+        "mean": [
+          0.3582323443009312,
+          0.3995432861956619,
+          0.3799144276842209,
+          0.38764155596951677
+        ],
+        "prior": 0.1596303080365751,
+        "guidance": {
+          "score": -3.850000000000004,
+          "reasons": {
+            "state": -0.05000000000000426,
+            "free": -0.8,
+            "tokens": -3,
+            "race": 0,
+            "completedEffect": 0,
+            "resourceUse": 0,
+            "constructionOpportunity": 0,
+            "artifactRace": 0,
+            "oreForTokens": 0,
+            "chargeCongestion": 0,
+            "idlePowerConversion": 0,
+            "conversionRoute": 0
+          },
+          "opening": "institute"
+        },
+        "probability": 0.1111111111111111
+      },
+      {
+        "action": {
+          "playerId": "p1",
+          "turn": 0,
+          "revision": 2,
+          "type": "FREE_ACTION",
+          "id": "ore-token",
+          "count": 9
+        },
+        "visits": 1,
+        "mean": [
+          0.33953159686628953,
+          0.4046252384500744,
+          0.3846765597922684,
+          0.392529127154046
+        ],
+        "prior": 0.000610150045276711,
+        "guidance": {
+          "score": -41.224999999999994,
+          "reasons": {
+            "state": -2.174999999999997,
+            "free": -0.8,
+            "race": 0,
+            "completedEffect": 0,
+            "resourceUse": 0,
+            "constructionOpportunity": 0,
+            "artifactRace": 0,
+            "oreForTokens": -36,
+            "chargeCongestion": -2.25,
+            "idlePowerConversion": 0,
+            "conversionRoute": 0
+          },
+          "opening": "institute"
+        },
+        "probability": 0.1111111111111111
+      },
+      {
+        "action": {
+          "playerId": "p1",
+          "turn": 0,
+          "revision": 2,
+          "type": "FREE_ACTION",
+          "id": "ore-token",
+          "count": 10
+        },
+        "visits": 1,
+        "mean": [
+          0.3408316606629351,
+          0.4042743648968388,
+          0.3843477676017717,
+          0.392191674265401
+        ],
+        "prior": 0.0005664541972612493,
+        "guidance": {
+          "score": -45.324999999999996,
+          "reasons": {
+            "state": -2.0249999999999986,
+            "free": -0.8,
+            "race": 0,
+            "completedEffect": 0,
+            "resourceUse": 0,
+            "constructionOpportunity": 0,
+            "artifactRace": 0,
+            "oreForTokens": -40,
+            "chargeCongestion": -2.5,
+            "idlePowerConversion": 0,
+            "conversionRoute": 0
+          },
+          "opening": "institute"
+        },
+        "probability": 0.1111111111111111
+      },
+      {
+        "action": {
+          "playerId": "p1",
+          "turn": 0,
+          "revision": 2,
+          "type": "FREE_ACTION",
+          "id": "ore-credit",
+          "count": 8
+        },
+        "visits": 1,
+        "mean": [
+          0.3702005785422178,
+          0.3962538437413096,
+          0.37683199818759516,
+          0.3844779323563473
+        ],
+        "prior": 0.0005420084930281156,
+        "guidance": {
+          "score": -51.525,
+          "reasons": {
+            "state": 1.2749999999999986,
+            "free": -0.8,
+            "conserve": -52,
+            "race": 0,
+            "completedEffect": 0,
+            "resourceUse": 0,
+            "constructionOpportunity": 0,
+            "artifactRace": 0
+          },
+          "opening": "institute"
+        },
+        "probability": 0.1111111111111111
+      },
+      {
+        "action": {
+          "playerId": "p1",
+          "turn": 0,
+          "revision": 2,
+          "type": "FREE_ACTION",
+          "id": "ore-token"
+        },
+        "visits": 1,
+        "mean": [
+          0.3586796930711142,
+          0.39942083407489365,
+          0.3797996817860275,
+          0.3875237875555315
+        ],
+        "prior": 0.12302501673559701,
+        "guidance": {
+          "score": -5.05,
+          "reasons": {
+            "state": 0,
+            "free": -0.8,
+            "race": 0,
+            "completedEffect": 0,
+            "resourceUse": 0,
+            "constructionOpportunity": 0,
+            "artifactRace": 0,
+            "oreForTokens": -4,
+            "chargeCongestion": -0.25,
+            "idlePowerConversion": 0,
+            "conversionRoute": 0
+          },
+          "opening": "institute"
+        },
+        "probability": 0.1111111111111111
+      },
+      {
+        "action": {
+          "playerId": "p1",
+          "turn": 0,
+          "revision": 2,
+          "type": "FREE_ACTION",
+          "id": "qic-ore"
+        },
+        "visits": 1,
+        "mean": [
+          0.3659223255029134,
+          0.3929009689239957,
+          0.3782827537530547,
+          0.38956846671984474
+        ],
+        "prior": 0.09405852532440051,
+        "guidance": {
+          "score": -6.3,
+          "reasons": {
+            "state": 1,
+            "free": -0.8,
+            "conserve": -6.5,
+            "race": 0,
+            "completedEffect": 0,
+            "resourceUse": 0,
+            "constructionOpportunity": 0,
+            "artifactRace": 0
+          },
+          "opening": "institute"
+        },
+        "probability": 0.1111111111111111
+      },
+      {
+        "action": {
+          "playerId": "p1",
+          "turn": 0,
+          "revision": 2,
+          "type": "FREE_ACTION",
+          "id": "burn",
+          "count": 2
+        },
+        "visits": 1,
+        "mean": [
+          0.35778533206118124,
+          0.39966560640042553,
+          0.3800290499682186,
+          0.3877591975131911
+        ],
+        "prior": 0.08276322183200299,
+        "guidance": {
+          "score": -6.900000000000001,
+          "reasons": {
+            "state": -0.10000000000000142,
+            "free": -0.8,
+            "tokens": -6,
+            "race": 0,
+            "completedEffect": 0,
+            "resourceUse": 0,
+            "constructionOpportunity": 0,
+            "artifactRace": 0,
+            "oreForTokens": 0,
+            "chargeCongestion": 0,
+            "idlePowerConversion": 0,
+            "conversionRoute": 0
+          },
+          "opening": "institute"
+        },
+        "probability": 0.1111111111111111
+      },
+      {
+        "action": {
+          "playerId": "p1",
+          "turn": 0,
+          "revision": 2,
+          "type": "FREE_ACTION",
+          "id": "ore-credit"
+        },
+        "visits": 1,
+        "mean": [
+          0.36369394818080514,
+          0.3988860998202711,
+          0.38262601691986375,
+          0.3867731373571549
+        ],
+        "prior": 0.07602053093587928,
+        "guidance": {
+          "score": -7.3,
+          "reasons": {
+            "state": 0,
+            "free": -0.8,
+            "conserve": -6.5,
+            "race": 0,
+            "completedEffect": 0,
+            "resourceUse": 0,
+            "constructionOpportunity": 0,
+            "artifactRace": 0
+          },
+          "opening": "institute"
+        },
+        "probability": 0.1111111111111111
+      }
+    ]
+  }
+}

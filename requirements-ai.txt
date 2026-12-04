@@ -1,0 +1,2 @@
+# Official local persistence and remote-server API use the same pinned client.
+qdrant-client==1.16.2

@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {aiRoot,verifyDataset} from '../server/ai-store.ts';
+import {indexDataset,qdrantRetriever} from '../server/qdrant.ts';
+import {retrievalQuery,SEARCH_POLICY} from '../src/ai/experience.ts';
+import {chooseSearchDecision,defaultSearch} from '../src/ai/search.ts';
+import {applyInitialPlacement} from '../src/game/setup.ts';
+import {executeGameAction} from '../src/game/actions.ts';
+const version=process.argv[2],root=aiRoot(),manifest=verifyDataset(root,version);
+if(!manifest.train)throw new Error('훈련 분할의 경험이 없습니다.');
+const upload=await indexDataset(root,version);
+const point=readFileSync(join(root,'datasets',version,'points.jsonl'),'utf8').trim().split('\n').map(x=>JSON.parse(x)).find(p=>p.payload.split==='train');
+const archive=JSON.parse(readFileSync(join(root,'records',`${point.payload.recordId}.json`),'utf8'));
+let state=archive.replay.initialState;
+for(const {request:a} of archive.replay.decisions.slice(0,point.payload.decision))state=a.type==='place-initial-structure'?applyInitialPlacement(state,a):executeGameAction(state,a);
+const owner=point.payload.action.type==='place-initial-structure'?point.payload.action.ownerId:point.payload.action.playerId;
+// Deliberate same-record plumbing probe; never report this as held-out performance.
+const query=retrievalQuery(state,owner,version,'integration-probe'),retrieve=qdrantRetriever(root),first=await retrieve(query),restored=await qdrantRetriever(root)(query);
+assert.ok(first.length);assert.deepEqual(restored,first);
+assert.ok((await retrieve({...query,excludeSetupGroup:point.payload.setupGroup})).every(p=>p.payload.setupGroup!==point.payload.setupGroup));
+const d=await chooseSearchDecision(state,{policyVersion:SEARCH_POLICY,seed:'qdrant-check',maxCandidates:16,timeoutMs:15000,search:{...defaultSearch(),iterations:4,depth:3,rollout:1,branching:3,datasetVersion:version,setupGroup:'integration-probe'}},retrieve);
+assert.equal(d.analysis.search!.retrieval.status,'used');assert.ok(d.analysis.search!.retrieval.priorApplications>0);
+console.log(JSON.stringify({backend:process.env.GAIA_QDRANT_URL?'qdrant-server':'qdrant-local',status:'passed',version,points:upload.count,reopenIdentical:true,setupExclusion:true,search:d.analysis.search,performanceEvaluation:false},null,2));

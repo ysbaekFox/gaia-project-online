@@ -1,0 +1,58 @@
+{
+  "name": "gaia-project-online",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "test:browser": "node scripts/browser-test.mjs",
+    "test:state:browser": "node --experimental-strip-types scripts/state-browser-test.mjs",
+    "test:state:watch": "npm run test:state:browser -- --headed --keep-open",
+    "test:render": "vite build --ssr src/MapBoard.tsx --outDir test-results/ssr && vite build --ssr src/BuildControls.tsx --outDir test-results/controls && vite build --ssr src/App.tsx --outDir test-results/app && node scripts/render-test.mjs",
+    "server": "node --experimental-strip-types server/index.ts",
+    "start": "npm run server",
+    "test:rooms:browser": "npm run build && node scripts/rooms-browser-test.mjs",
+    "ai:dataset": "node --experimental-strip-types scripts/ai-dataset.ts",
+    "ai:self-play": "node --experimental-strip-types scripts/ai-self-play.ts",
+    "ai:improve": "node --experimental-strip-types scripts/ai-improve.ts",
+    "ai:arena": "node --experimental-strip-types scripts/ai-arena.ts",
+    "ai:compare": "node --experimental-strip-types scripts/ai-compare-generations.ts",
+    "ai:states": "node --experimental-strip-types scripts/ai-states.ts",
+    "ai:gpu:check": "node --experimental-strip-types scripts/ai-value.ts check",
+    "ai:value:train": "node --experimental-strip-types scripts/ai-value.ts train",
+    "ai:gpu:install": "python3 -m pip install --target .local/ai-python -r requirements-gpu.txt",
+    "test:ai:value": "python3 tests/ai_value_model_test.py",
+    "test:ai:policy": "python3 tests/ai_policy_model_test.py",
+    "ai:qdrant:install": "python3 -m pip install --target .local/ai-python -r requirements-ai.txt",
+    "ai:qdrant:check": "node --experimental-strip-types scripts/ai-qdrant-check.ts",
+    "fixtures:generate": "node --experimental-strip-types scripts/generate-test-states.ts",
+    "ai:learn": "node --experimental-strip-types scripts/ai-learn.ts",
+    "test:ai:win": "python3 tests/ai_win_model_test.py",
+    "test:ai:economy": "python3 tests/ai_economy_model_test.py",
+    "ai:reanalyse-win": "node --experimental-strip-types scripts/ai-reanalyse-win.ts",
+    "ai:reencode": "node --experimental-strip-types scripts/ai-reencode.ts",
+    "ai:play": "node --experimental-strip-types scripts/ai-play.ts",
+    "ai:benchmark:horizon": "node --experimental-strip-types scripts/ai-horizon-benchmark.ts",
+    "ai:benchmark:setup": "node --experimental-strip-types scripts/ai-setup-benchmark.ts",
+    "accounts:admin": "node --experimental-strip-types scripts/accounts-admin.ts",
+    "test:accounts:browser": "npm run build && node --experimental-strip-types scripts/accounts-browser-test.mjs",
+    "test:auction:browser": "npm run build && node --experimental-strip-types scripts/faction-auction-browser-test.mjs"
+  },
+  "dependencies": {
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.10",
+    "@types/react-dom": "19.1.9",
+    "typescript": "5.9.2",
+    "vite": "7.1.3",
+    "@playwright/test": "1.55.0"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
