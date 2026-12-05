@@ -44,6 +44,8 @@ AI 옵션은 일반 사용자 화면에 나타나지 않는다. 요청 본문에
 
 ## 사설 서버 배포
 
+컨테이너 이미지 빌드와 Kubernetes 배포는 [Docker·Kubernetes 배포 안내](kubernetes-deployment.md)를 따른다. Dockerfile, 단일 Pod·PVC·Service 구성과 선택적 HTTPS Ingress 예시를 제공한다.
+
 HTTPS 역방향 프록시 뒤에서 실행한다. 외부에서 사용하는 정확한 origin을 지정한다. 아래 도메인은 예시다.
 
 ```sh
