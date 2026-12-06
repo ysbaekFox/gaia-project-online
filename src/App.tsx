@@ -1,3 +1,4 @@
+import {BoardViewOptions} from './BoardViewOptions.tsx';
 import {FactionAuctionPanel} from './FactionAuctionPanel.tsx';
 import {auctionActive,beginFactionAuction} from './game/faction-auction.ts';
 import {QuickBoardActions} from './QuickBoardActions.tsx';
@@ -61,6 +62,7 @@ export function App({initialGame=null,online}:{initialGame?:GameState|null;onlin
   function setGame(next:GameState|null){setPlacementDraft(null);setResearchPicking(false);setResearchChoice(null);setCommittedGame(next);setDraft(null);}
   function rewind(keep:number){setResearchPicking(false);setResearchChoice(null);if(!draft)return;setDraft(rewindDraft(draft,keep));setRoute(null);setSelected(null);setAnchor(null);setError('');setNavigationReset(n=>n+1);}
   function confirm(){if(!draft||!committedGame)return;try{if(online){sendOnline({kind:'draft',actions:draft.actions});return;}setGame(confirmDraft(committedGame,draft));setRoute(null);closeSelection();setError('');setNavigationReset(n=>n+1);}catch(e){fail(e);}}
+  const [boardView,setBoardView]=useState({research:false,ships:false});
   const [boardTab,setBoardTab]=useState<'map'|'research'|'ships'>('map');
   const locked=game!==null;
   const boardTabs:('map'|'research'|'ships')[]=game?.map.rulesMode==='lost-fleet'?['map','research','ships']:['map','research'];
@@ -170,7 +172,7 @@ export function App({initialGame=null,online}:{initialGame?:GameState|null;onlin
       setTimeout(()=>URL.revokeObjectURL(url),1000);
     }catch(e){fail(e);}
   }
-  if(game&&auctionActive(game))return <FactionAuctionPanel game={game} names={online?.names} canInteract={canInteract} onAction={act} onSave={save} canSave={canExport} error={error}/>;
+  if(game&&auctionActive(game))return <FactionAuctionPanel boardView={{selection:boardView,onChange:setBoardView}} game={game} names={online?.names} canInteract={canInteract} onAction={act} onSave={save} canSave={canExport} error={error}/>;
   return <main ref={feedbackRoot} className={`${locked?'play-screen':'setup-screen'}${selected?' with-selection':''}`}>
     <header className="status-bar">
       <span className="brand">GAIA PROJECT</span>
@@ -195,8 +197,9 @@ export function App({initialGame=null,online}:{initialGame?:GameState|null;onlin
     <QuickBoardActions game={game} actions={mainActions} onAction={act}/>
     </div>}
     <div className="board-workspace">
-    {game&&<div className="board-tabs" role="tablist" aria-label="보드 보기">
-      {boardTabs.map(tab=><button key={tab} id={`board-tab-${tab}`} role="tab" aria-selected={boardTab===tab} aria-controls={`board-panel-${tab}`} tabIndex={boardTab===tab?0:-1}
+    {game&&<BoardViewOptions mode={game.map.rulesMode} selection={boardView} onChange={setBoardView}/>}
+    {game&&<div className="board-tabs" role="tablist" aria-multiselectable={boardView.research||boardView.ships} aria-label="보드 보기">
+      {boardTabs.map(tab=><button key={tab} id={`board-tab-${tab}`} role="tab" aria-selected={boardTab===tab||(tab!=='map'&&boardView[tab])} aria-controls={`board-panel-${tab}`} tabIndex={boardTab===tab?0:-1}
         onClick={()=>{setBoardTab(tab);closeSelection();}}
         onKeyDown={e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();const index=boardTabs.indexOf(tab);const next=e.key==='Home'?boardTabs[0]:e.key==='End'?boardTabs[boardTabs.length-1]:boardTabs[(index+(e.key==='ArrowRight'?1:-1)+boardTabs.length)%boardTabs.length];setBoardTab(next);closeSelection();document.getElementById(`board-tab-${next}`)?.focus();}}}>
         {{map:'메인 보드',research:'연구 트랙',ships:'잃어버린 함대'}[tab]}
@@ -235,8 +238,8 @@ export function App({initialGame=null,online}:{initialGame?:GameState|null;onlin
       {game&&!step&&route===null&&(targets.normal.length>0||targets.extended.length>0)&&<p className="map-target-legend">{game.main.pending.length?'초록: 선택 중인 행동의 가능 칸':<>초록: 광산 건설 가능{targets.extended.length>0&&<span> · 주황: 거리 연장 QIC 필요</span>}</>}</p>}
     </section>
     </div>
-    {game&&<div id="board-panel-research" className="research-panel" role="tabpanel" aria-labelledby="board-tab-research" hidden={boardTab!=='research'}><ResearchBoard game={game} researchActions={researchActions} selectedResearch={chosenResearch} onSelectResearch={a=>setResearchChoice(chosenResearch===a?null:a)} actions={mainActions} onAction={act} active={boardTab==='research'}/></div>}
-    {game?.map.rulesMode==='lost-fleet'&&<div id="board-panel-ships" className="ships-panel" role="tabpanel" aria-labelledby="board-tab-ships" hidden={boardTab!=='ships'}><FleetBoard game={game} actions={mainActions} onAction={act} active={boardTab==='ships'}/></div>}
+    {game&&<div id="board-panel-research" className="research-panel" role="tabpanel" aria-labelledby="board-tab-research" hidden={boardTab!=='research'&&!boardView.research}><ResearchBoard game={game} researchActions={researchActions} selectedResearch={chosenResearch} onSelectResearch={a=>setResearchChoice(chosenResearch===a?null:a)} actions={mainActions} onAction={act} active={boardTab==='research'||boardView.research}/></div>}
+    {game?.map.rulesMode==='lost-fleet'&&<div id="board-panel-ships" className="ships-panel" role="tabpanel" aria-labelledby="board-tab-ships" hidden={boardTab!=='ships'&&!boardView.ships}><FleetBoard game={game} actions={mainActions} onAction={act} active={boardTab==='ships'||boardView.ships}/></div>}
     {game&&<GameHistory game={committedGame!}/>}
     </div>
 

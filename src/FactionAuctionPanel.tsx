@@ -1,3 +1,5 @@
+import {BoardViewOptions} from './BoardViewOptions.tsx';
+import type {BoardViewControl} from './BoardViewOptions.tsx';
 import {useEffect,useState} from 'react';
 import type {CSSProperties,FormEvent} from 'react';
 import type {GameState} from './game/setup.ts';
@@ -11,7 +13,9 @@ import {FleetBoard} from './FleetBoard.tsx';
 import {QuickBoardActions} from './QuickBoardActions.tsx';
 import {RemainingBoosters} from './RoundControls.tsx';
 import {PlayerPanel} from './PlayerPanel.tsx';
-export function FactionAuctionPanel({game,names={},canInteract,onAction,onSave,canSave=true,error}:{canSave?:boolean;game:GameState;names?:Record<string,string>;canInteract:boolean;onAction:(action:AuctionAction)=>void;onSave:()=>void;error:string}){
+export function FactionAuctionPanel({game,names={},canInteract,onAction,onSave,canSave=true,error,boardView}:{boardView?:BoardViewControl;canSave?:boolean;game:GameState;names?:Record<string,string>;canInteract:boolean;onAction:(action:AuctionAction)=>void;onSave:()=>void;error:string}){
+ const [localView,setLocalView]=useState({research:false,ships:false});
+ const view=boardView??{selection:localView,onChange:setLocalView};
  const a=game.factionAuction!,minimum=a.leaderId===null?0:a.bid+1;
  const [amount,setAmount]=useState(String(minimum)),[tab,setTab]=useState<'map'|'research'|'ships'>('map');
  const [pending,setPending]=useState<AuctionAction|null>(null);
@@ -45,13 +49,14 @@ export function FactionAuctionPanel({game,names={},canInteract,onAction,onSave,c
    <RemainingBoosters game={game} canSelect={false} onAction={()=>{}}/>
    <QuickBoardActions {...inspectProps}/>
   </div></div>
-  <div className="board-tabs" role="tablist" aria-label="셋업 보드 보기">{tabs.map(value=><button key={value} id={`auction-tab-${value}`} role="tab" aria-controls={`auction-panel-${value}`} aria-selected={tab===value} tabIndex={tab===value?0:-1} onClick={()=>setTab(value)} onKeyDown={e=>{
+  <BoardViewOptions mode={game.map.rulesMode} {...view}/>
+  <div className="board-tabs" role="tablist" aria-multiselectable={view.selection.research||view.selection.ships} aria-label="셋업 보드 보기">{tabs.map(value=><button key={value} id={`auction-tab-${value}`} role="tab" aria-controls={`auction-panel-${value}`} aria-selected={tab===value||(value!=='map'&&view.selection[value])} tabIndex={tab===value?0:-1} onClick={()=>setTab(value)} onKeyDown={e=>{
    if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();const index=tabs.findIndex(t=>t===value),next=e.key==='Home'?tabs[0]:e.key==='End'?tabs[tabs.length-1]:tabs[(index+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length];setTab(next);document.getElementById(`auction-tab-${next}`)?.focus();
   }}>{{map:'메인 보드',research:'연구 트랙',ships:'잃어버린 함대'}[value]}</button>)}</div>
   <div className="board-surface">
    <div id="auction-panel-map" role="tabpanel" aria-labelledby="auction-tab-map" hidden={tab!=='map'}><MapBoard map={game.map} coordinates selected={null} onSelect={()=>{}}/></div>
-   <div id="auction-panel-research" className="research-panel" role="tabpanel" aria-labelledby="auction-tab-research" hidden={tab!=='research'}><ResearchBoard {...inspectProps} active={tab==='research'} showPlayers={false}/></div>
-   {game.map.rulesMode==='lost-fleet'&&<div id="auction-panel-ships" className="ships-panel" role="tabpanel" aria-labelledby="auction-tab-ships" hidden={tab!=='ships'}><FleetBoard {...inspectProps} active={tab==='ships'} showPlayers={false}/></div>}
+   <div id="auction-panel-research" className="research-panel" role="tabpanel" aria-labelledby="auction-tab-research" hidden={tab!=='research'&&!view.selection.research}><ResearchBoard {...inspectProps} active={tab==='research'||view.selection.research} showPlayers={false}/></div>
+   {game.map.rulesMode==='lost-fleet'&&<div id="auction-panel-ships" className="ships-panel" role="tabpanel" aria-labelledby="auction-tab-ships" hidden={tab!=='ships'&&!view.selection.ships}><FleetBoard {...inspectProps} active={tab==='ships'||view.selection.ships} showPlayers={false}/></div>}
   </div>
   <GameHistory game={game} playerNames={names}/>
  </main>;
