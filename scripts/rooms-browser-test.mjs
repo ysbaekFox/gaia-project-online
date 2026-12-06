@@ -52,18 +52,23 @@ try{
   while(room.game.round.phase==='faction-auction'){
    const a=room.game.factionAuction,owner=Number(a.currentPlayerId.slice(1))-1,page=pages[owner];
    if(a.status==='bidding')await page.getByRole('button',{name:'패스',exact:true}).click();else await page.locator('[data-faction-choice]:enabled').first().click();
+   await page.getByRole('button',{name:a.status==='bidding'?'패스 확인':'종족 선택 확인',exact:true}).click();
    await expect.poll(async()=>(await snapshot()).revision).toBeGreaterThan(room.revision);room=await snapshot();
   }
   while(currentStep(room.game)){
    const step=currentStep(room.game),owner=Number(step.ownerId.slice(1))-1,page=pages[owner],pos=legalInitialCells(room.game)[0];
    await expect(page.locator('[data-structure]')).toHaveCount(room.game.structures.length);
-   await page.locator(`.hex[data-q="${pos.q}"][data-r="${pos.r}"]`).click();await page.getByRole('button',{name:'배치',exact:true}).click();
+   await page.locator(`.hex[data-q="${pos.q}"][data-r="${pos.r}"]`).click();await page.getByRole('button',{name:'배치 확인',exact:true}).click();await page.getByRole('button',{name:'턴 종료',exact:true}).click();
    await expect.poll(async()=>(await snapshot()).revision).toBeGreaterThan(room.revision);room=await snapshot();
    for(const other of pages)await expect(other.locator('[data-structure]')).toHaveCount(room.game.structures.length);
   }
   for(let n=0;room.game.round.phase!=='action';n++){
    assert.ok(n<100);const owner=Number(actingPlayer(room.game).slice(1))-1,page=pages[owner],action=getLegalGameActions(room.game)[0];
-   if(action.type==='SELECT_BOOSTER')await page.locator(`[data-booster-id="${action.boosterId}"]`).click();
+   if(action.type==='SELECT_BOOSTER'){
+    await page.locator(`[data-booster-id="${action.boosterId}"]`).click();
+    await expect(page.locator(`[data-booster-id="${action.boosterId}"]`)).toHaveCount(1);
+    await page.getByRole('button',{name:'부스터 선택 확인',exact:true}).click();
+   }
    else if(action.type==='RESOLVE_INCOME'){
     await expect(page.locator('.income-planner')).toBeVisible();
     const confirm=page.getByRole('button',{name:'수입 순서 확인',exact:true});

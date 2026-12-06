@@ -40,13 +40,14 @@ import { PLANET_NAMES } from './map/catalog.ts';
 import { key } from './map/hex.ts';
 import { MapBoard } from './MapBoard.tsx';
 import { createGameSetup, currentStep, applyInitialPlacement } from './game/setup.ts';
-import type { GameState } from './game/setup.ts';
+import type { GameState,InitialPlacementAction } from './game/setup.ts';
 import { faction, STRUCTURE_NAMES } from './game/factions.ts';
 const DEFAULT_SETUP={rulesMode:'lost-fleet',playerCount:4} as const;
 export function App({initialGame=null,online}:{initialGame?:GameState|null;online?:{canExport?:boolean;solo?:boolean;revision:number;game:GameState;playerId:string;names:Record<string,string>;busy:boolean;send:(command:RoomCommand)=>Promise<void>}}={}) {
   const [committedGame,setCommittedGame]=useState<GameState|null>(initialGame);
   const feedbackRoot=useRef<HTMLElement|null>(null);
   const {soundEnabled,toggleSound}=useGameFeedback(committedGame,feedbackRoot,online?.solo?undefined:online?.playerId);
+  const [placementDraft,setPlacementDraft]=useState<{base:GameState;action:InitialPlacementAction;preview:GameState}|null>(null);
   const [draft,setDraft]=useState<ActionDraft|null>(null);
   const [researchPicking,setResearchPicking]=useState(false);
   const [researchChoice,setResearchChoice]=useState<MainAction|null>(null);
@@ -57,7 +58,7 @@ export function App({initialGame=null,online}:{initialGame?:GameState|null;onlin
   const draftLocked=!!draft&&!draftCanContinue(draft);
   useEffect(()=>{if(online){setGame(online.game);setRoute(null);setSelected(null);setAnchor(null);setNavigationReset(n=>n+1);}},[online?.revision]);
   function sendOnline(command:RoomCommand){void online!.send(command).catch(fail);}
-  function setGame(next:GameState|null){setResearchPicking(false);setResearchChoice(null);setCommittedGame(next);setDraft(null);}
+  function setGame(next:GameState|null){setPlacementDraft(null);setResearchPicking(false);setResearchChoice(null);setCommittedGame(next);setDraft(null);}
   function rewind(keep:number){setResearchPicking(false);setResearchChoice(null);if(!draft)return;setDraft(rewindDraft(draft,keep));setRoute(null);setSelected(null);setAnchor(null);setError('');setNavigationReset(n=>n+1);}
   function confirm(){if(!draft||!committedGame)return;try{if(online){sendOnline({kind:'draft',actions:draft.actions});return;}setGame(confirmDraft(committedGame,draft));setRoute(null);closeSelection();setError('');setNavigationReset(n=>n+1);}catch(e){fail(e);}}
   const [boardTab,setBoardTab]=useState<'map'|'research'|'ships'>('map');
@@ -110,20 +111,28 @@ export function App({initialGame=null,online}:{initialGame?:GameState|null;onlin
   const structure=selected?game?.structures.find(s=>key(s.position)===key(selected)):undefined;
   const selectedStructures=selected?game?.structures.filter(s=>key(s.position)===key(selected))??[]:[];
   const actualPlanet=game&&selected?effectivePlanet(game,selected):selected?.planet;
-  const canPlace=canInteract&&!!selected&&legal.some(c=>key(c)===key(selected));
+  const canPlace=canInteract&&!placementDraft&&!!selected&&legal.some(c=>key(c)===key(selected));
   function fail(e:unknown){setError(e instanceof Error?e.message:String(e));}
   function setup() {
     if(locked)return;
     try{const next=beginFactionAuction(createGameSetup({rulesMode:mode,playerCount:players,seed:crypto.randomUUID()}));setGame(next);setBoardTab('map');setRoute(null);setSelected(null);setError('');}catch(e){fail(e);}
   }
-  function place() {
-    if(!game||!step||!selected||!canInteract)return;
+  function previewPlacement() {
+    if(!game||!step||!selected||!canPlace)return;
     try{
-      if(online){sendOnline({kind:'placement',action:{type:'place-initial-structure',ownerId:step.ownerId,stepIndex:game.placement.index,structureType:step.structureType,position:{q:selected.q,r:selected.r}}});return;}
-      const next=applyInitialPlacement(game,{type:'place-initial-structure',ownerId:step.ownerId,stepIndex:game.placement.index,structureType:step.structureType,position:selected});
-      setGame(next);closeSelection(true);setError('');
+      const action:InitialPlacementAction={type:'place-initial-structure',ownerId:step.ownerId,stepIndex:game.placement.index,structureType:step.structureType,position:{q:selected.q,r:selected.r}};
+      const preview=applyInitialPlacement(game,action);
+      setPlacementDraft({base:game,action,preview});closeSelection(true);setError('');
     }catch(e){fail(e);}
   }
+  function finishPlacement() {
+    if(!game||!canInteract||!placementDraft||placementDraft.base!==game)return;
+    try{
+      if(online){sendOnline({kind:'placement',action:placementDraft.action});return;}
+      setGame(applyInitialPlacement(game,placementDraft.action));closeSelection();setError('');
+    }catch(e){fail(e);}
+  }
+  function rewindPlacement(){if(!canInteract)return;setPlacementDraft(null);closeSelection();setError('');}
   function build() {
     if(!game||!buildAction)return;
     act(buildAction);
@@ -197,6 +206,11 @@ export function App({initialGame=null,online}:{initialGame?:GameState|null;onlin
     {game&&<StableControls>
       {(game.round.phase==='ended'||!activePlayer)&&<div className="player-heading"><strong data-testid="current-turn" aria-live="polite">{game.round.phase==='ended'?'게임 종료':'단계 진행 중'}</strong></div>}
     {game&&canInteract&&!draft&&game.round.phase!=='booster-selection'&&<RoundControls game={game} onAction={act} onIncomeConfirm={confirmIncome} error={!selected?error:undefined}/>}
+    {placementDraft&&<section className="action-draft" aria-label="시작 배치 턴 종료">
+      <p>{STRUCTURE_NAMES[placementDraft.action.structureType]} 배치를 확인하세요. 턴 종료 전에는 처음으로 되돌릴 수 있습니다.</p>
+      <div className="draft-buttons"><button disabled={!canInteract} onClick={rewindPlacement}>처음으로 되돌리기</button><button className="primary" disabled={!canInteract} onClick={finishPlacement}>턴 종료</button></div>
+      {error&&<p role="alert" className="error">{error}</p>}
+    </section>}
     {draft&&<section className="action-draft" aria-label="행동 확인">
       <nav aria-label="행동 선택 경로"><button onClick={()=>rewind(0)}>차례 처음</button>{draft.states.map((state,i)=><button key={i} onClick={()=>rewind(i+1)} aria-current={i===draft.states.length-1?'step':undefined}>{state.history?.at(-1)?.label??`선택 ${i+1}`}</button>)}</nav>
       <p>확인 전 미리보기입니다. 저장과 히스토리에는 확정된 상태만 반영됩니다.</p>
@@ -217,7 +231,7 @@ export function App({initialGame=null,online}:{initialGame?:GameState|null;onlin
     </StableControls>}
     <div id="board-panel-map" role={game?'tabpanel':undefined} aria-labelledby={game?'board-tab-map':undefined} hidden={!!game&&boardTab!=='map'}>
     <section className="map-panel" aria-label="게임 맵">
-      <MapBoard map={game.map} coordinates={true} interactive selected={selected} structures={game?.structures} players={game?.players} planetOverrides={game?.planetOverrides} legalCells={legal} extendedCells={targets.extended} game={game??undefined} route={route??[]} onSelect={(cell,element)=>{if(route){setRoute(route.some(c=>key(c)===key(cell))?route.filter(c=>key(c)!==key(cell)):[...route,{q:cell.q,r:cell.r}]);return;}setSelected(cell);setAnchor(element);setError('');}}/>
+      <MapBoard map={game.map} coordinates={true} interactive selected={selected} structures={placementDraft?.base===game?placementDraft.preview.structures:game?.structures} previewStructureId={placementDraft?.preview.structures.at(-1)?.id} players={game?.players} planetOverrides={game?.planetOverrides} legalCells={placementDraft?[]:legal} extendedCells={targets.extended} game={game??undefined} route={route??[]} onSelect={(cell,element)=>{if(route){setRoute(route.some(c=>key(c)===key(cell))?route.filter(c=>key(c)!==key(cell)):[...route,{q:cell.q,r:cell.r}]);return;}setSelected(cell);setAnchor(element);setError('');}}/>
       {game&&!step&&route===null&&(targets.normal.length>0||targets.extended.length>0)&&<p className="map-target-legend">{game.main.pending.length?'초록: 선택 중인 행동의 가능 칸':<>초록: 광산 건설 가능{targets.extended.length>0&&<span> · 주황: 거리 연장 QIC 필요</span>}</>}</p>}
     </section>
     </div>
@@ -234,7 +248,7 @@ export function App({initialGame=null,online}:{initialGame?:GameState|null;onlin
         {game?.gaiaformersOnBoard.filter(s=>key(s.position)===key(selected)).map(s=><div key={s.ownerId}><dt>가이아포머</dt><dd>P{game.players.find(p=>p.id===s.ownerId)!.number}</dd></div>)}
         {game?.spaceStations.filter(s=>key(s.position)===key(selected)).map(s=><div key={s.ownerId}><dt>우주 정거장</dt><dd>P{game.players.find(p=>p.id===s.ownerId)!.number}</dd></div>)}
       </dl>
-      {step?(canPlace?<><p className="hint">{STRUCTURE_NAMES[step.structureType]} 시작 배치 · 비용 없음</p><button className="primary place-button" onClick={place}>배치</button></>:<p className="hint">{online&&!online.solo&&online.playerId!==step.ownerId?`지금은 P${activePlayer?.number} ${faction(activePlayer!.factionId).name}의 배치 차례입니다. 이 창은 ${online.playerId.toUpperCase()}로 접속 중입니다.`:online?.busy?'서버 연결 또는 요청 처리를 기다리는 중입니다.':structure?'이미 구조물이 있는 칸입니다.':`비어 있는 ${PLANET_NAMES[step.targetPlanet]} 칸을 선택하세요.`}</p>):game?(buildPreview?.legal?<MinePreview preview={buildPreview} onBuild={build}/>:<p className="hint">{buildPreview&&!buildPreview.legal?buildPreview.reason:'이 칸에서 가능한 행동이 없습니다.'}</p>):<p className="hint">맵 미리보기입니다.</p>}
+      {step?(canPlace?<><p className="hint">{STRUCTURE_NAMES[step.structureType]} 시작 배치 · 비용 없음</p><button className="primary place-button" onClick={previewPlacement}>배치 확인</button></>:<p className="hint">{placementDraft?'배치된 구조물을 확인한 뒤 턴을 종료하거나 처음으로 되돌리세요.':online&&!online.solo&&online.playerId!==step.ownerId?`지금은 P${activePlayer?.number} ${faction(activePlayer!.factionId).name}의 배치 차례입니다. 이 창은 ${online.playerId.toUpperCase()}로 접속 중입니다.`:online?.busy?'서버 연결 또는 요청 처리를 기다리는 중입니다.':structure?'이미 구조물이 있는 칸입니다.':`비어 있는 ${PLANET_NAMES[step.targetPlanet]} 칸을 선택하세요.`}</p>):game?(buildPreview?.legal?<MinePreview preview={buildPreview} onBuild={build}/>:<p className="hint">{buildPreview&&!buildPreview.legal?buildPreview.reason:'이 칸에서 가능한 행동이 없습니다.'}</p>):<p className="hint">맵 미리보기입니다.</p>}
       {!step&&game&&cellActions.map((a,i)=><ActionButton key={`${game.main.revision}:${i}`} game={game} action={a} onAction={act}/>)}
       {error&&<p role="alert" className="error">{error}</p>}
     </CellPopover>}

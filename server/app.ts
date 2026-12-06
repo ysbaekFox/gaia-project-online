@@ -49,9 +49,10 @@ export function createRoomServer({file=resolve(process.env.ROOM_STORE??'.local/r
    if(req.method==='GET'&&url.pathname==='/api/ai'){requireAdmin(account.role);reply(200,{modelVersion:aiProfile?.search?.valueModelVersion??null,...(fixedHumanSetup?{practice:{seed:fixedHumanSetup.seed,mode:fixedHumanSetup.initialState.map.rulesMode,count:fixedHumanSetup.initialState.players.length}}:{})});return;}
     if(req.method==='POST'&&url.pathname==='/api/rooms'){
      if(body.aiMode&&body.aiMode!=='none')requireAdmin(account.role);
+     if(body.factionBidding!==undefined&&typeof body.factionBidding!=='boolean')throw new Error('종족 비딩 진행 여부를 선택하세요.');
      if(rooms.size>=1000)throw new Error('생성 가능한 방 수를 초과했습니다.');
      let id:string;do{id=randomBytes(4).toString('hex');}while(rooms.has(id));
-     const token=randomBytes(32).toString('hex'),room=pinAiProfile(createRoom(id,account.username,hash(token),body.mode,body.count,body.solo??false,body.aiMode??'none'),aiProfile);room.factionBidding=factionBidding;room.members[0].accountId=account.id;save(room);
+     const token=randomBytes(32).toString('hex'),room=pinAiProfile(createRoom(id,account.username,hash(token),body.mode,body.count,body.solo??false,body.aiMode??'none'),aiProfile);room.factionBidding=body.factionBidding??factionBidding;room.members[0].accountId=account.id;save(room);
      reply(201,{token,room:view(room,hash(token))});return;
     }
     const match=url.pathname.match(/^\/api\/rooms\/([a-f0-9]{8})(?:\/(join|start|command|ai-control|record))?$/);

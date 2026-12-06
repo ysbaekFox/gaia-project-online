@@ -641,3 +641,10 @@ main.play-screen{max-width:1488px}
 .candidate-card-select:focus-visible{outline:3px solid var(--player-color);outline-offset:2px}
 .candidate-selection-status{font-size:11px;line-height:16px;margin:0 3px 4px;color:var(--player-color)}
 .player-summary[data-candidate-chosen="true"]{opacity:.7}
+
+.candidate-card-select[aria-pressed="true"]{outline:3px solid #e8c86e;outline-offset:-3px}
+.selection-confirmation{padding:10px;border:1px solid #e8c86e;border-radius:8px;margin:8px 0}.selection-confirmation button+button{margin-left:8px}
+
+@keyframes placement-arrival{from{opacity:0;filter:brightness(2)}to{opacity:1;filter:brightness(1)}}
+[data-placement-preview="true"]{animation:placement-arrival .8s ease-out}
+@media(prefers-reduced-motion:reduce){[data-placement-preview="true"]{animation:none}}

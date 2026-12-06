@@ -12,7 +12,7 @@ import type { Structure, GameState } from './game/setup.ts';
 import type { Player } from './game/factions.ts';
 import { faction, STRUCTURE_NAMES } from './game/factions.ts';
 import type { Axial } from './map/hex.ts';
-export function MapBoard({map,coordinates,selected,onSelect,structures=[],players=[],legalCells=[],extendedCells=[],interactive=false,planetOverrides=[],game,route=[]}:{map:MapState;coordinates:boolean;selected:GlobalCell|null;onSelect:(cell:GlobalCell,anchor:SVGPolygonElement)=>void;structures?:readonly Structure[];players?:readonly Player[];legalCells?:readonly Axial[];extendedCells?:readonly Axial[];interactive?:boolean;planetOverrides?:GameState['planetOverrides'];game?:GameState;route?:Axial[]}) {
+export function MapBoard({map,coordinates,selected,onSelect,structures=[],players=[],legalCells=[],extendedCells=[],interactive=false,planetOverrides=[],game,route=[],previewStructureId}:{map:MapState;coordinates:boolean;selected:GlobalCell|null;onSelect:(cell:GlobalCell,anchor:SVGPolygonElement)=>void;structures?:readonly Structure[];players?:readonly Player[];legalCells?:readonly Axial[];extendedCells?:readonly Axial[];interactive?:boolean;planetOverrides?:GameState['planetOverrides'];game?:GameState;route?:Axial[];previewStructureId?:string}) {
   const tintPrefix=useId().replace(/[^a-zA-Z0-9_-]/g,'');
   const tintId=(ownerId:string)=>`${tintPrefix}-structure-${ownerId}`;
   const outlineId=`${tintPrefix}-building-outline`;
@@ -60,7 +60,7 @@ export function MapBoard({map,coordinates,selected,onSelect,structures=[],player
       const peers=structures.filter(s=>key(s.position)===key(structure.position));
       if(peers.length>1)p.x+=(peers.findIndex(s=>s.id===structure.id)-(peers.length-1)/2)*55;
       const size=STRUCTURE_MAP_SIZE[structure.type]*(peers.length>1?60/76:1);
-      return <g key={structure.id} className="structure-marker" data-structure={structure.id} data-owner={structure.ownerId} data-structure-type={structure.type} transform={`translate(${p.x} ${p.y})`} aria-label={`P${owner.number} ${faction(owner.factionId).name} ${STRUCTURE_NAMES[structure.type]}`}>
+      return <g key={structure.id} className="structure-marker" data-placement-preview={structure.id===previewStructureId||undefined} data-structure={structure.id} data-owner={structure.ownerId} data-structure-type={structure.type} transform={`translate(${p.x} ${p.y})`} aria-label={`P${owner.number} ${faction(owner.factionId).name} ${STRUCTURE_NAMES[structure.type]}`}>
         <g filter={`url(#${outlineId})`}>
           <svg x={-size/2} y={-size/2-7} width={size} height={size} viewBox={STRUCTURE_VIEWBOX[structure.type]}>
             <image href={STRUCTURE_IMAGES[structure.type]} width="256" height="256" filter={`url(#${tintId(owner.id)})`}/>

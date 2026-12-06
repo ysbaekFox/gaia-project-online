@@ -17,6 +17,34 @@ import {replayGame} from '../src/game/replay.ts';
 import {loadOrCreateFixedSetup} from '../server/fixed-setup.ts';
 import {startHumanPractice} from '../server/human-games.ts';
 const password='auction-test-password';
+for(const mode of ['base','lost-fleet'] as const)test(`HTTP ${mode}: room bidding option persists and controls the starting phase`,async()=>{
+ const dir=mkdtempSync(join(tmpdir(),'gaia-bidding-option-')),file=join(dir,'rooms.json'),accountFile=join(dir,'accounts.json');
+ await new AccountStore(accountFile).bootstrap('host',password);
+ let server=createRoomServer({file,accountFile}),host=client(server);
+ try{
+  await host('POST','/api/auth/login',{username:'host',password});
+  for(const value of [null,'false',0,{}])assert.equal((await host('POST','/api/rooms',{mode,count:2,solo:true,factionBidding:value})).status,400);
+  for(const factionBidding of [false,true]){
+   const created=await host('POST','/api/rooms',{mode,count:2,solo:true,factionBidding});
+   assert.equal(created.status,201);assert.equal(created.body.room.factionBidding,factionBidding);
+   const {token,room}=created.body;
+   server.close();server=createRoomServer({file,accountFile});host=client(server);
+   await host('POST','/api/auth/login',{username:'host',password});
+   const restored=await host('GET',`/api/rooms/${room.id}`,undefined,token);
+   assert.equal(restored.body.room.factionBidding,factionBidding);
+   const started=await host('POST',`/api/rooms/${room.id}/start`,{revision:room.revision},token);
+   assert.equal(started.status,200);
+   const game=started.body.room.game;
+   assert.equal(game.round.phase,factionBidding?'faction-auction':'initial-placement');
+   assert.equal(!!game.factionAuction,factionBidding);
+   if(!factionBidding){
+    const step=currentStep(game)!;
+    const placed=await host('POST',`/api/rooms/${room.id}/command`,{revision:started.body.room.revision,command:{kind:'placement',action:{type:'place-initial-structure',ownerId:step.ownerId,stepIndex:0,structureType:step.structureType,position:legalInitialCells(game)[0]}}},token);
+    assert.equal(placed.status,200);assert.equal(placed.body.room.game.structures.length,1);
+   }
+  }
+ }finally{server.close();rmSync(dir,{recursive:true,force:true});}
+});
 for(const mode of ['base','lost-fleet'] as const)test(`HTTP ${mode}: real accounts bid in turn, reconnect and place only after all choices`,async()=>{
  const dir=mkdtempSync(join(tmpdir(),'gaia-auction-http-')),file=join(dir,'rooms.json'),accountFile=join(dir,'accounts.json'),accounts=new AccountStore(accountFile);
  await accounts.bootstrap('host',password);await accounts.bootstrap('guest',password);let server=createRoomServer({file,accountFile});let host=client(server),guest=client(server);

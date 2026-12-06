@@ -199,7 +199,7 @@ try {
     }
     // Selection updates without closing first; actionless cells still show information.
     const invalid=page.locator('.hex[data-legal="false"]').first();await invalid.click();await insidePopup();
-    assert.equal(await popup().getByRole('button',{name:'배치',exact:true}).count(),0);
+    assert.equal(await popup().getByRole('button',{name:'배치 확인',exact:true}).count(),0);
     const panelBox=await popup().boundingBox();
     const another=await page.locator('.hex:not(.selected)').evaluateAll((nodes,panel)=>nodes.map(n=>{const b=n.getBoundingClientRect();return {q:n.dataset.q,r:n.dataset.r,x:b.x+b.width/2,y:b.y+b.height/2};}).find(c=>c.x>0&&c.x<innerWidth&&c.y>0&&c.y<innerHeight&&(c.x<panel.x||c.x>panel.x+panel.width||c.y<panel.y||c.y>panel.y+panel.height)),panelBox);
     assert.ok(another,'another visible cell can be selected while the nonmodal popup is open');
@@ -212,7 +212,12 @@ try {
       if(cell.kind==='DeepSpace')await target.click();else {await target.focus();await page.keyboard.press('Enter');}
       await insidePopup();
       assert.equal(await page.locator('[data-structure]').count(),i);
-      const button=popup().getByRole('button',{name:'배치',exact:true});await button.focus();await page.keyboard.press('Enter');
+      const button=popup().getByRole('button',{name:'배치 확인',exact:true});await button.focus();await page.keyboard.press('Enter');
+      await expect(popup()).toHaveCount(0);
+      await expect(page.locator('[data-structure]')).toHaveCount(i+1);
+      await page.getByRole('button',{name:'처음으로 되돌리기',exact:true}).click();
+      await expect(page.locator('[data-structure]')).toHaveCount(i);
+      await target.click();await button.click();await page.getByRole('button',{name:'턴 종료',exact:true}).click();
       await expect(popup()).toHaveCount(0);assert.equal(await page.locator('[data-structure]').count(),i+1);
     }
     let roundState=test.selectionState;
@@ -227,6 +232,11 @@ try {
         const images=await buttons.locator('img').evaluateAll(async nodes=>Promise.all(nodes.map(async image=>{await image.decode();return image.naturalWidth;})));
         assert.ok(images.every(w=>w>0));
         await page.locator(`[data-booster-id="${action.boosterId}"] img`).click();
+        await expect(page.locator(`[data-booster-id="${action.boosterId}"]`)).toHaveCount(1);
+        await page.getByRole('button',{name:'취소',exact:true}).click();
+        await expect(page.getByRole('dialog',{name:'부스터 선택 확인',exact:true})).toHaveCount(0);
+        await page.locator(`[data-booster-id="${action.boosterId}"] img`).click();
+        await page.getByRole('button',{name:'부스터 선택 확인',exact:true}).click();
         await expect(page.locator(`[data-booster-id="${action.boosterId}"]`)).toHaveCount(0);
         await expect(page.locator(`[data-player="${action.playerId}"] [data-booster="${action.boosterId}"]`)).toBeVisible();
       } else if(action.type==='RESOLVE_INCOME') {
